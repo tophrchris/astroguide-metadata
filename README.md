@@ -1,5 +1,22 @@
 # AstroGuide Metadata
 
+### Review-branch conflict recovery
+
+The shared-manifest refresher covers Aerith, TNS, and the monthly
+`automation/close-encounter-metadata` branch. Close encounters own the
+`lunarEvents`, `planetTargetCloseEncounters`, and `cometCloseEncounters`
+descriptors as one group. Refresh merges preserve all unrelated live families,
+verify package/index/shard checksums, and refuse competing edits to the same
+owned family or non-manifest conflicts. The monthly producer shares the
+refresher's concurrency lock and reconciles newly published main changes
+before pushing; changed comet inputs require a fresh generation run.
+
+Local repair, while merging current main into the review branch:
+`python3 scripts/reconcile_metadata_manifest.py . closeEncounters`.
+Then run all three encounter generators with `--validate-only`, stage the
+resolved manifest, and complete the normal merge. This does not approve or
+publish data by itself; merging the reviewed PR remains the publication gate.
+
 This repository is the lightweight hosted metadata origin for AstroGuide.
 
 The app always ships with bundled metadata snapshots as its offline and release-safety baseline. Files published here are optional validated override packages for small JSON metadata families such as seasonal recommendation candidates, target metadata overlays, equipment catalog metadata, comet snapshots, transient event feeds, and lunar event data.

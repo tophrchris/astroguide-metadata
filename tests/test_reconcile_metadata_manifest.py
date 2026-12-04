@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.reconcile_metadata_manifest import HOST, PACKAGE_PATHS, reconcile, validate
+from scripts.reconcile_metadata_manifest import HOST, PACKAGE_PATHS, FAMILY_GROUPS, reconcile, validate
 
 
 TNS = "transientEventFeed"
@@ -25,6 +25,45 @@ def manifest(tns=1, aerith=1, time="2026-11-07T00:00:00Z"):
 
 
 class ReconcileManifestTests(unittest.TestCase):
+    def test_encounter_group_preserves_concurrent_tns_and_equipment(self):
+        base = manifest()
+        for family in sorted(FAMILY_GROUPS["closeEncounters"]):
+            base["packages"].append({"family": family, "packageVersion": 1})
+        live = json.loads(json.dumps(base))
+        pending = json.loads(json.dumps(base))
+        live["packages"][0]["packageVersion"] = 2
+        live["packages"].append({"family": "equipmentCatalog", "packageVersion": 4})
+        for entry in pending["packages"][2:]:
+            entry["packageVersion"] = 3
+        merged = reconcile(base, live, pending, "closeEncounters")
+        self.assertEqual(merged["packages"][0]["packageVersion"], 2)
+        self.assertEqual(merged["packages"][-1]["packageVersion"], 4)
+        self.assertTrue(all(entry["packageVersion"] == 3 for entry in merged["packages"][2:-1]))
+        live["packages"][2]["packageVersion"] = 9
+        with self.assertRaisesRegex(ValueError, "disagree"):
+            reconcile(base, live, pending, "closeEncounters")
+
+    def test_encounter_shards_are_checked(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory).resolve()
+            family = "lunarEvents"
+            path = PACKAGE_PATHS[family]
+            shard = Path(path).parent / "shards/month.json"
+            (root / shard).parent.mkdir(parents=True)
+            (root / shard).write_bytes(b"{}")
+            payload = {"packageFamily": family, "packageVersion": "v1", "shards": [{
+                "path": shard.as_posix(), "url": HOST + shard.as_posix(), "byteSize": 2,
+                "checksum": {"algorithm": "sha256", "value": hashlib.sha256(b"{}").hexdigest()},
+            }]}
+            data = json.dumps(payload).encode()
+            (root / path).write_bytes(data)
+            entry = {"family": family, "packageVersion": "v1", "packageURL": HOST + path,
+                     "byteSize": len(data), "checksum": {"algorithm": "sha256", "value": hashlib.sha256(data).hexdigest()}}
+            validate(root, entry)
+            (root / shard).write_bytes(b"[]")
+            with self.assertRaisesRegex(ValueError, "checksum"):
+                validate(root, entry)
+
     def test_both_merge_orders_keep_both_updates(self):
         newer = "2026-11-09T00:00:00Z"
         for live, staged, family in [

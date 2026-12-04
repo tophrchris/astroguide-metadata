@@ -25,6 +25,8 @@ jobs:
             family: cometDetailMetadata
           - branch: automation/tns-transient-review
             family: transientEventFeed
+          - branch: automation/close-encounter-metadata
+            family: closeEncounters
     concurrency:
       group: refresh-metadata-review-${{ matrix.family }}
       cancel-in-progress: false
