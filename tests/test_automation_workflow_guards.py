@@ -20,6 +20,15 @@ def workflow_steps(filename):
 
 
 class AutomationWorkflowGuardsTests(unittest.TestCase):
+    def test_close_encounters_share_refresh_lock_and_reconcile_before_push(self):
+        refresh = (WORKFLOWS / "refresh-metadata-review-branches.yml").read_text()
+        producer = (WORKFLOWS / "update-close-encounter-metadata.yml").read_text()
+        self.assertIn("branch: automation/close-encounter-metadata", refresh)
+        self.assertIn("family: closeEncounters", refresh)
+        self.assertIn("group: refresh-metadata-review-closeEncounters", producer)
+        self.assertIn("python scripts/reconcile_metadata_manifest.py . closeEncounters", producer)
+        self.assertLess(producer.index("python scripts/reconcile_metadata_manifest.py . closeEncounters"), producer.index("git push --force-with-lease"))
+
     def test_aerith_job_does_not_use_runner_context(self):
         header, _ = workflow_steps("update-aerith-comet-metadata.yml")
         self.assertNotRegex(header, r"\$\{\{[^}]*\brunner\.")

@@ -16,7 +16,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: update-close-encounter-metadata
+  group: refresh-metadata-review-closeEncounters
   cancel-in-progress: false
 
 jobs:
@@ -110,6 +110,23 @@ jobs:
             v1/packages/comet-close-encounters \
             v1/channels/stable/manifest.json
           git commit -m "Update close encounter metadata"
+          # Generation can outlast another publisher. Keep its unrelated families.
+          git fetch origin main
+          if ! git merge-base --is-ancestor origin/main HEAD; then
+            if ! git diff --quiet HEAD...origin/main -- v1/packages/comets; then
+              echo "Comet inputs changed during generation; rerun against current main." >&2
+              exit 1
+            fi
+            if ! git merge --no-commit --no-ff origin/main; then
+              if [[ "$(git diff --name-only --diff-filter=U)" != "v1/channels/stable/manifest.json" ]]; then
+                echo "Non-manifest conflict requires curator review." >&2
+                exit 1
+              fi
+            fi
+            python scripts/reconcile_metadata_manifest.py . closeEncounters
+            git add v1/channels/stable/manifest.json
+            git commit --no-edit
+          fi
           git push --force-with-lease origin "$BRANCH_NAME"
 
           body="$(mktemp)"
