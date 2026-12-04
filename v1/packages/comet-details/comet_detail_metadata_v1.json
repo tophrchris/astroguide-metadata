@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "packageFamily": "cometDetailMetadata",
-  "packageVersion": "comet-detail-metadata-v1-20261123-aerith",
+  "packageVersion": "comet-detail-metadata-v1-20261130-aerith",
   "packageRole": "index",
-  "generatedAt": "2026-11-23T10:27:20Z",
+  "generatedAt": "2026-11-30T10:28:28Z",
   "source": {
     "name": "Aerith / Seiichi Yoshida",
     "sourceURL": "https://www.aerith.net/",
@@ -21,25 +21,25 @@
       "visibilityState": "current",
       "visibilitySummary": {
         "state": "current",
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
         "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
-        "aerithNextUsefulDate": "2026-11-21",
-        "aerithCurrentMagnitude": 11.9,
-        "aerithNextMagnitude": 12.3,
+        "aerithCurrentDate": "2026-11-28",
+        "aerithNextUsefulDate": "2026-12-05",
+        "aerithCurrentMagnitude": 12.6,
+        "aerithNextMagnitude": 12.9,
         "currentBestAltitudeDegreesByHemisphere": {
-          "north": 33.0,
-          "south": 77.0
+          "north": 37.0,
+          "south": 68.0
         },
         "nextBestAltitudeDegreesByHemisphere": {
-          "north": 35.0,
-          "south": 73.0
+          "north": 39.0,
+          "south": 62.0
         },
-        "futureUsefulStartDate": "2026-11-14",
-        "futureUsefulEndDate": "2026-11-19",
-        "daysUntilFutureUsefulStart": 0,
-        "daysUntilFutureUsefulEnd": 5
+        "futureUsefulStartDate": null,
+        "futureUsefulEndDate": null,
+        "daysUntilFutureUsefulStart": null,
+        "daysUntilFutureUsefulEnd": null
       },
       "ephemerisSummary": {
         "validStart": "2026-07-12T00:00:00Z",
@@ -48,15 +48,15 @@
         "sourceGeneratedAt": "2026-07-12T21:25:04Z",
         "sampleStepHours": 12,
         "sampleCount": 731,
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 15.814,
-        "currentSampleDate": "2026-11-14",
-        "currentSampleStatus": "useful",
-        "firstFutureUsefulDate": "2026-11-14",
-        "lastFutureUsefulDate": "2026-11-19",
-        "daysUntilUsefulStart": 0,
-        "daysUntilUsefulEnd": 5,
+        "currentMagnitudeEstimate": 16.26,
+        "currentSampleDate": "2026-11-28",
+        "currentSampleStatus": "tooFaint",
+        "firstFutureUsefulDate": null,
+        "lastFutureUsefulDate": null,
+        "daysUntilUsefulStart": null,
+        "daysUntilUsefulEnd": null,
         "brightestMagnitude": 8.0,
         "brightestDate": "2026-08-08",
         "faintestMagnitude": 20.017,
@@ -72,26 +72,26 @@
         }
       },
       "brightnessTrend": {
-        "currentMagnitude": 12.3,
-        "currentDate": "2026-11-21",
-        "currentPointID": "10P-2026-11-21-north-weekly-2",
-        "comparisonMagnitude": 11.9,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "10P-2026-11-14-north-weekly-1",
+        "currentMagnitude": 12.9,
+        "currentDate": "2026-12-05",
+        "currentPointID": "10P-2026-12-05-north-weekly-2",
+        "comparisonMagnitude": 12.6,
+        "comparisonDate": "2026-11-28",
+        "comparisonPointID": "10P-2026-11-28-north-weekly-1",
         "comparisonWindowDays": 7,
-        "deltaMagnitude": 0.4,
+        "deltaMagnitude": 0.3,
         "direction": "fading",
         "isNotable": false,
         "notableChangeThresholdMagnitude": 1.0,
         "notableObservationIDs": [
-          "10P-2026-11-11-report-1"
+          "10P-2026-11-19-report-1"
         ]
       },
       "brightnessRange": {
         "lookbackDays": 90,
-        "availableStartDate": "2026-11-11",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 10,
+        "availableStartDate": "2026-11-19",
+        "availableEndDate": "2026-12-05",
+        "actualDaySpan": 16,
         "pointCount": 3,
         "containsProjection": true,
         "containsReportedObservation": true
@@ -100,8 +100,8 @@
       "fileName": "COMET_10P_v1.json",
       "path": "v1/packages/comet-details/shards/COMET_10P_v1.json",
       "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_10P_v1.json",
-      "checksum": "ef4a2634ddc6d291c3183d7b234765b3d941b67e75944c5b5a5398315500661e",
-      "byteSize": 7932,
+      "checksum": "b14826f4ae26b7b0256c9b0cd2fc3fe53356ccaf022dabd115fb91889bbaee39",
+      "byteSize": 8095,
       "observationCount": 3,
       "highlightCount": 1,
       "cachedImageCount": 2
@@ -116,13 +116,13 @@
       "visibilityState": "current",
       "visibilitySummary": {
         "state": "current",
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
         "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
-        "aerithNextUsefulDate": "2026-11-21",
-        "aerithCurrentMagnitude": 14.4,
-        "aerithNextMagnitude": 14.7,
+        "aerithCurrentDate": "2026-11-28",
+        "aerithNextUsefulDate": "2026-12-05",
+        "aerithCurrentMagnitude": 15.1,
+        "aerithNextMagnitude": 15.5,
         "currentBestAltitudeDegreesByHemisphere": {
           "north": 57.0,
           "south": 53.0
@@ -143,10 +143,10 @@
         "sourceGeneratedAt": "2026-07-12T21:25:04Z",
         "sampleStepHours": 12,
         "sampleCount": 731,
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 19.318,
-        "currentSampleDate": "2026-11-14",
+        "currentMagnitudeEstimate": 19.992,
+        "currentSampleDate": "2026-11-28",
         "currentSampleStatus": "tooFaint",
         "firstFutureUsefulDate": null,
         "lastFutureUsefulDate": null,
@@ -167,27 +167,26 @@
         }
       },
       "brightnessTrend": {
-        "currentMagnitude": 14.7,
-        "currentDate": "2026-11-21",
-        "currentPointID": "220P-2026-11-21-north-weekly-2",
-        "comparisonMagnitude": 14.4,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "220P-2026-11-14-north-weekly-1",
+        "currentMagnitude": 15.5,
+        "currentDate": "2026-12-05",
+        "currentPointID": "220P-2026-12-05-north-weekly-2",
+        "comparisonMagnitude": 15.1,
+        "comparisonDate": "2026-11-28",
+        "comparisonPointID": "220P-2026-11-28-north-weekly-1",
         "comparisonWindowDays": 7,
-        "deltaMagnitude": 0.3,
+        "deltaMagnitude": 0.4,
         "direction": "fading",
         "isNotable": false,
         "notableChangeThresholdMagnitude": 1.0,
         "notableObservationIDs": [
-          "220P-2026-11-11-report-3",
-          "220P-2026-11-14-north-weekly-1"
+          "220P-2026-11-20-report-3"
         ]
       },
       "brightnessRange": {
         "lookbackDays": 90,
-        "availableStartDate": "2026-11-11",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 10,
+        "availableStartDate": "2026-11-20",
+        "availableEndDate": "2026-12-05",
+        "actualDaySpan": 15,
         "pointCount": 3,
         "containsProjection": true,
         "containsReportedObservation": true
@@ -196,10 +195,10 @@
       "fileName": "COMET_220P_v1.json",
       "path": "v1/packages/comet-details/shards/COMET_220P_v1.json",
       "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_220P_v1.json",
-      "checksum": "a455393c7d0fb8648c6dde0a791f9f621a65d9f6926300373fb12bdc97f5c0b7",
-      "byteSize": 10661,
+      "checksum": "78baa1fee67739d91abdfb1883498bb8952ecc5562f9a498ee7441c96d930257",
+      "byteSize": 10323,
       "observationCount": 5,
-      "highlightCount": 4,
+      "highlightCount": 3,
       "cachedImageCount": 2
     },
     {
@@ -212,25 +211,25 @@
       "visibilityState": "current",
       "visibilitySummary": {
         "state": "current",
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
         "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
-        "aerithNextUsefulDate": "2026-11-21",
-        "aerithCurrentMagnitude": 13.9,
-        "aerithNextMagnitude": 13.9,
+        "aerithCurrentDate": "2026-11-28",
+        "aerithNextUsefulDate": "2026-12-05",
+        "aerithCurrentMagnitude": 14.0,
+        "aerithNextMagnitude": 14.0,
         "currentBestAltitudeDegreesByHemisphere": {
-          "north": 68.0,
-          "south": 38.0
+          "north": 66.0,
+          "south": 42.0
         },
         "nextBestAltitudeDegreesByHemisphere": {
-          "north": 67.0,
-          "south": 40.0
+          "north": 66.0,
+          "south": 44.0
         },
-        "futureUsefulStartDate": "2026-11-14",
+        "futureUsefulStartDate": "2026-11-28",
         "futureUsefulEndDate": "2027-02-08",
         "daysUntilFutureUsefulStart": 0,
-        "daysUntilFutureUsefulEnd": 86
+        "daysUntilFutureUsefulEnd": 72
       },
       "ephemerisSummary": {
         "validStart": "2026-07-12T00:00:00Z",
@@ -239,15 +238,15 @@
         "sourceGeneratedAt": "2026-07-12T21:25:04Z",
         "sampleStepHours": 12,
         "sampleCount": 731,
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 15.151,
-        "currentSampleDate": "2026-11-14",
+        "currentMagnitudeEstimate": 15.162,
+        "currentSampleDate": "2026-11-28",
         "currentSampleStatus": "useful",
-        "firstFutureUsefulDate": "2026-11-14",
+        "firstFutureUsefulDate": "2026-11-28",
         "lastFutureUsefulDate": "2027-02-08",
         "daysUntilUsefulStart": 0,
-        "daysUntilUsefulEnd": 86,
+        "daysUntilUsefulEnd": 72,
         "brightestMagnitude": 13.2,
         "brightestDate": "2026-08-08",
         "faintestMagnitude": 19.22,
@@ -263,12 +262,12 @@
         }
       },
       "brightnessTrend": {
-        "currentMagnitude": 13.9,
-        "currentDate": "2026-11-21",
-        "currentPointID": "78P-2026-11-21-north-weekly-2",
-        "comparisonMagnitude": 13.9,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "78P-2026-11-14-north-weekly-1",
+        "currentMagnitude": 14.0,
+        "currentDate": "2026-12-05",
+        "currentPointID": "78P-2026-12-05-north-weekly-2",
+        "comparisonMagnitude": 14.0,
+        "comparisonDate": "2026-11-28",
+        "comparisonPointID": "78P-2026-11-28-north-weekly-1",
         "comparisonWindowDays": 7,
         "deltaMagnitude": 0.0,
         "direction": "stable",
@@ -278,9 +277,9 @@
       },
       "brightnessRange": {
         "lookbackDays": 90,
-        "availableStartDate": "2026-11-11",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 10,
+        "availableStartDate": "2026-11-07",
+        "availableEndDate": "2026-12-05",
+        "actualDaySpan": 28,
         "pointCount": 3,
         "containsProjection": true,
         "containsReportedObservation": true
@@ -289,8 +288,8 @@
       "fileName": "COMET_78P_v1.json",
       "path": "v1/packages/comet-details/shards/COMET_78P_v1.json",
       "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_78P_v1.json",
-      "checksum": "e0a7fa64d046af6a687cb36c2038f4d421bfc645e90084eb33814de435e231e8",
-      "byteSize": 7553,
+      "checksum": "8fc37ec608a10069eb734da5e205d508c41209485e44e6d05e7c18829219198e",
+      "byteSize": 7567,
       "observationCount": 3,
       "highlightCount": 0,
       "cachedImageCount": 2
@@ -305,20 +304,20 @@
       "visibilityState": "notCurrentlyUseful",
       "visibilitySummary": {
         "state": "notCurrentlyUseful",
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
         "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
+        "aerithCurrentDate": "2026-11-28",
         "aerithNextUsefulDate": null,
-        "aerithCurrentMagnitude": 15.2,
-        "aerithNextMagnitude": 15.2,
+        "aerithCurrentMagnitude": 15.3,
+        "aerithNextMagnitude": 15.3,
         "currentBestAltitudeDegreesByHemisphere": {
-          "north": -16.0,
+          "north": -12.0,
           "south": -12.0
         },
         "nextBestAltitudeDegreesByHemisphere": {
-          "north": -18.0,
-          "south": -16.0
+          "north": -7.0,
+          "south": -8.0
         },
         "futureUsefulStartDate": null,
         "futureUsefulEndDate": null,
@@ -332,10 +331,10 @@
         "sourceGeneratedAt": "2026-07-12T21:25:04Z",
         "sampleStepHours": 12,
         "sampleCount": 731,
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 16.186,
-        "currentSampleDate": "2026-11-14",
+        "currentMagnitudeEstimate": 16.263,
+        "currentSampleDate": "2026-11-28",
         "currentSampleStatus": "tooFaint",
         "firstFutureUsefulDate": null,
         "lastFutureUsefulDate": null,
@@ -356,12 +355,12 @@
         }
       },
       "brightnessTrend": {
-        "currentMagnitude": 15.2,
-        "currentDate": "2026-11-21",
-        "currentPointID": "C/2023R1-2026-11-21-north-weekly-2",
-        "comparisonMagnitude": 15.2,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "C/2023R1-2026-11-14-north-weekly-1",
+        "currentMagnitude": 15.3,
+        "currentDate": "2026-12-05",
+        "currentPointID": "C/2023R1-2026-12-05-north-weekly-2",
+        "comparisonMagnitude": 15.3,
+        "comparisonDate": "2026-11-28",
+        "comparisonPointID": "C/2023R1-2026-11-28-north-weekly-1",
         "comparisonWindowDays": 7,
         "deltaMagnitude": 0.0,
         "direction": "stable",
@@ -372,8 +371,8 @@
       "brightnessRange": {
         "lookbackDays": 90,
         "availableStartDate": "2026-09-19",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 63,
+        "availableEndDate": "2026-12-05",
+        "actualDaySpan": 77,
         "pointCount": 3,
         "containsProjection": true,
         "containsReportedObservation": true
@@ -382,8 +381,8 @@
       "fileName": "COMET_C_2023_R1_v1.json",
       "path": "v1/packages/comet-details/shards/COMET_C_2023_R1_v1.json",
       "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_C_2023_R1_v1.json",
-      "checksum": "002623719e4b00226161c4d2975b9472a98ba472827cdae15880c298e1bbff78",
-      "byteSize": 7776,
+      "checksum": "f8780b714e05b82f3fade0ca346c2f824dbe3e499d4b115c281bcc1582ef1b52",
+      "byteSize": 7774,
       "observationCount": 3,
       "highlightCount": 0,
       "cachedImageCount": 2
@@ -398,25 +397,25 @@
       "visibilityState": "current",
       "visibilitySummary": {
         "state": "current",
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
         "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
-        "aerithNextUsefulDate": "2026-11-21",
+        "aerithCurrentDate": "2026-11-28",
+        "aerithNextUsefulDate": "2026-12-05",
         "aerithCurrentMagnitude": 13.7,
         "aerithNextMagnitude": 13.7,
         "currentBestAltitudeDegreesByHemisphere": {
-          "north": 52.0,
-          "south": -14.0
+          "north": 46.0,
+          "south": -24.0
         },
         "nextBestAltitudeDegreesByHemisphere": {
-          "north": 49.0,
-          "south": -19.0
+          "north": 42.0,
+          "south": -29.0
         },
-        "futureUsefulStartDate": "2026-11-14",
+        "futureUsefulStartDate": "2026-11-28",
         "futureUsefulEndDate": "2027-07-12",
         "daysUntilFutureUsefulStart": 0,
-        "daysUntilFutureUsefulEnd": 240
+        "daysUntilFutureUsefulEnd": 226
       },
       "ephemerisSummary": {
         "validStart": "2026-07-12T00:00:00Z",
@@ -425,15 +424,15 @@
         "sourceGeneratedAt": "2026-07-12T21:25:04Z",
         "sampleStepHours": 12,
         "sampleCount": 731,
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 15.088,
-        "currentSampleDate": "2026-11-14",
+        "currentMagnitudeEstimate": 15.118,
+        "currentSampleDate": "2026-11-28",
         "currentSampleStatus": "useful",
-        "firstFutureUsefulDate": "2026-11-14",
+        "firstFutureUsefulDate": "2026-11-28",
         "lastFutureUsefulDate": "2027-07-12",
         "daysUntilUsefulStart": 0,
-        "daysUntilUsefulEnd": 240,
+        "daysUntilUsefulEnd": 226,
         "brightestMagnitude": 13.5,
         "brightestDate": "2026-08-08",
         "faintestMagnitude": 15.743,
@@ -450,11 +449,11 @@
       },
       "brightnessTrend": {
         "currentMagnitude": 13.7,
-        "currentDate": "2026-11-21",
-        "currentPointID": "C/2024J3-2026-11-21-north-weekly-2",
+        "currentDate": "2026-12-05",
+        "currentPointID": "C/2024J3-2026-12-05-north-weekly-2",
         "comparisonMagnitude": 13.7,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "C/2024J3-2026-11-14-north-weekly-1",
+        "comparisonDate": "2026-11-28",
+        "comparisonPointID": "C/2024J3-2026-11-28-north-weekly-1",
         "comparisonWindowDays": 7,
         "deltaMagnitude": 0.0,
         "direction": "stable",
@@ -465,8 +464,8 @@
       "brightnessRange": {
         "lookbackDays": 90,
         "availableStartDate": "2026-11-04",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 17,
+        "availableEndDate": "2026-12-05",
+        "actualDaySpan": 31,
         "pointCount": 3,
         "containsProjection": true,
         "containsReportedObservation": true
@@ -475,198 +474,10 @@
       "fileName": "COMET_C_2024_J3_v1.json",
       "path": "v1/packages/comet-details/shards/COMET_C_2024_J3_v1.json",
       "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_C_2024_J3_v1.json",
-      "checksum": "93ba3e992d5ad0331b0531a84c020e52b71fbacc573180be322090debcba1034",
+      "checksum": "81c80d5919c7649861e18cd183d0f6ddd4afef29b6553800dbeeb214576160ba",
       "byteSize": 8009,
       "observationCount": 3,
       "highlightCount": 0,
-      "cachedImageCount": 2
-    },
-    {
-      "stableID": "COMET:C_2025_R3",
-      "designation": "C/2025 R3",
-      "displayName": "C/2025 R3 (PANSTARRS)",
-      "aerithName": "C/2025 R3 ( PanSTARRS )",
-      "aliases": [],
-      "aerithDetailURL": "http://www.aerith.net/comet/catalog/2025R3/2025R3.html",
-      "visibilityState": "notCurrentlyUseful",
-      "visibilitySummary": {
-        "state": "notCurrentlyUseful",
-        "referenceDate": "2026-11-14",
-        "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
-        "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
-        "aerithNextUsefulDate": null,
-        "aerithCurrentMagnitude": 17.9,
-        "aerithNextMagnitude": 18.0,
-        "currentBestAltitudeDegreesByHemisphere": {
-          "north": 21.0,
-          "south": 89.0
-        },
-        "nextBestAltitudeDegreesByHemisphere": {
-          "north": 20.0,
-          "south": 90.0
-        },
-        "futureUsefulStartDate": null,
-        "futureUsefulEndDate": null,
-        "daysUntilFutureUsefulStart": null,
-        "daysUntilFutureUsefulEnd": null
-      },
-      "ephemerisSummary": {
-        "validStart": "2026-07-12T00:00:00Z",
-        "validEnd": "2027-07-12T00:00:00Z",
-        "sourcePackageVersion": "comet-snapshot-v1-2026-08-16-cobs-horizons-20-aerith",
-        "sourceGeneratedAt": "2026-07-12T21:25:04Z",
-        "sampleStepHours": 12,
-        "sampleCount": 731,
-        "referenceDate": "2026-11-14",
-        "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 20.113,
-        "currentSampleDate": "2026-11-14",
-        "currentSampleStatus": "tooFaint",
-        "firstFutureUsefulDate": null,
-        "lastFutureUsefulDate": null,
-        "daysUntilUsefulStart": null,
-        "daysUntilUsefulEnd": null,
-        "brightestMagnitude": 13.6,
-        "brightestDate": "2026-08-08",
-        "faintestMagnitude": 24.565,
-        "faintestDate": "2027-07-12"
-      },
-      "classification": {
-        "orbitalFamily": "long_period",
-        "inclinationClass": "retrograde",
-        "returnStatus": "non_periodic_or_uncertain",
-        "source": {
-          "orbitClass": "Long-period Comet",
-          "jplOrbitClassCode": "HYP"
-        }
-      },
-      "brightnessTrend": {
-        "currentMagnitude": 18.0,
-        "currentDate": "2026-11-21",
-        "currentPointID": "C/2025R3-2026-11-21-north-weekly-2",
-        "comparisonMagnitude": 17.9,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "C/2025R3-2026-11-14-north-weekly-1",
-        "comparisonWindowDays": 7,
-        "deltaMagnitude": 0.1,
-        "direction": "stable",
-        "isNotable": false,
-        "notableChangeThresholdMagnitude": 1.0,
-        "notableObservationIDs": []
-      },
-      "brightnessRange": {
-        "lookbackDays": 90,
-        "availableStartDate": "2026-11-14",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 7,
-        "pointCount": 2,
-        "containsProjection": true,
-        "containsReportedObservation": false
-      },
-      "shardID": "COMET_C_2025_R3",
-      "fileName": "COMET_C_2025_R3_v1.json",
-      "path": "v1/packages/comet-details/shards/COMET_C_2025_R3_v1.json",
-      "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_C_2025_R3_v1.json",
-      "checksum": "2260cfdc4d235ddc4374fbb4af76f740cd5e94281847994656ac1fded8b469e3",
-      "byteSize": 6654,
-      "observationCount": 2,
-      "highlightCount": 0,
-      "cachedImageCount": 2
-    },
-    {
-      "stableID": "COMET:169P",
-      "designation": "169P",
-      "displayName": "169P/NEAT",
-      "aerithName": "169P/NEAT",
-      "aliases": [],
-      "aerithDetailURL": "http://www.aerith.net/comet/catalog/0169P/2026.html",
-      "visibilityState": "notCurrentlyUseful",
-      "visibilitySummary": {
-        "state": "notCurrentlyUseful",
-        "referenceDate": "2026-11-14",
-        "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
-        "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
-        "aerithNextUsefulDate": null,
-        "aerithCurrentMagnitude": 17.9,
-        "aerithNextMagnitude": 18.1,
-        "currentBestAltitudeDegreesByHemisphere": {
-          "north": 33.0,
-          "south": 17.0
-        },
-        "nextBestAltitudeDegreesByHemisphere": {
-          "north": 35.0,
-          "south": 19.0
-        },
-        "futureUsefulStartDate": null,
-        "futureUsefulEndDate": null,
-        "daysUntilFutureUsefulStart": null,
-        "daysUntilFutureUsefulEnd": null
-      },
-      "ephemerisSummary": {
-        "validStart": "2026-07-12T00:00:00Z",
-        "validEnd": "2027-07-12T00:00:00Z",
-        "sourcePackageVersion": "comet-snapshot-v1-2026-08-16-cobs-horizons-20-aerith",
-        "sourceGeneratedAt": "2026-07-12T21:25:04Z",
-        "sampleStepHours": 12,
-        "sampleCount": 731,
-        "referenceDate": "2026-11-14",
-        "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 17.615,
-        "currentSampleDate": "2026-11-14",
-        "currentSampleStatus": "tooFaint",
-        "firstFutureUsefulDate": null,
-        "lastFutureUsefulDate": null,
-        "daysUntilUsefulStart": null,
-        "daysUntilUsefulEnd": null,
-        "brightestMagnitude": 10.7,
-        "brightestDate": "2026-08-22",
-        "faintestMagnitude": 21.951,
-        "faintestDate": "2027-07-12"
-      },
-      "classification": {
-        "orbitalFamily": "jupiter_family",
-        "inclinationClass": "low_inclination",
-        "returnStatus": "returning",
-        "source": {
-          "orbitClass": "Periodic Comet",
-          "jplOrbitClassCode": "JFc"
-        }
-      },
-      "brightnessTrend": {
-        "currentMagnitude": 18.1,
-        "currentDate": "2026-11-21",
-        "currentPointID": "169P-2026-11-21-north-weekly-2",
-        "comparisonMagnitude": 17.9,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "169P-2026-11-14-north-weekly-1",
-        "comparisonWindowDays": 7,
-        "deltaMagnitude": 0.2,
-        "direction": "stable",
-        "isNotable": false,
-        "notableChangeThresholdMagnitude": 1.0,
-        "notableObservationIDs": [
-          "169P-2026-11-03-report-2"
-        ]
-      },
-      "brightnessRange": {
-        "lookbackDays": 90,
-        "availableStartDate": "2026-11-03",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 18,
-        "pointCount": 3,
-        "containsProjection": true,
-        "containsReportedObservation": true
-      },
-      "shardID": "COMET_169P",
-      "fileName": "COMET_169P_v1.json",
-      "path": "v1/packages/comet-details/shards/COMET_169P_v1.json",
-      "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_169P_v1.json",
-      "checksum": "2b06c19354ed35412e176d2e815dc160fb6ab324c711b5c188877e5627cb005a",
-      "byteSize": 9190,
-      "observationCount": 4,
-      "highlightCount": 2,
       "cachedImageCount": 2
     },
     {
@@ -679,20 +490,20 @@
       "visibilityState": "current",
       "visibilitySummary": {
         "state": "current",
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
         "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
-        "aerithNextUsefulDate": "2026-11-21",
-        "aerithCurrentMagnitude": 15.4,
+        "aerithCurrentDate": "2026-11-28",
+        "aerithNextUsefulDate": "2026-12-05",
+        "aerithCurrentMagnitude": 15.5,
         "aerithNextMagnitude": 15.5,
         "currentBestAltitudeDegreesByHemisphere": {
-          "north": 26.0,
-          "south": -5.0
+          "north": 32.0,
+          "south": 1.0
         },
         "nextBestAltitudeDegreesByHemisphere": {
-          "north": 29.0,
-          "south": -2.0
+          "north": 35.0,
+          "south": 4.0
         },
         "futureUsefulStartDate": null,
         "futureUsefulEndDate": null,
@@ -706,10 +517,10 @@
         "sourceGeneratedAt": "2026-07-12T21:25:04Z",
         "sampleStepHours": 12,
         "sampleCount": 731,
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 16.767,
-        "currentSampleDate": "2026-11-14",
+        "currentMagnitudeEstimate": 16.779,
+        "currentSampleDate": "2026-11-28",
         "currentSampleStatus": "tooFaint",
         "firstFutureUsefulDate": null,
         "lastFutureUsefulDate": null,
@@ -731,13 +542,13 @@
       },
       "brightnessTrend": {
         "currentMagnitude": 15.5,
-        "currentDate": "2026-11-21",
-        "currentPointID": "123P-2026-11-21-north-weekly-2",
-        "comparisonMagnitude": 15.4,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "123P-2026-11-14-north-weekly-1",
+        "currentDate": "2026-12-05",
+        "currentPointID": "123P-2026-12-05-north-weekly-2",
+        "comparisonMagnitude": 15.5,
+        "comparisonDate": "2026-11-28",
+        "comparisonPointID": "123P-2026-11-28-north-weekly-1",
         "comparisonWindowDays": 7,
-        "deltaMagnitude": 0.1,
+        "deltaMagnitude": 0.0,
         "direction": "stable",
         "isNotable": false,
         "notableChangeThresholdMagnitude": 1.0,
@@ -746,8 +557,8 @@
       "brightnessRange": {
         "lookbackDays": 90,
         "availableStartDate": "2026-11-04",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 17,
+        "availableEndDate": "2026-12-05",
+        "actualDaySpan": 31,
         "pointCount": 3,
         "containsProjection": true,
         "containsReportedObservation": true
@@ -756,8 +567,8 @@
       "fileName": "COMET_123P_v1.json",
       "path": "v1/packages/comet-details/shards/COMET_123P_v1.json",
       "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_123P_v1.json",
-      "checksum": "a0e8086b2e2f2fd260f6cf634d9d703932994a110fd872e877dae0c1328b9e0f",
-      "byteSize": 7841,
+      "checksum": "4ce3176b6b9ece21faa26990e09c5d203d9b8a5aac9f01a416c1a92fc5b19371",
+      "byteSize": 7801,
       "observationCount": 3,
       "highlightCount": 0,
       "cachedImageCount": 2
@@ -772,25 +583,25 @@
       "visibilityState": "current",
       "visibilitySummary": {
         "state": "current",
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
         "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
-        "aerithNextUsefulDate": "2026-11-21",
+        "aerithCurrentDate": "2026-11-28",
+        "aerithNextUsefulDate": "2026-12-05",
         "aerithCurrentMagnitude": 10.8,
-        "aerithNextMagnitude": 10.8,
+        "aerithNextMagnitude": 10.9,
         "currentBestAltitudeDegreesByHemisphere": {
-          "north": 53.0,
-          "south": 9.0
+          "north": 42.0,
+          "south": -9.0
         },
         "nextBestAltitudeDegreesByHemisphere": {
-          "north": 47.0,
-          "south": 0.0
+          "north": 36.0,
+          "south": -18.0
         },
-        "futureUsefulStartDate": "2026-11-14",
+        "futureUsefulStartDate": "2026-11-28",
         "futureUsefulEndDate": "2027-03-24",
         "daysUntilFutureUsefulStart": 0,
-        "daysUntilFutureUsefulEnd": 130
+        "daysUntilFutureUsefulEnd": 116
       },
       "ephemerisSummary": {
         "validStart": "2026-07-12T00:00:00Z",
@@ -799,15 +610,15 @@
         "sourceGeneratedAt": "2026-07-12T21:25:04Z",
         "sampleStepHours": 12,
         "sampleCount": 731,
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 13.078,
-        "currentSampleDate": "2026-11-14",
+        "currentMagnitudeEstimate": 13.427,
+        "currentSampleDate": "2026-11-28",
         "currentSampleStatus": "useful",
-        "firstFutureUsefulDate": "2026-11-14",
+        "firstFutureUsefulDate": "2026-11-28",
         "lastFutureUsefulDate": "2027-03-24",
         "daysUntilUsefulStart": 0,
-        "daysUntilUsefulEnd": 130,
+        "daysUntilUsefulEnd": 116,
         "brightestMagnitude": 11.945,
         "brightestDate": "2026-10-06",
         "faintestMagnitude": 19.664,
@@ -823,14 +634,14 @@
         }
       },
       "brightnessTrend": {
-        "currentMagnitude": 10.8,
-        "currentDate": "2026-11-21",
-        "currentPointID": "161P-2026-11-21-north-weekly-2",
+        "currentMagnitude": 10.9,
+        "currentDate": "2026-12-05",
+        "currentPointID": "161P-2026-12-05-north-weekly-2",
         "comparisonMagnitude": 10.8,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "161P-2026-11-14-north-weekly-1",
+        "comparisonDate": "2026-11-28",
+        "comparisonPointID": "161P-2026-11-28-north-weekly-1",
         "comparisonWindowDays": 7,
-        "deltaMagnitude": 0.0,
+        "deltaMagnitude": 0.1,
         "direction": "stable",
         "isNotable": false,
         "notableChangeThresholdMagnitude": 1.0,
@@ -838,9 +649,9 @@
       },
       "brightnessRange": {
         "lookbackDays": 90,
-        "availableStartDate": "2026-11-12",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 9,
+        "availableStartDate": "2026-11-22",
+        "availableEndDate": "2026-12-05",
+        "actualDaySpan": 13,
         "pointCount": 3,
         "containsProjection": true,
         "containsReportedObservation": true
@@ -849,8 +660,8 @@
       "fileName": "COMET_161P_v1.json",
       "path": "v1/packages/comet-details/shards/COMET_161P_v1.json",
       "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_161P_v1.json",
-      "checksum": "67007b4799f66736e07f97686030aa25f54206439d53ecab3cabd843615d63bc",
-      "byteSize": 7904,
+      "checksum": "d5382ea66e63cc26402b2943ff74949b33a3d1f12e873f5d3857ac9c081111e7",
+      "byteSize": 7926,
       "observationCount": 3,
       "highlightCount": 0,
       "cachedImageCount": 2
@@ -865,25 +676,25 @@
       "visibilityState": "current",
       "visibilitySummary": {
         "state": "current",
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
         "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
-        "aerithNextUsefulDate": "2026-11-21",
-        "aerithCurrentMagnitude": 12.3,
-        "aerithNextMagnitude": 12.2,
+        "aerithCurrentDate": "2026-11-28",
+        "aerithNextUsefulDate": "2026-12-05",
+        "aerithCurrentMagnitude": 12.2,
+        "aerithNextMagnitude": 12.1,
         "currentBestAltitudeDegreesByHemisphere": {
-          "north": 42.0,
-          "south": 68.0
+          "north": 43.0,
+          "south": 67.0
         },
         "nextBestAltitudeDegreesByHemisphere": {
-          "north": 42.0,
-          "south": 68.0
+          "north": 43.0,
+          "south": 67.0
         },
-        "futureUsefulStartDate": "2026-11-14",
+        "futureUsefulStartDate": "2026-11-28",
         "futureUsefulEndDate": "2027-07-12",
         "daysUntilFutureUsefulStart": 0,
-        "daysUntilFutureUsefulEnd": 240
+        "daysUntilFutureUsefulEnd": 226
       },
       "ephemerisSummary": {
         "validStart": "2026-07-12T00:00:00Z",
@@ -892,15 +703,15 @@
         "sourceGeneratedAt": "2026-07-12T21:25:04Z",
         "sampleStepHours": 12,
         "sampleCount": 731,
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 13.323,
-        "currentSampleDate": "2026-11-14",
+        "currentMagnitudeEstimate": 13.205,
+        "currentSampleDate": "2026-11-28",
         "currentSampleStatus": "useful",
-        "firstFutureUsefulDate": "2026-11-14",
+        "firstFutureUsefulDate": "2026-11-28",
         "lastFutureUsefulDate": "2027-07-12",
         "daysUntilUsefulStart": 0,
-        "daysUntilUsefulEnd": 240,
+        "daysUntilUsefulEnd": 226,
         "brightestMagnitude": 12.8,
         "brightestDate": "2026-08-22",
         "faintestMagnitude": 14.628,
@@ -916,12 +727,12 @@
         }
       },
       "brightnessTrend": {
-        "currentMagnitude": 12.2,
-        "currentDate": "2026-11-21",
-        "currentPointID": "C/2024T5-2026-11-21-north-weekly-2",
-        "comparisonMagnitude": 12.3,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "C/2024T5-2026-11-14-north-weekly-1",
+        "currentMagnitude": 12.1,
+        "currentDate": "2026-12-05",
+        "currentPointID": "C/2024T5-2026-12-05-north-weekly-2",
+        "comparisonMagnitude": 12.2,
+        "comparisonDate": "2026-11-28",
+        "comparisonPointID": "C/2024T5-2026-11-28-north-weekly-1",
         "comparisonWindowDays": 7,
         "deltaMagnitude": -0.1,
         "direction": "stable",
@@ -931,9 +742,9 @@
       },
       "brightnessRange": {
         "lookbackDays": 90,
-        "availableStartDate": "2026-10-22",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 30,
+        "availableStartDate": "2026-11-21",
+        "availableEndDate": "2026-12-05",
+        "actualDaySpan": 14,
         "pointCount": 3,
         "containsProjection": true,
         "containsReportedObservation": true
@@ -942,7 +753,7 @@
       "fileName": "COMET_C_2024_T5_v1.json",
       "path": "v1/packages/comet-details/shards/COMET_C_2024_T5_v1.json",
       "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_C_2024_T5_v1.json",
-      "checksum": "3ad61305b803952004c5fe77bc1f60e1949efae58affda229dcdf580c77a8f6f",
+      "checksum": "614d710d6b7db02a75f55c2c4dc4af8efc3871ca0b19325e891642bd34ab6bd1",
       "byteSize": 7760,
       "observationCount": 3,
       "highlightCount": 0,
@@ -958,25 +769,25 @@
       "visibilityState": "current",
       "visibilitySummary": {
         "state": "current",
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
         "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
-        "aerithNextUsefulDate": "2026-11-21",
-        "aerithCurrentMagnitude": 14.7,
-        "aerithNextMagnitude": 15.0,
+        "aerithCurrentDate": "2026-11-28",
+        "aerithNextUsefulDate": "2026-12-05",
+        "aerithCurrentMagnitude": 15.3,
+        "aerithNextMagnitude": 15.6,
         "currentBestAltitudeDegreesByHemisphere": {
-          "north": 74.0,
-          "south": 4.0
+          "north": 72.0,
+          "south": 2.0
         },
         "nextBestAltitudeDegreesByHemisphere": {
-          "north": 73.0,
-          "south": 3.0
+          "north": 72.0,
+          "south": 2.0
         },
-        "futureUsefulStartDate": "2026-11-14",
-        "futureUsefulEndDate": "2026-11-16",
-        "daysUntilFutureUsefulStart": 0,
-        "daysUntilFutureUsefulEnd": 2
+        "futureUsefulStartDate": null,
+        "futureUsefulEndDate": null,
+        "daysUntilFutureUsefulStart": null,
+        "daysUntilFutureUsefulEnd": null
       },
       "ephemerisSummary": {
         "validStart": "2026-07-12T00:00:00Z",
@@ -985,15 +796,15 @@
         "sourceGeneratedAt": "2026-07-12T21:25:04Z",
         "sampleStepHours": 12,
         "sampleCount": 731,
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 15.951,
-        "currentSampleDate": "2026-11-14",
-        "currentSampleStatus": "useful",
-        "firstFutureUsefulDate": "2026-11-14",
-        "lastFutureUsefulDate": "2026-11-16",
-        "daysUntilUsefulStart": 0,
-        "daysUntilUsefulEnd": 2,
+        "currentMagnitudeEstimate": 16.271,
+        "currentSampleDate": "2026-11-28",
+        "currentSampleStatus": "tooFaint",
+        "firstFutureUsefulDate": null,
+        "lastFutureUsefulDate": null,
+        "daysUntilUsefulStart": null,
+        "daysUntilUsefulEnd": null,
         "brightestMagnitude": 13.0,
         "brightestDate": "2026-08-22",
         "faintestMagnitude": 22.734,
@@ -1009,26 +820,26 @@
         }
       },
       "brightnessTrend": {
-        "currentMagnitude": 15.0,
-        "currentDate": "2026-11-21",
-        "currentPointID": "260P-2026-11-21-north-weekly-2",
-        "comparisonMagnitude": 14.7,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "260P-2026-11-14-north-weekly-1",
+        "currentMagnitude": 15.6,
+        "currentDate": "2026-12-05",
+        "currentPointID": "260P-2026-12-05-north-weekly-2",
+        "comparisonMagnitude": 15.3,
+        "comparisonDate": "2026-11-28",
+        "comparisonPointID": "260P-2026-11-28-north-weekly-1",
         "comparisonWindowDays": 7,
         "deltaMagnitude": 0.3,
         "direction": "fading",
         "isNotable": false,
         "notableChangeThresholdMagnitude": 1.0,
         "notableObservationIDs": [
-          "260P-2026-11-04-report-1"
+          "260P-2026-11-22-report-1"
         ]
       },
       "brightnessRange": {
         "lookbackDays": 90,
-        "availableStartDate": "2026-11-04",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 17,
+        "availableStartDate": "2026-11-22",
+        "availableEndDate": "2026-12-05",
+        "actualDaySpan": 13,
         "pointCount": 3,
         "containsProjection": true,
         "containsReportedObservation": true
@@ -1037,103 +848,10 @@
       "fileName": "COMET_260P_v1.json",
       "path": "v1/packages/comet-details/shards/COMET_260P_v1.json",
       "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_260P_v1.json",
-      "checksum": "dc04fe6afa9adaa366daffc671fe7ca60073969836a206242d941bd518a1b05b",
-      "byteSize": 8155,
+      "checksum": "c371b9250c4d2145c85e7d66c7b720d57e50972409d44e7db329efae1e72da09",
+      "byteSize": 8129,
       "observationCount": 3,
       "highlightCount": 1,
-      "cachedImageCount": 2
-    },
-    {
-      "stableID": "COMET:C_2021_G2",
-      "designation": "C/2021 G2",
-      "displayName": "C/2021 G2 (ATLAS)",
-      "aerithName": "C/2021 G2 ( ATLAS )",
-      "aliases": [],
-      "aerithDetailURL": "http://www.aerith.net/comet/catalog/2021G2/2021G2.html",
-      "visibilityState": "notCurrentlyUseful",
-      "visibilitySummary": {
-        "state": "notCurrentlyUseful",
-        "referenceDate": "2026-11-14",
-        "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
-        "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
-        "aerithNextUsefulDate": null,
-        "aerithCurrentMagnitude": 16.6,
-        "aerithNextMagnitude": 16.6,
-        "currentBestAltitudeDegreesByHemisphere": {
-          "north": 26.0,
-          "south": -11.0
-        },
-        "nextBestAltitudeDegreesByHemisphere": {
-          "north": 22.0,
-          "south": -18.0
-        },
-        "futureUsefulStartDate": null,
-        "futureUsefulEndDate": null,
-        "daysUntilFutureUsefulStart": null,
-        "daysUntilFutureUsefulEnd": null
-      },
-      "ephemerisSummary": {
-        "validStart": "2026-07-12T00:00:00Z",
-        "validEnd": "2027-07-12T00:00:00Z",
-        "sourcePackageVersion": "comet-snapshot-v1-2026-08-16-cobs-horizons-20-aerith",
-        "sourceGeneratedAt": "2026-07-12T21:25:04Z",
-        "sampleStepHours": 12,
-        "sampleCount": 731,
-        "referenceDate": "2026-11-14",
-        "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 17.328,
-        "currentSampleDate": "2026-11-14",
-        "currentSampleStatus": "tooFaint",
-        "firstFutureUsefulDate": null,
-        "lastFutureUsefulDate": null,
-        "daysUntilUsefulStart": null,
-        "daysUntilUsefulEnd": null,
-        "brightestMagnitude": 15.8,
-        "brightestDate": "2026-08-08",
-        "faintestMagnitude": 17.707,
-        "faintestDate": "2027-07-12"
-      },
-      "classification": {
-        "orbitalFamily": "long_period",
-        "inclinationClass": "moderate_inclination",
-        "returnStatus": "non_periodic_or_uncertain",
-        "source": {
-          "orbitClass": "Long-period Comet",
-          "jplOrbitClassCode": "HYP"
-        }
-      },
-      "brightnessTrend": {
-        "currentMagnitude": 16.6,
-        "currentDate": "2026-11-21",
-        "currentPointID": "C/2021G2-2026-11-21-north-weekly-2",
-        "comparisonMagnitude": 16.6,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "C/2021G2-2026-11-14-north-weekly-1",
-        "comparisonWindowDays": 7,
-        "deltaMagnitude": 0.0,
-        "direction": "stable",
-        "isNotable": false,
-        "notableChangeThresholdMagnitude": 1.0,
-        "notableObservationIDs": []
-      },
-      "brightnessRange": {
-        "lookbackDays": 90,
-        "availableStartDate": "2026-11-03",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 18,
-        "pointCount": 3,
-        "containsProjection": true,
-        "containsReportedObservation": true
-      },
-      "shardID": "COMET_C_2021_G2",
-      "fileName": "COMET_C_2021_G2_v1.json",
-      "path": "v1/packages/comet-details/shards/COMET_C_2021_G2_v1.json",
-      "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_C_2021_G2_v1.json",
-      "checksum": "742f19466b1b24e065df11b808c398af8c872f8518f3da02fd56723597190a77",
-      "byteSize": 8018,
-      "observationCount": 3,
-      "highlightCount": 0,
       "cachedImageCount": 2
     },
     {
@@ -1146,16 +864,16 @@
       "visibilityState": "current",
       "visibilitySummary": {
         "state": "current",
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
         "usefulMagnitudeLimit": 16.0,
-        "aerithCurrentDate": "2026-11-14",
-        "aerithNextUsefulDate": "2026-11-21",
-        "aerithCurrentMagnitude": 14.7,
-        "aerithNextMagnitude": 15.0,
+        "aerithCurrentDate": "2026-11-28",
+        "aerithNextUsefulDate": "2026-12-05",
+        "aerithCurrentMagnitude": 15.2,
+        "aerithNextMagnitude": 15.4,
         "currentBestAltitudeDegreesByHemisphere": {
-          "north": 68.0,
-          "south": 42.0
+          "north": 67.0,
+          "south": 43.0
         },
         "nextBestAltitudeDegreesByHemisphere": {
           "north": 67.0,
@@ -1173,10 +891,10 @@
         "sourceGeneratedAt": "2026-07-12T21:25:04Z",
         "sampleStepHours": 12,
         "sampleCount": 731,
-        "referenceDate": "2026-11-14",
+        "referenceDate": "2026-11-28",
         "usefulMagnitudeLimit": 16.0,
-        "currentMagnitudeEstimate": 17.014,
-        "currentSampleDate": "2026-11-14",
+        "currentMagnitudeEstimate": 17.36,
+        "currentSampleDate": "2026-11-28",
         "currentSampleStatus": "tooFaint",
         "firstFutureUsefulDate": null,
         "lastFutureUsefulDate": null,
@@ -1197,26 +915,26 @@
         }
       },
       "brightnessTrend": {
-        "currentMagnitude": 15.0,
-        "currentDate": "2026-11-21",
-        "currentPointID": "88P-2026-11-21-north-weekly-2",
-        "comparisonMagnitude": 14.7,
-        "comparisonDate": "2026-11-14",
-        "comparisonPointID": "88P-2026-11-14-north-weekly-1",
+        "currentMagnitude": 15.4,
+        "currentDate": "2026-12-05",
+        "currentPointID": "88P-2026-12-05-north-weekly-2",
+        "comparisonMagnitude": 15.2,
+        "comparisonDate": "2026-11-28",
+        "comparisonPointID": "88P-2026-11-28-north-weekly-1",
         "comparisonWindowDays": 7,
-        "deltaMagnitude": 0.3,
-        "direction": "fading",
+        "deltaMagnitude": 0.2,
+        "direction": "stable",
         "isNotable": false,
         "notableChangeThresholdMagnitude": 1.0,
         "notableObservationIDs": [
-          "88P-2026-11-10-report-1"
+          "88P-2026-11-13-report-1"
         ]
       },
       "brightnessRange": {
         "lookbackDays": 90,
-        "availableStartDate": "2026-11-10",
-        "availableEndDate": "2026-11-21",
-        "actualDaySpan": 11,
+        "availableStartDate": "2026-11-13",
+        "availableEndDate": "2026-12-05",
+        "actualDaySpan": 22,
         "pointCount": 3,
         "containsProjection": true,
         "containsReportedObservation": true
@@ -1225,8 +943,8 @@
       "fileName": "COMET_88P_v1.json",
       "path": "v1/packages/comet-details/shards/COMET_88P_v1.json",
       "url": "https://metadata.astroguide.space/v1/packages/comet-details/shards/COMET_88P_v1.json",
-      "checksum": "aa5c83d415cf8027f185ace9617d1c047c7211b8d225df46afa138b8ba77a3f8",
-      "byteSize": 8015,
+      "checksum": "482e40ee046c9e29b09c88f1c45ef093d229bed401a37577cf060e071fd5dce7",
+      "byteSize": 8198,
       "observationCount": 3,
       "highlightCount": 1,
       "cachedImageCount": 2

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "packageFamily": "cometDetailMetadata",
-  "packageVersion": "comet-detail-metadata-v1-20261123-aerith",
+  "packageVersion": "comet-detail-metadata-v1-20261130-aerith",
   "packageRole": "comet",
   "shardID": "COMET_C_2023_R1",
   "record": {
@@ -10,23 +10,23 @@
     "displayName": "C/2023 R1 (PANSTARRS)",
     "aerithName": "C/2023 R1 ( PanSTARRS )",
     "detailURL": "http://www.aerith.net/comet/catalog/2023R1/2023R1.html",
-    "generatedAt": "2026-11-23T10:27:20Z",
+    "generatedAt": "2026-11-30T10:28:28Z",
     "visibilitySummary": {
       "state": "notCurrentlyUseful",
-      "referenceDate": "2026-11-14",
+      "referenceDate": "2026-11-28",
       "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
       "usefulMagnitudeLimit": 16.0,
-      "aerithCurrentDate": "2026-11-14",
+      "aerithCurrentDate": "2026-11-28",
       "aerithNextUsefulDate": null,
-      "aerithCurrentMagnitude": 15.2,
-      "aerithNextMagnitude": 15.2,
+      "aerithCurrentMagnitude": 15.3,
+      "aerithNextMagnitude": 15.3,
       "currentBestAltitudeDegreesByHemisphere": {
-        "north": -16.0,
+        "north": -12.0,
         "south": -12.0
       },
       "nextBestAltitudeDegreesByHemisphere": {
-        "north": -18.0,
-        "south": -16.0
+        "north": -7.0,
+        "south": -8.0
       },
       "futureUsefulStartDate": null,
       "futureUsefulEndDate": null,
@@ -40,10 +40,10 @@
       "sourceGeneratedAt": "2026-07-12T21:25:04Z",
       "sampleStepHours": 12,
       "sampleCount": 731,
-      "referenceDate": "2026-11-14",
+      "referenceDate": "2026-11-28",
       "usefulMagnitudeLimit": 16.0,
-      "currentMagnitudeEstimate": 16.186,
-      "currentSampleDate": "2026-11-14",
+      "currentMagnitudeEstimate": 16.263,
+      "currentSampleDate": "2026-11-28",
       "currentSampleStatus": "tooFaint",
       "firstFutureUsefulDate": null,
       "lastFutureUsefulDate": null,
@@ -68,7 +68,7 @@
       "sourceURL": "http://www.aerith.net/comet/weekly/current.html",
       "detailURL": "http://www.aerith.net/comet/catalog/2023R1/2023R1.html",
       "attribution": "Source: Aerith / Seiichi Yoshida",
-      "generatedAt": "2026-11-23T10:27:20Z",
+      "generatedAt": "2026-11-30T10:28:28Z",
       "permissionReceived": "2026-08-15"
     },
     "media": {
@@ -107,23 +107,23 @@
         "isProjection": false,
         "sourceLabel": "Aerith reported magnitude",
         "sourceURL": "http://www.aerith.net/comet/catalog/2023R1/2023R1.html",
-        "commentary": "Now it is 14.7 mag (Sept. 19, Mike Olason). It stays 15 mag for a while. Now it is not observable. It will appear in December."
+        "commentary": "Now it is 14.7 mag (Sept. 19, Mike Olason). It stays 15 mag for a while. Now it is not observable. It will be observable soon."
       },
       {
-        "id": "C/2023R1-2026-11-14-north-weekly-1",
-        "date": "2026-11-14",
-        "magnitude": 15.2,
+        "id": "C/2023R1-2026-11-28-north-weekly-1",
+        "date": "2026-11-28",
+        "magnitude": 15.3,
         "qualifier": "weekly-estimate",
         "estimateKind": "current",
         "isProjection": false,
         "sourceLabel": "Aerith weekly bright-comet table (north)",
         "sourceURL": "http://www.aerith.net/comet/weekly/current.html",
-        "magnitudeDelta": 0.5
+        "magnitudeDelta": 0.6
       },
       {
-        "id": "C/2023R1-2026-11-21-north-weekly-2",
-        "date": "2026-11-21",
-        "magnitude": 15.2,
+        "id": "C/2023R1-2026-12-05-north-weekly-2",
+        "date": "2026-12-05",
+        "magnitude": 15.3,
         "qualifier": "weekly-estimate",
         "estimateKind": "projection",
         "isProjection": true,
@@ -135,8 +135,8 @@
     "brightnessChart": {
       "lookbackDays": 90,
       "availableStartDate": "2026-09-19",
-      "availableEndDate": "2026-11-21",
-      "actualDaySpan": 63,
+      "availableEndDate": "2026-12-05",
+      "actualDaySpan": 77,
       "pointCount": 3,
       "containsProjection": true,
       "containsReportedObservation": true,
@@ -150,23 +150,23 @@
           "isProjection": false,
           "sourceLabel": "Aerith reported magnitude",
           "sourceURL": "http://www.aerith.net/comet/catalog/2023R1/2023R1.html",
-          "commentary": "Now it is 14.7 mag (Sept. 19, Mike Olason). It stays 15 mag for a while. Now it is not observable. It will appear in December."
+          "commentary": "Now it is 14.7 mag (Sept. 19, Mike Olason). It stays 15 mag for a while. Now it is not observable. It will be observable soon."
         },
         {
-          "id": "C/2023R1-2026-11-14-north-weekly-1",
-          "date": "2026-11-14",
-          "magnitude": 15.2,
+          "id": "C/2023R1-2026-11-28-north-weekly-1",
+          "date": "2026-11-28",
+          "magnitude": 15.3,
           "qualifier": "weekly-estimate",
           "estimateKind": "current",
           "isProjection": false,
           "sourceLabel": "Aerith weekly bright-comet table (north)",
           "sourceURL": "http://www.aerith.net/comet/weekly/current.html",
-          "magnitudeDelta": 0.5
+          "magnitudeDelta": 0.6
         },
         {
-          "id": "C/2023R1-2026-11-21-north-weekly-2",
-          "date": "2026-11-21",
-          "magnitude": 15.2,
+          "id": "C/2023R1-2026-12-05-north-weekly-2",
+          "date": "2026-12-05",
+          "magnitude": 15.3,
           "qualifier": "weekly-estimate",
           "estimateKind": "projection",
           "isProjection": true,
@@ -177,12 +177,12 @@
       ]
     },
     "brightnessTrend": {
-      "currentMagnitude": 15.2,
-      "currentDate": "2026-11-21",
-      "currentPointID": "C/2023R1-2026-11-21-north-weekly-2",
-      "comparisonMagnitude": 15.2,
-      "comparisonDate": "2026-11-14",
-      "comparisonPointID": "C/2023R1-2026-11-14-north-weekly-1",
+      "currentMagnitude": 15.3,
+      "currentDate": "2026-12-05",
+      "currentPointID": "C/2023R1-2026-12-05-north-weekly-2",
+      "comparisonMagnitude": 15.3,
+      "comparisonDate": "2026-11-28",
+      "comparisonPointID": "C/2023R1-2026-11-28-north-weekly-1",
       "comparisonWindowDays": 7,
       "deltaMagnitude": 0.0,
       "direction": "stable",

@@ -198,15 +198,15 @@
     },
     {
       "family": "cometDetailMetadata",
-      "packageVersion": "comet-detail-metadata-v1-20261123-aerith",
+      "packageVersion": "comet-detail-metadata-v1-20261130-aerith",
       "payloadSchemaVersion": 1,
       "packageURL": "https://metadata.astroguide.space/v1/packages/comet-details/comet_detail_metadata_v1.json",
       "checksum": {
         "algorithm": "sha256",
-        "value": "07e2755b5d20e986ef049d17875cc214ce79c9260790e4a95b5aac89ef6ec1d0"
+        "value": "6ec051dd87fcdf791cb663f60a9751521c7fbd622b8bebef2e26dd557dd0a76c"
       },
-      "byteSize": 45604,
-      "recordCount": 13,
+      "byteSize": 35047,
+      "recordCount": 10,
       "minSupportedAppVersion": "1.4.1",
       "minSupportedBuild": "1",
       "cacheTTLSeconds": 604800,
