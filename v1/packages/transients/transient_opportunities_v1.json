@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "packageFamily": "transientEventFeed",
-  "packageVersion": "transient-event-feed-v1-20261204T132233Z-classified-score-v1",
+  "packageVersion": "transient-event-feed-v1-20261211T132522Z-classified-score-v1",
   "family": "transientOpportunities",
   "reviewOnly": false,
   "curationPolicy": {
@@ -11,8 +11,8 @@
     "lifetimeDays": 90,
     "visibilityPrediction": false
   },
-  "asOfDate": "2026-12-03",
-  "generatedAtUTC": "2026-12-04T13:22:33Z",
+  "asOfDate": "2026-12-10",
+  "generatedAtUTC": "2026-12-11T13:25:22Z",
   "approvalPolicy": "tns_transient_review_decisions_v1",
   "automaticApprovalPolicy": {
     "id": "tns-classified-score-v1",
@@ -22,697 +22,14 @@
     "notificationsEnabled": false
   },
   "counts": {
-    "reviewed": 70,
-    "approved": 59,
+    "reviewed": 73,
+    "approved": 55,
     "excluded": 0,
-    "pending": 1386,
-    "inactiveApproved": 11,
-    "expiredApproved": 11
+    "pending": 1692,
+    "inactiveApproved": 18,
+    "expiredApproved": 18
   },
   "opportunities": [
-    {
-      "id": "tns:219602",
-      "source": "TNS",
-      "sourceId": "219602",
-      "sourceObjectName": "AT2026aavy",
-      "sourceURL": "https://www.wis-tns.org/object/2026aavy",
-      "title": "Transient candidate AT2026aavy near IC4214",
-      "shortTitle": "AT2026aavy",
-      "eventType": "transientOpportunity",
-      "reviewOnly": false,
-      "urgency": "urgent",
-      "recommendedReviewAction": "approved",
-      "activeWindow": {
-        "startsAtUTC": "2026-09-06T23:25:03Z",
-        "expiresAtUTC": "2026-12-05T23:25:03Z"
-      },
-      "discovery": {
-        "dateUTC": "2026-09-06T23:25:03Z",
-        "ageDays": 4,
-        "magnitude": 17.564,
-        "band": "cyan"
-      },
-      "reportedMagnitude": {
-        "value": null,
-        "band": null
-      },
-      "classification": {
-        "kind": "transient_candidate",
-        "type": null,
-        "status": null
-      },
-      "coordinates": {
-        "raDegrees": 201.3285887,
-        "decDegrees": -33.1417925
-      },
-      "score": 83,
-      "reasonTags": [
-        "unclassified_transient_candidate",
-        "discovered_within_7_days",
-        "discovery_magnitude_le_18_5",
-        "separation_le_2_deg",
-        "nearby_catalog_object_is_galaxy",
-        "recognizable_astroguide_subject"
-      ],
-      "astroGuideObject": {
-        "id": "IC4214",
-        "displayName": "IC4214",
-        "catalogName": "IC IC4214",
-        "objectType": "Galaxy",
-        "magnitude": 11.4
-      },
-      "angularSeparationDegrees": 1.91105,
-      "relationship": {
-        "type": "near_field",
-        "wording": "near-field match",
-        "tnsReportedHost": null
-      },
-      "lastModifiedUTC": "2026-09-07T16:21:29Z",
-      "provenance": {
-        "reportingGroup": "ATLAS",
-        "sourceGroup": "ATLAS",
-        "internalNames": [
-          "ATLAS26kxe"
-        ]
-      },
-      "review": {
-        "status": "approved",
-        "approvedBy": "Chris",
-        "approvedAtUTC": "2026-09-11T15:24:13Z",
-        "sourceReviewQueue": "transient-review-2026-09-10.json",
-        "reviewSetID": null,
-        "evidenceHash": "18970d82d7b93671"
-      },
-      "previousCurationWindow": {
-        "startsAtUTC": "2026-09-06T23:25:03Z",
-        "expiresAtUTC": "2026-10-06T23:25:03Z"
-      }
-    },
-    {
-      "id": "tns:219597",
-      "source": "TNS",
-      "sourceId": "219597",
-      "sourceObjectName": "AT2026aavt",
-      "sourceURL": "https://www.wis-tns.org/object/2026aavt",
-      "title": "Transient candidate AT2026aavt near NGC 7130",
-      "shortTitle": "AT2026aavt",
-      "eventType": "transientOpportunity",
-      "reviewOnly": false,
-      "urgency": "urgent",
-      "recommendedReviewAction": "approved",
-      "activeWindow": {
-        "startsAtUTC": "2026-09-06T23:29:38Z",
-        "expiresAtUTC": "2026-12-05T23:29:38Z"
-      },
-      "discovery": {
-        "dateUTC": "2026-09-06T23:29:38Z",
-        "ageDays": 4,
-        "magnitude": 18.493,
-        "band": "cyan"
-      },
-      "reportedMagnitude": {
-        "value": null,
-        "band": null
-      },
-      "classification": {
-        "kind": "transient_candidate",
-        "type": null,
-        "status": null
-      },
-      "coordinates": {
-        "raDegrees": 207.517282,
-        "decDegrees": -28.197736
-      },
-      "score": 83,
-      "reasonTags": [
-        "unclassified_transient_candidate",
-        "discovered_within_7_days",
-        "discovery_magnitude_le_18_5",
-        "separation_le_2_deg",
-        "nearby_catalog_object_is_galaxy",
-        "recognizable_astroguide_subject"
-      ],
-      "astroGuideObject": {
-        "id": "IC 4320",
-        "displayName": "NGC 7130",
-        "catalogName": "IC IC 4320",
-        "objectType": "Galaxy",
-        "magnitude": null
-      },
-      "angularSeparationDegrees": 1.64337,
-      "relationship": {
-        "type": "near_field",
-        "wording": "near-field match",
-        "tnsReportedHost": null
-      },
-      "lastModifiedUTC": "2026-09-07T16:01:53Z",
-      "provenance": {
-        "reportingGroup": "ATLAS",
-        "sourceGroup": "ATLAS",
-        "internalNames": [
-          "ATLAS26kww"
-        ]
-      },
-      "review": {
-        "status": "approved",
-        "approvedBy": "Chris",
-        "approvedAtUTC": "2026-09-11T15:24:13Z",
-        "sourceReviewQueue": "transient-review-2026-09-10.json",
-        "reviewSetID": null,
-        "evidenceHash": "0e5b77c66db975e9"
-      },
-      "previousCurationWindow": {
-        "startsAtUTC": "2026-09-06T23:29:38Z",
-        "expiresAtUTC": "2026-10-06T23:29:38Z"
-      }
-    },
-    {
-      "id": "tns:219695",
-      "source": "TNS",
-      "sourceId": "219695",
-      "sourceObjectName": "AT2026aazh",
-      "sourceURL": "https://www.wis-tns.org/object/2026aazh",
-      "title": "Transient candidate AT2026aazh near IC4718",
-      "shortTitle": "AT2026aazh",
-      "eventType": "transientOpportunity",
-      "reviewOnly": false,
-      "urgency": "urgent",
-      "recommendedReviewAction": "approved",
-      "activeWindow": {
-        "startsAtUTC": "2026-09-08T01:33:36Z",
-        "expiresAtUTC": "2026-12-07T01:33:36Z"
-      },
-      "discovery": {
-        "dateUTC": "2026-09-08T01:33:36Z",
-        "ageDays": 2,
-        "magnitude": 18.118,
-        "band": "cyan"
-      },
-      "reportedMagnitude": {
-        "value": null,
-        "band": null
-      },
-      "classification": {
-        "kind": "transient_candidate",
-        "type": null,
-        "status": null
-      },
-      "coordinates": {
-        "raDegrees": 277.4409378,
-        "decDegrees": -60.4014487
-      },
-      "score": 90,
-      "reasonTags": [
-        "unclassified_transient_candidate",
-        "discovered_within_7_days",
-        "discovery_magnitude_le_18_5",
-        "separation_le_1_deg",
-        "nearby_catalog_object_is_galaxy",
-        "recognizable_astroguide_subject"
-      ],
-      "astroGuideObject": {
-        "id": "IC4718",
-        "displayName": "IC4718",
-        "catalogName": "IC IC4718",
-        "objectType": "Galaxy",
-        "magnitude": 12.9
-      },
-      "angularSeparationDegrees": 0.5734,
-      "relationship": {
-        "type": "near_field",
-        "wording": "near-field match",
-        "tnsReportedHost": null
-      },
-      "lastModifiedUTC": "2026-09-08T22:12:58Z",
-      "provenance": {
-        "reportingGroup": "ATLAS",
-        "sourceGroup": "ATLAS",
-        "internalNames": [
-          "ATLAS26ldd"
-        ]
-      },
-      "review": {
-        "status": "approved",
-        "approvedBy": "Chris",
-        "approvedAtUTC": "2026-09-11T15:24:13Z",
-        "sourceReviewQueue": "transient-review-2026-09-10.json",
-        "reviewSetID": null,
-        "evidenceHash": "d5933941f601fd71"
-      },
-      "previousCurationWindow": {
-        "startsAtUTC": "2026-09-08T01:33:36Z",
-        "expiresAtUTC": "2026-10-08T01:33:36Z"
-      }
-    },
-    {
-      "id": "tns:219696",
-      "source": "TNS",
-      "sourceId": "219696",
-      "sourceObjectName": "AT2026aazi",
-      "sourceURL": "https://www.wis-tns.org/object/2026aazi",
-      "title": "Transient candidate AT2026aazi near NGC 568",
-      "shortTitle": "AT2026aazi",
-      "eventType": "transientOpportunity",
-      "reviewOnly": false,
-      "urgency": "urgent",
-      "recommendedReviewAction": "approved",
-      "activeWindow": {
-        "startsAtUTC": "2026-09-08T02:52:49Z",
-        "expiresAtUTC": "2026-12-07T02:52:49Z"
-      },
-      "discovery": {
-        "dateUTC": "2026-09-08T02:52:49Z",
-        "ageDays": 2,
-        "magnitude": 18.284,
-        "band": "cyan"
-      },
-      "reportedMagnitude": {
-        "value": null,
-        "band": null
-      },
-      "classification": {
-        "kind": "transient_candidate",
-        "type": null,
-        "status": null
-      },
-      "coordinates": {
-        "raDegrees": 303.11567,
-        "decDegrees": -72.772189
-      },
-      "score": 83,
-      "reasonTags": [
-        "unclassified_transient_candidate",
-        "discovered_within_7_days",
-        "discovery_magnitude_le_18_5",
-        "separation_le_2_deg",
-        "nearby_catalog_object_is_galaxy",
-        "recognizable_astroguide_subject"
-      ],
-      "astroGuideObject": {
-        "id": "IC 5016",
-        "displayName": "NGC 568",
-        "catalogName": "IC IC 5016",
-        "objectType": "Galaxy",
-        "magnitude": null
-      },
-      "angularSeparationDegrees": 1.71256,
-      "relationship": {
-        "type": "near_field",
-        "wording": "near-field match",
-        "tnsReportedHost": null
-      },
-      "lastModifiedUTC": "2026-09-08T22:13:09Z",
-      "provenance": {
-        "reportingGroup": "ATLAS",
-        "sourceGroup": "ATLAS",
-        "internalNames": [
-          "ATLAS26lde"
-        ]
-      },
-      "review": {
-        "status": "approved",
-        "approvedBy": "Chris",
-        "approvedAtUTC": "2026-09-11T15:24:13Z",
-        "sourceReviewQueue": "transient-review-2026-09-10.json",
-        "reviewSetID": null,
-        "evidenceHash": "e660d6a00d8f4c40"
-      },
-      "previousCurationWindow": {
-        "startsAtUTC": "2026-09-08T02:52:49Z",
-        "expiresAtUTC": "2026-10-08T02:52:49Z"
-      }
-    },
-    {
-      "id": "tns:219685",
-      "source": "TNS",
-      "sourceId": "219685",
-      "sourceObjectName": "AT2026aayx",
-      "sourceURL": "https://www.wis-tns.org/object/2026aayx",
-      "title": "Transient candidate AT2026aayx near Dwingeloo 1",
-      "shortTitle": "AT2026aayx",
-      "eventType": "transientOpportunity",
-      "reviewOnly": false,
-      "urgency": "urgent",
-      "recommendedReviewAction": "approved",
-      "activeWindow": {
-        "startsAtUTC": "2026-09-08T03:15:34Z",
-        "expiresAtUTC": "2026-12-07T03:15:34Z"
-      },
-      "discovery": {
-        "dateUTC": "2026-09-08T03:15:34Z",
-        "ageDays": 2,
-        "magnitude": 18.487,
-        "band": "cyan"
-      },
-      "reportedMagnitude": {
-        "value": null,
-        "band": null
-      },
-      "classification": {
-        "kind": "transient_candidate",
-        "type": null,
-        "status": null
-      },
-      "coordinates": {
-        "raDegrees": 321.8114922,
-        "decDegrees": -71.5187333
-      },
-      "score": 90,
-      "reasonTags": [
-        "unclassified_transient_candidate",
-        "discovered_within_7_days",
-        "discovery_magnitude_le_18_5",
-        "separation_le_1_deg",
-        "nearby_catalog_object_is_galaxy",
-        "recognizable_astroguide_subject"
-      ],
-      "astroGuideObject": {
-        "id": "IC 5106",
-        "displayName": "Dwingeloo 1",
-        "catalogName": "IC IC 5106",
-        "objectType": "Galaxy",
-        "magnitude": null
-      },
-      "angularSeparationDegrees": 0.69327,
-      "relationship": {
-        "type": "near_field",
-        "wording": "near-field match",
-        "tnsReportedHost": null
-      },
-      "lastModifiedUTC": "2026-09-08T22:10:12Z",
-      "provenance": {
-        "reportingGroup": "ATLAS",
-        "sourceGroup": "ATLAS",
-        "internalNames": [
-          "ATLAS26lct"
-        ]
-      },
-      "review": {
-        "status": "approved",
-        "approvedBy": "Chris",
-        "approvedAtUTC": "2026-09-11T15:24:13Z",
-        "sourceReviewQueue": "transient-review-2026-09-10.json",
-        "reviewSetID": null,
-        "evidenceHash": "081c0407a70e8c84"
-      },
-      "previousCurationWindow": {
-        "startsAtUTC": "2026-09-08T03:15:34Z",
-        "expiresAtUTC": "2026-10-08T03:15:34Z"
-      }
-    },
-    {
-      "id": "tns:219766",
-      "source": "TNS",
-      "sourceId": "219766",
-      "sourceObjectName": "AT2026abbx",
-      "sourceURL": "https://www.wis-tns.org/object/2026abbx",
-      "title": "Nova AT2026abbx near Lynds Dark Nebula 161 (LDN161)",
-      "shortTitle": "AT2026abbx",
-      "eventType": "novaOpportunity",
-      "reviewOnly": false,
-      "urgency": "urgent",
-      "recommendedReviewAction": "approved",
-      "activeWindow": {
-        "startsAtUTC": "2026-09-08T18:57:36Z",
-        "expiresAtUTC": "2026-12-07T18:57:36Z"
-      },
-      "discovery": {
-        "dateUTC": "2026-09-08T18:57:36Z",
-        "ageDays": 9,
-        "magnitude": 12.6,
-        "band": "g"
-      },
-      "reportedMagnitude": {
-        "value": null,
-        "band": null
-      },
-      "classification": {
-        "kind": "nova",
-        "type": "Nova",
-        "status": null
-      },
-      "tnsContext": {
-        "redshift": null,
-        "reporters": "K. Z. Stanek, for the ASAS-SN team",
-        "receivedAtUTC": "2026-09-09T20:56:51Z",
-        "createdAtUTC": "2026-09-09T20:56:52Z",
-        "discoveryReference": {
-          "bibcode": "2026TNSTR3631....1S",
-          "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR3631....1S/abstract"
-        },
-        "classificationReferences": []
-      },
-      "enrichment": {
-        "status": "partial",
-        "sources": [
-          "tns_staged_daily_delta",
-          "astroguide_catalog"
-        ],
-        "missing": [
-          "tns_reported_host",
-          "latest_public_photometry",
-          "latest_public_spectrum"
-        ]
-      },
-      "coordinates": {
-        "raDegrees": 268.02833,
-        "decDegrees": -23.72242
-      },
-      "score": 89,
-      "reasonTags": [
-        "classified_high_interest_transient",
-        "discovered_within_30_days",
-        "discovery_magnitude_le_16_5",
-        "separation_le_1_deg"
-      ],
-      "astroGuideObject": {
-        "id": "LDN161",
-        "displayName": "Lynds Dark Nebula 161 (LDN161)",
-        "catalogName": "LDN LDN161",
-        "objectType": "DarkNeb",
-        "constellation": "Sagittarius",
-        "magnitude": null,
-        "angularSizeArcmin": 23.157903537290473,
-        "angularSizeMajorArcmin": 23.157903537290473,
-        "angularSizeMinorArcmin": 23.157903537290473,
-        "distance": null,
-        "description": null,
-        "aliases": [],
-        "identityWarning": null,
-        "coordinates": {
-          "raDegrees": 267.75,
-          "decDegrees": -24.0
-        },
-        "catalogThumbnail": {
-          "status": "unavailable",
-          "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
-        }
-      },
-      "angularSeparationDegrees": 0.37662,
-      "relationship": {
-        "type": "near_field",
-        "wording": "near-field match",
-        "tnsReportedHost": null
-      },
-      "lastModifiedUTC": "2026-09-12T12:24:06Z",
-      "provenance": {
-        "reportingGroup": "ASAS-SN",
-        "sourceGroup": "ASAS-SN",
-        "internalNames": [
-          "ASASSN-26fc"
-        ]
-      },
-      "promotionReasons": [
-        {
-          "code": "classified_score",
-          "stableTriggerID": "2838dcbd9fd98e563bf6e54772ca6591e0a748d27455e82a2e29c46439ebdb5c",
-          "policyID": "tns-classified-score-v1",
-          "score": 89,
-          "classification": {
-            "kind": "nova",
-            "type": "Nova",
-            "status": null
-          },
-          "confidence": "score_eligibility",
-          "triggeredAtUTC": "2026-11-06T22:22:05Z",
-          "evidenceAtUTC": "2026-09-12T12:24:06Z",
-          "sourceURL": "https://www.wis-tns.org/object/2026abbx",
-          "sourceReviewQueue": "transient-review-2026-09-17.json",
-          "reviewSetID": "087e69360b03ad75",
-          "evidenceHash": "eb42567a3167a5bd",
-          "automaticEligible": true,
-          "evidence": []
-        }
-      ],
-      "review": {
-        "status": "approved",
-        "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-11-06T22:22:05Z",
-        "sourceReviewQueue": "transient-review-2026-09-17.json",
-        "reviewSetID": "087e69360b03ad75",
-        "evidenceHash": "eb42567a3167a5bd"
-      },
-      "previousCurationWindow": {
-        "startsAtUTC": "2026-09-08T18:57:36Z",
-        "expiresAtUTC": "2026-10-08T18:57:36Z"
-      }
-    },
-    {
-      "id": "tns:219710",
-      "source": "TNS",
-      "sourceId": "219710",
-      "sourceObjectName": "AT2026aazu",
-      "sourceURL": "https://www.wis-tns.org/object/2026aazu",
-      "title": "Transient candidate AT2026aazu near IC1156",
-      "shortTitle": "AT2026aazu",
-      "eventType": "transientOpportunity",
-      "reviewOnly": false,
-      "urgency": "urgent",
-      "recommendedReviewAction": "approved",
-      "activeWindow": {
-        "startsAtUTC": "2026-09-08T20:30:36Z",
-        "expiresAtUTC": "2026-12-07T20:30:36Z"
-      },
-      "discovery": {
-        "dateUTC": "2026-09-08T20:30:36Z",
-        "ageDays": 2,
-        "magnitude": 18.481,
-        "band": "wide"
-      },
-      "reportedMagnitude": {
-        "value": null,
-        "band": null
-      },
-      "classification": {
-        "kind": "transient_candidate",
-        "type": null,
-        "status": null
-      },
-      "coordinates": {
-        "raDegrees": 241.18609,
-        "decDegrees": 20.01383
-      },
-      "score": 83,
-      "reasonTags": [
-        "unclassified_transient_candidate",
-        "discovered_within_7_days",
-        "discovery_magnitude_le_18_5",
-        "separation_le_2_deg",
-        "nearby_catalog_object_is_galaxy",
-        "recognizable_astroguide_subject"
-      ],
-      "astroGuideObject": {
-        "id": "IC1156",
-        "displayName": "IC1156",
-        "catalogName": "IC IC1156",
-        "objectType": "Galaxy",
-        "magnitude": 13.4
-      },
-      "angularSeparationDegrees": 1.01307,
-      "relationship": {
-        "type": "near_field",
-        "wording": "near-field match",
-        "tnsReportedHost": null
-      },
-      "lastModifiedUTC": "2026-09-09T07:56:21Z",
-      "provenance": {
-        "reportingGroup": "ATLAS",
-        "sourceGroup": "ATLAS",
-        "internalNames": [
-          "ATLAS26ldt"
-        ]
-      },
-      "review": {
-        "status": "approved",
-        "approvedBy": "Chris",
-        "approvedAtUTC": "2026-09-11T15:24:13Z",
-        "sourceReviewQueue": "transient-review-2026-09-10.json",
-        "reviewSetID": null,
-        "evidenceHash": "646bc3c285f85974"
-      },
-      "previousCurationWindow": {
-        "startsAtUTC": "2026-09-08T20:30:36Z",
-        "expiresAtUTC": "2026-10-08T20:30:36Z"
-      }
-    },
-    {
-      "id": "tns:219842",
-      "source": "TNS",
-      "sourceId": "219842",
-      "sourceObjectName": "AT2026abeq",
-      "sourceURL": "https://www.wis-tns.org/object/2026abeq",
-      "title": "Transient candidate AT2026abeq near Great Nebula in Andromeda",
-      "shortTitle": "AT2026abeq",
-      "eventType": "transientOpportunity",
-      "reviewOnly": false,
-      "urgency": "watch",
-      "recommendedReviewAction": "approved",
-      "activeWindow": {
-        "startsAtUTC": "2026-09-10T22:01:18Z",
-        "expiresAtUTC": "2026-12-09T22:01:18Z"
-      },
-      "discovery": {
-        "dateUTC": "2026-09-10T22:01:18Z",
-        "ageDays": 0,
-        "magnitude": 18.67,
-        "band": "Clear"
-      },
-      "reportedMagnitude": {
-        "value": null,
-        "band": null
-      },
-      "classification": {
-        "kind": "transient_candidate",
-        "type": null,
-        "status": null
-      },
-      "coordinates": {
-        "raDegrees": 10.553167,
-        "decDegrees": 41.274556
-      },
-      "score": 93,
-      "reasonTags": [
-        "unclassified_transient_candidate",
-        "discovered_within_7_days",
-        "discovery_magnitude_watch_band",
-        "separation_le_0_25_deg",
-        "nearby_catalog_object_is_galaxy",
-        "recognizable_astroguide_subject"
-      ],
-      "astroGuideObject": {
-        "id": "NGC224",
-        "displayName": "Great Nebula in Andromeda",
-        "catalogName": "NGC NGC224",
-        "objectType": "Galaxy",
-        "magnitude": 3.4
-      },
-      "angularSeparationDegrees": 0.09799,
-      "relationship": {
-        "type": "near_field",
-        "wording": "near-field match",
-        "tnsReportedHost": null
-      },
-      "lastModifiedUTC": "2026-09-10T23:27:15Z",
-      "provenance": {
-        "reportingGroup": "XOSS",
-        "sourceGroup": "XOSS",
-        "internalNames": [
-          "PSP26S"
-        ]
-      },
-      "review": {
-        "status": "approved",
-        "approvedBy": "Chris",
-        "approvedAtUTC": "2026-09-11T15:24:13Z",
-        "sourceReviewQueue": "transient-review-2026-09-10.json",
-        "reviewSetID": null,
-        "evidenceHash": "a6a262fe750fc173"
-      },
-      "previousCurationWindow": {
-        "startsAtUTC": "2026-09-10T22:01:18Z",
-        "expiresAtUTC": "2026-10-10T22:01:18Z"
-      }
-    },
     {
       "id": "tns:220325",
       "source": "TNS",
@@ -4712,147 +4029,6 @@
       }
     },
     {
-      "id": "tns:224764",
-      "source": "TNS",
-      "sourceId": "224764",
-      "sourceObjectName": "SN2026ahya",
-      "sourceURL": "https://www.wis-tns.org/object/2026ahya",
-      "title": "Supernova SN2026ahya near NGC1655",
-      "shortTitle": "SN2026ahya",
-      "eventType": "transientOpportunity",
-      "reviewOnly": false,
-      "urgency": "watch",
-      "recommendedReviewAction": "approved",
-      "activeWindow": {
-        "startsAtUTC": "2026-11-03T08:10:08Z",
-        "expiresAtUTC": "2027-02-01T08:10:08Z"
-      },
-      "discovery": {
-        "dateUTC": "2026-11-03T08:10:08Z",
-        "ageDays": 30,
-        "magnitude": 19.4005,
-        "band": "i"
-      },
-      "reportedMagnitude": {
-        "value": null,
-        "band": null
-      },
-      "classification": {
-        "kind": "supernova",
-        "type": "SN Ia",
-        "status": null
-      },
-      "tnsContext": {
-        "redshift": 0.0612,
-        "reporters": "Jesper Sollerman (SU), Christoffer Fremling (Caltech), Daniel Perley (LJMU), Theophile du Laz (Caltech) on behalf of ZTF",
-        "receivedAtUTC": "2026-11-03T12:20:05Z",
-        "createdAtUTC": "2026-11-03T12:20:07Z",
-        "discoveryReference": {
-          "bibcode": "2026TNSTR4416....1S",
-          "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR4416....1S/abstract"
-        },
-        "classificationReferences": []
-      },
-      "enrichment": {
-        "status": "partial",
-        "sources": [
-          "tns_staged_daily_delta",
-          "astroguide_catalog"
-        ],
-        "missing": [
-          "tns_reported_host",
-          "latest_public_photometry",
-          "latest_public_spectrum"
-        ]
-      },
-      "coordinates": {
-        "raDegrees": 72.2051321,
-        "decDegrees": 20.1663915
-      },
-      "score": 77,
-      "reasonTags": [
-        "classified_high_interest_transient",
-        "discovered_within_30_days",
-        "discovery_magnitude_watch_band",
-        "separation_le_1_deg",
-        "recognizable_astroguide_subject"
-      ],
-      "astroGuideObject": {
-        "id": "NGC1655",
-        "displayName": "NGC1655",
-        "catalogName": "NGC NGC1655",
-        "objectType": "Nebula",
-        "constellation": "Taurus",
-        "magnitude": null,
-        "angularSizeArcmin": null,
-        "angularSizeMajorArcmin": null,
-        "angularSizeMinorArcmin": null,
-        "distance": null,
-        "description": null,
-        "aliases": [],
-        "identityWarning": null,
-        "coordinates": {
-          "raDegrees": 71.7958333,
-          "decDegrees": 20.9236667
-        },
-        "catalogThumbnail": {
-          "status": "unavailable",
-          "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
-        }
-      },
-      "angularSeparationDegrees": 0.84874,
-      "relationship": {
-        "type": "near_field",
-        "wording": "near-field match",
-        "tnsReportedHost": null
-      },
-      "lastModifiedUTC": "2026-11-30T19:59:52Z",
-      "provenance": {
-        "reportingGroup": "ZTF",
-        "sourceGroup": "ZTF",
-        "internalNames": [
-          "ZTF26acefrvg",
-          "PS26kmv",
-          "ATLAS26nmo",
-          "GOTO26mfm"
-        ]
-      },
-      "promotionReasons": [
-        {
-          "code": "classified_score",
-          "stableTriggerID": "dc2ba58873be6293f477d1f23dbe9711aa21f87d07555afdcf238b828419cbda",
-          "policyID": "tns-classified-score-v1",
-          "score": 77,
-          "classification": {
-            "kind": "supernova",
-            "type": "SN Ia",
-            "status": null
-          },
-          "confidence": "score_eligibility",
-          "triggeredAtUTC": "2026-12-01T13:29:12Z",
-          "evidenceAtUTC": "2026-11-30T19:59:52Z",
-          "sourceURL": "https://www.wis-tns.org/object/2026ahya",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "730aee58d9b7c990",
-          "automaticEligible": true,
-          "evidence": []
-        }
-      ],
-      "review": {
-        "status": "approved",
-        "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "730aee58d9b7c990"
-      },
-      "previousCurationWindow": {
-        "startsAtUTC": "2026-11-03T08:10:08Z",
-        "expiresAtUTC": "2026-12-03T08:10:08Z"
-      }
-    },
-    {
       "id": "tns:224795",
       "source": "TNS",
       "sourceId": "224795",
@@ -5006,148 +4182,6 @@
       }
     },
     {
-      "id": "tns:225333",
-      "source": "TNS",
-      "sourceId": "225333",
-      "sourceObjectName": "SN2026aitl",
-      "sourceURL": "https://www.wis-tns.org/object/2026aitl",
-      "title": "Supernova SN2026aitl near NGC3938",
-      "shortTitle": "SN2026aitl",
-      "eventType": "transientOpportunity",
-      "reviewOnly": false,
-      "urgency": "watch",
-      "recommendedReviewAction": "approved",
-      "activeWindow": {
-        "startsAtUTC": "2026-11-04T11:18:04Z",
-        "expiresAtUTC": "2027-02-02T11:18:04Z"
-      },
-      "discovery": {
-        "dateUTC": "2026-11-04T11:18:04Z",
-        "ageDays": 29,
-        "magnitude": 19.3816,
-        "band": "g"
-      },
-      "reportedMagnitude": {
-        "value": null,
-        "band": null
-      },
-      "classification": {
-        "kind": "supernova",
-        "type": "SN Ic",
-        "status": null
-      },
-      "tnsContext": {
-        "redshift": 0.01969,
-        "reporters": "Jesper Sollerman (SU), Christoffer Fremling (Caltech), Daniel Perley (LJMU), Theophile du Laz (Caltech) on behalf of ZTF",
-        "receivedAtUTC": "2026-11-08T14:58:25Z",
-        "createdAtUTC": "2026-11-08T14:58:27Z",
-        "discoveryReference": {
-          "bibcode": "2026TNSTR4513....1S",
-          "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR4513....1S/abstract"
-        },
-        "classificationReferences": []
-      },
-      "enrichment": {
-        "status": "partial",
-        "sources": [
-          "tns_staged_daily_delta",
-          "astroguide_catalog"
-        ],
-        "missing": [
-          "tns_reported_host",
-          "latest_public_photometry",
-          "latest_public_spectrum"
-        ]
-      },
-      "coordinates": {
-        "raDegrees": 178.41791,
-        "decDegrees": 43.464231
-      },
-      "score": 87,
-      "reasonTags": [
-        "classified_high_interest_transient",
-        "discovered_within_30_days",
-        "discovery_magnitude_watch_band",
-        "separation_le_1_deg",
-        "nearby_catalog_object_is_galaxy",
-        "recognizable_astroguide_subject"
-      ],
-      "astroGuideObject": {
-        "id": "NGC3938",
-        "displayName": "NGC3938",
-        "catalogName": "NGC NGC3938",
-        "objectType": "Galaxy",
-        "constellation": "Ursa Major",
-        "magnitude": 10.4,
-        "angularSizeArcmin": 3.55,
-        "angularSizeMajorArcmin": 3.55,
-        "angularSizeMinorArcmin": 3.44,
-        "distance": null,
-        "description": "NGC 3938 is an unbarred spiral galaxy in the Ursa Major constellation. It was discovered by German-British astronomer William Herschel on 6 February 1788. It is one of the brightest spiral galaxies in the Ursa Major South galaxy group and is roughly 76,000 light years in diameter. It is approximately 41.4 million light years away from Earth. NGC 3938 is classified as type Sc under the Hubble sequence, a loosely wound spiral galaxy with a smaller and dimmer bulge. The spiral arms of the galaxy contain many areas of ionized atomic hydrogen gas, more so towards the center.",
-        "aliases": [
-          "PGC 37229",
-          "UGC 6856"
-        ],
-        "identityWarning": null,
-        "coordinates": {
-          "raDegrees": 178.2041667,
-          "decDegrees": 44.1207222
-        },
-        "catalogThumbnail": {
-          "status": "unavailable",
-          "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
-        }
-      },
-      "angularSeparationDegrees": 0.67438,
-      "relationship": {
-        "type": "near_field",
-        "wording": "near-field match",
-        "tnsReportedHost": null
-      },
-      "lastModifiedUTC": "2026-12-01T20:52:40Z",
-      "provenance": {
-        "reportingGroup": "ZTF",
-        "sourceGroup": "ZTF",
-        "internalNames": [
-          "ZTF26acekxnc"
-        ]
-      },
-      "promotionReasons": [
-        {
-          "code": "classified_score",
-          "stableTriggerID": "7024c9509971829121d9267cead6368e1082fcb1f34d8dde275ddebcb2282034",
-          "policyID": "tns-classified-score-v1",
-          "score": 87,
-          "classification": {
-            "kind": "supernova",
-            "type": "SN Ic",
-            "status": null
-          },
-          "confidence": "score_eligibility",
-          "triggeredAtUTC": "2026-12-02T13:27:57Z",
-          "evidenceAtUTC": "2026-12-01T20:52:40Z",
-          "sourceURL": "https://www.wis-tns.org/object/2026aitl",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "c6f12eeca9208d16",
-          "automaticEligible": true,
-          "evidence": []
-        }
-      ],
-      "review": {
-        "status": "approved",
-        "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "c6f12eeca9208d16"
-      },
-      "previousCurationWindow": {
-        "startsAtUTC": "2026-11-04T11:18:04Z",
-        "expiresAtUTC": "2026-12-04T11:18:04Z"
-      }
-    },
-    {
       "id": "tns:224940",
       "source": "TNS",
       "sourceId": "224940",
@@ -5285,148 +4319,6 @@
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-04T20:57:15Z",
         "expiresAtUTC": "2026-12-04T20:57:15Z"
-      }
-    },
-    {
-      "id": "tns:225203",
-      "source": "TNS",
-      "sourceId": "225203",
-      "sourceObjectName": "SN2026aiol",
-      "sourceURL": "https://www.wis-tns.org/object/2026aiol",
-      "title": "Supernova SN2026aiol near IC1231",
-      "shortTitle": "SN2026aiol",
-      "eventType": "transientOpportunity",
-      "reviewOnly": false,
-      "urgency": "watch",
-      "recommendedReviewAction": "approved",
-      "activeWindow": {
-        "startsAtUTC": "2026-11-05T02:23:06Z",
-        "expiresAtUTC": "2027-02-03T02:23:06Z"
-      },
-      "discovery": {
-        "dateUTC": "2026-11-05T02:23:06Z",
-        "ageDays": 28,
-        "magnitude": 19.2852,
-        "band": "r"
-      },
-      "reportedMagnitude": {
-        "value": null,
-        "band": null
-      },
-      "classification": {
-        "kind": "supernova",
-        "type": "SN IIb",
-        "status": null
-      },
-      "tnsContext": {
-        "redshift": 0.01752,
-        "reporters": "Jesper Sollerman (SU), Christoffer Fremling (Caltech), Daniel Perley (LJMU), Theophile du Laz (Caltech) on behalf of ZTF",
-        "receivedAtUTC": "2026-11-08T07:05:58Z",
-        "createdAtUTC": "2026-11-08T07:06:01Z",
-        "discoveryReference": {
-          "bibcode": "2026TNSTR4513....1S",
-          "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR4513....1S/abstract"
-        },
-        "classificationReferences": []
-      },
-      "enrichment": {
-        "status": "partial",
-        "sources": [
-          "tns_staged_daily_delta",
-          "astroguide_catalog"
-        ],
-        "missing": [
-          "tns_reported_host",
-          "latest_public_photometry",
-          "latest_public_spectrum"
-        ]
-      },
-      "coordinates": {
-        "raDegrees": 251.7473241,
-        "decDegrees": 58.4274252
-      },
-      "score": 100,
-      "reasonTags": [
-        "classified_high_interest_transient",
-        "discovered_within_30_days",
-        "discovery_magnitude_watch_band",
-        "separation_le_0_25_deg",
-        "nearby_catalog_object_is_galaxy",
-        "recognizable_astroguide_subject"
-      ],
-      "astroGuideObject": {
-        "id": "IC1231",
-        "displayName": "IC1231",
-        "catalogName": "IC IC1231",
-        "objectType": "Galaxy",
-        "constellation": "Draco",
-        "magnitude": 13.2,
-        "angularSizeArcmin": 1.88,
-        "angularSizeMajorArcmin": 1.88,
-        "angularSizeMinorArcmin": 0.86,
-        "distance": "71,400 kpc",
-        "description": "most extremely faint, large, round, preceding (westward) / pretty (adv., before F. B. L, S) bright a single star south preceding",
-        "aliases": [
-          "PGC 58973",
-          "UGC 10560"
-        ],
-        "identityWarning": null,
-        "coordinates": {
-          "raDegrees": 251.7458333,
-          "decDegrees": 58.4231667
-        },
-        "catalogThumbnail": {
-          "status": "unavailable",
-          "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
-        }
-      },
-      "angularSeparationDegrees": 0.00433,
-      "relationship": {
-        "type": "near_field",
-        "wording": "near-field match",
-        "tnsReportedHost": null
-      },
-      "lastModifiedUTC": "2026-11-30T20:21:54Z",
-      "provenance": {
-        "reportingGroup": "ZTF",
-        "sourceGroup": "ZTF",
-        "internalNames": [
-          "ZTF26acemnzv"
-        ]
-      },
-      "promotionReasons": [
-        {
-          "code": "classified_score",
-          "stableTriggerID": "091f7804c8f4bb115e1142ddb9e50e4ee368358f9cd113295699322bb9dbae52",
-          "policyID": "tns-classified-score-v1",
-          "score": 100,
-          "classification": {
-            "kind": "supernova",
-            "type": "SN IIb",
-            "status": null
-          },
-          "confidence": "score_eligibility",
-          "triggeredAtUTC": "2026-12-01T13:29:12Z",
-          "evidenceAtUTC": "2026-11-30T20:21:54Z",
-          "sourceURL": "https://www.wis-tns.org/object/2026aiol",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "50be989579855e7f",
-          "automaticEligible": true,
-          "evidence": []
-        }
-      ],
-      "review": {
-        "status": "approved",
-        "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "50be989579855e7f"
-      },
-      "previousCurationWindow": {
-        "startsAtUTC": "2026-11-05T02:23:06Z",
-        "expiresAtUTC": "2026-12-05T02:23:06Z"
       }
     },
     {
@@ -5585,7 +4477,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-06T13:17:44Z",
-        "ageDays": 27,
+        "ageDays": 29,
         "magnitude": 16.7051,
         "band": "r"
       },
@@ -5689,9 +4581,9 @@
           "triggeredAtUTC": "2026-11-30T13:23:30Z",
           "evidenceAtUTC": "2026-11-29T19:52:32Z",
           "sourceURL": "https://www.wis-tns.org/object/2026aimo",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "1a5faddbbe65e967",
+          "sourceReviewQueue": "transient-review-2026-12-05.json",
+          "reviewSetID": "032ff534262e2453",
+          "evidenceHash": "ba15d6f04cd22600",
           "automaticEligible": true,
           "evidence": []
         }
@@ -5699,10 +4591,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "1a5faddbbe65e967"
+        "approvedAtUTC": "2026-12-06T13:21:28Z",
+        "sourceReviewQueue": "transient-review-2026-12-05.json",
+        "reviewSetID": "032ff534262e2453",
+        "evidenceHash": "ba15d6f04cd22600"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-06T13:17:44Z",
@@ -5727,7 +4619,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-08T15:02:11Z",
-        "ageDays": 25,
+        "ageDays": 28,
         "magnitude": 18.378,
         "band": "orange"
       },
@@ -5829,9 +4721,9 @@
           "triggeredAtUTC": "2026-12-01T13:29:12Z",
           "evidenceAtUTC": "2026-11-30T18:19:57Z",
           "sourceURL": "https://www.wis-tns.org/object/2026ajjz",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "da321d8db3361794",
+          "sourceReviewQueue": "transient-review-2026-12-06.json",
+          "reviewSetID": "2ddec8fa67024952",
+          "evidenceHash": "15eda096c9779571",
           "automaticEligible": true,
           "evidence": []
         }
@@ -5839,10 +4731,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "da321d8db3361794"
+        "approvedAtUTC": "2026-12-07T13:23:19Z",
+        "sourceReviewQueue": "transient-review-2026-12-06.json",
+        "reviewSetID": "2ddec8fa67024952",
+        "evidenceHash": "15eda096c9779571"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-08T15:02:11Z",
@@ -6014,7 +4906,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-12T14:34:36Z",
-        "ageDays": 21,
+        "ageDays": 24,
         "magnitude": 19.199,
         "band": "cyan"
       },
@@ -6116,9 +5008,9 @@
           "triggeredAtUTC": "2026-12-01T13:29:12Z",
           "evidenceAtUTC": "2026-11-30T19:51:11Z",
           "sourceURL": "https://www.wis-tns.org/object/2026akfr",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "16b2237c7c886c53",
+          "sourceReviewQueue": "transient-review-2026-12-06.json",
+          "reviewSetID": "2ddec8fa67024952",
+          "evidenceHash": "aab19f1e82723069",
           "automaticEligible": true,
           "evidence": []
         }
@@ -6126,10 +5018,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "16b2237c7c886c53"
+        "approvedAtUTC": "2026-12-07T13:23:19Z",
+        "sourceReviewQueue": "transient-review-2026-12-06.json",
+        "reviewSetID": "2ddec8fa67024952",
+        "evidenceHash": "aab19f1e82723069"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-12T14:34:36Z",
@@ -6301,7 +5193,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-15T15:10:28Z",
-        "ageDays": 18,
+        "ageDays": 20,
         "magnitude": 18.216,
         "band": "cyan"
       },
@@ -6407,9 +5299,9 @@
           "triggeredAtUTC": "2026-11-30T13:23:30Z",
           "evidenceAtUTC": "2026-11-29T09:46:37Z",
           "sourceURL": "https://www.wis-tns.org/object/2026ajxw",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "93573c1648337e26",
+          "sourceReviewQueue": "transient-review-2026-12-05.json",
+          "reviewSetID": "032ff534262e2453",
+          "evidenceHash": "df27bde717af4131",
           "automaticEligible": true,
           "evidence": []
         }
@@ -6417,10 +5309,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "93573c1648337e26"
+        "approvedAtUTC": "2026-12-06T13:21:28Z",
+        "sourceReviewQueue": "transient-review-2026-12-05.json",
+        "reviewSetID": "032ff534262e2453",
+        "evidenceHash": "df27bde717af4131"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-15T15:10:28Z",
@@ -6445,7 +5337,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-16T21:47:17Z",
-        "ageDays": 17,
+        "ageDays": 20,
         "magnitude": 17.79,
         "band": "Clear"
       },
@@ -6550,9 +5442,9 @@
           "triggeredAtUTC": "2026-11-30T13:23:30Z",
           "evidenceAtUTC": "2026-11-30T10:09:32Z",
           "sourceURL": "https://www.wis-tns.org/object/2026akbu",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "01746d9ff6624ff4",
+          "sourceReviewQueue": "transient-review-2026-12-06.json",
+          "reviewSetID": "2ddec8fa67024952",
+          "evidenceHash": "bb2d18327984b7bb",
           "automaticEligible": true,
           "evidence": []
         }
@@ -6560,10 +5452,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "01746d9ff6624ff4"
+        "approvedAtUTC": "2026-12-07T13:23:19Z",
+        "sourceReviewQueue": "transient-review-2026-12-06.json",
+        "reviewSetID": "2ddec8fa67024952",
+        "evidenceHash": "bb2d18327984b7bb"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-16T21:47:17Z",
@@ -6588,7 +5480,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-17T06:06:39Z",
-        "ageDays": 16,
+        "ageDays": 19,
         "magnitude": 18.76,
         "band": "L"
       },
@@ -6700,9 +5592,9 @@
           "triggeredAtUTC": "2026-11-19T13:21:30Z",
           "evidenceAtUTC": "2026-11-30T09:02:05Z",
           "sourceURL": "https://www.wis-tns.org/object/2026akbo",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "c9ada8bd6af21023",
+          "sourceReviewQueue": "transient-review-2026-12-06.json",
+          "reviewSetID": "2ddec8fa67024952",
+          "evidenceHash": "945ff96cbaff6e12",
           "automaticEligible": true,
           "evidence": []
         }
@@ -6710,10 +5602,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "c9ada8bd6af21023"
+        "approvedAtUTC": "2026-12-07T13:23:19Z",
+        "sourceReviewQueue": "transient-review-2026-12-06.json",
+        "reviewSetID": "2ddec8fa67024952",
+        "evidenceHash": "945ff96cbaff6e12"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-17T06:06:39Z",
@@ -6877,7 +5769,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-18T05:18:14Z",
-        "ageDays": 15,
+        "ageDays": 22,
         "magnitude": 19.032,
         "band": "g"
       },
@@ -6899,7 +5791,12 @@
           "bibcode": "2026TNSTR4717....1T",
           "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR4717....1T/abstract"
         },
-        "classificationReferences": []
+        "classificationReferences": [
+          {
+            "bibcode": "2026TNSCR4848....1F",
+            "url": "https://ui.adsabs.harvard.edu/abs/2026TNSCR4848....1F/abstract"
+          }
+        ]
       },
       "enrichment": {
         "status": "partial",
@@ -6914,8 +5811,8 @@
         ]
       },
       "coordinates": {
-        "raDegrees": 9.5744926,
-        "decDegrees": 3.1296379
+        "raDegrees": 9.5745373,
+        "decDegrees": 3.1296381
       },
       "score": 77,
       "reasonTags": [
@@ -6948,20 +5845,21 @@
           "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
         }
       },
-      "angularSeparationDegrees": 0.48581,
+      "angularSeparationDegrees": 0.48583,
       "relationship": {
         "type": "near_field",
         "wording": "near-field match",
         "tnsReportedHost": null
       },
-      "lastModifiedUTC": "2026-11-29T04:14:55Z",
+      "lastModifiedUTC": "2026-12-04T15:14:03Z",
       "provenance": {
         "reportingGroup": "CASCN",
         "sourceGroup": "ZTF",
         "internalNames": [
           "ZTF26achvfpu",
           "GOTO26mtg",
-          "ATLAS26oif"
+          "ATLAS26oif",
+          "PS26kws"
         ]
       },
       "promotionReasons": [
@@ -6977,11 +5875,11 @@
           },
           "confidence": "score_eligibility",
           "triggeredAtUTC": "2026-11-30T13:23:30Z",
-          "evidenceAtUTC": "2026-11-29T04:14:55Z",
+          "evidenceAtUTC": "2026-12-04T15:14:03Z",
           "sourceURL": "https://www.wis-tns.org/object/2026akit",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "c0125c261daa914e",
+          "sourceReviewQueue": "transient-review-2026-12-10.json",
+          "reviewSetID": "bc4a6b25bb67ee72",
+          "evidenceHash": "a625154926d005c9",
           "automaticEligible": true,
           "evidence": []
         }
@@ -6989,10 +5887,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "c0125c261daa914e"
+        "approvedAtUTC": "2026-12-11T13:25:22Z",
+        "sourceReviewQueue": "transient-review-2026-12-10.json",
+        "reviewSetID": "bc4a6b25bb67ee72",
+        "evidenceHash": "a625154926d005c9"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-18T05:18:14Z",
@@ -7017,7 +5915,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-19T14:05:33Z",
-        "ageDays": 14,
+        "ageDays": 17,
         "magnitude": 18.847,
         "band": "orange"
       },
@@ -7124,9 +6022,9 @@
           "triggeredAtUTC": "2026-11-23T13:23:00Z",
           "evidenceAtUTC": "2026-11-30T09:02:05Z",
           "sourceURL": "https://www.wis-tns.org/object/2026akhl",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "4b9e4a5a98f9baaa",
+          "sourceReviewQueue": "transient-review-2026-12-06.json",
+          "reviewSetID": "2ddec8fa67024952",
+          "evidenceHash": "f50241f39f906460",
           "automaticEligible": true,
           "evidence": []
         }
@@ -7134,14 +6032,154 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "4b9e4a5a98f9baaa"
+        "approvedAtUTC": "2026-12-07T13:23:19Z",
+        "sourceReviewQueue": "transient-review-2026-12-06.json",
+        "reviewSetID": "2ddec8fa67024952",
+        "evidenceHash": "f50241f39f906460"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-19T14:05:33Z",
         "expiresAtUTC": "2026-12-19T14:05:33Z"
+      }
+    },
+    {
+      "id": "tns:226563",
+      "source": "TNS",
+      "sourceId": "226563",
+      "sourceObjectName": "SN2026akod",
+      "sourceURL": "https://www.wis-tns.org/object/2026akod",
+      "title": "Supernova SN2026akod near Collinder 166 (CR166)",
+      "shortTitle": "SN2026akod",
+      "eventType": "transientOpportunity",
+      "reviewOnly": false,
+      "urgency": "urgent",
+      "recommendedReviewAction": "approved",
+      "activeWindow": {
+        "startsAtUTC": "2026-11-22T03:30:25Z",
+        "expiresAtUTC": "2027-02-20T03:30:25Z"
+      },
+      "discovery": {
+        "dateUTC": "2026-11-22T03:30:25Z",
+        "ageDays": 18,
+        "magnitude": 18.26,
+        "band": "wide"
+      },
+      "reportedMagnitude": {
+        "value": null,
+        "band": null
+      },
+      "classification": {
+        "kind": "supernova",
+        "type": "SN IIn",
+        "status": null
+      },
+      "tnsContext": {
+        "redshift": 0.028,
+        "reporters": "J. Tonry, L. Denneau, H. Weiland, E. Gafton (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarc\u00f3n, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles, K. Halder (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman, C. Liu (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt (ANU)",
+        "receivedAtUTC": "2026-11-23T23:38:25Z",
+        "createdAtUTC": "2026-11-23T23:38:27Z",
+        "discoveryReference": {
+          "bibcode": "2026TNSTR4754....1T",
+          "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR4754....1T/abstract"
+        },
+        "classificationReferences": []
+      },
+      "enrichment": {
+        "status": "partial",
+        "sources": [
+          "tns_staged_daily_delta",
+          "astroguide_catalog"
+        ],
+        "missing": [
+          "tns_reported_host",
+          "latest_public_photometry",
+          "latest_public_spectrum"
+        ]
+      },
+      "coordinates": {
+        "raDegrees": 119.5395688,
+        "decDegrees": -24.1870062
+      },
+      "score": 87,
+      "reasonTags": [
+        "classified_high_interest_transient",
+        "discovered_within_30_days",
+        "discovery_magnitude_le_18_5",
+        "separation_le_1_deg",
+        "recognizable_astroguide_subject"
+      ],
+      "astroGuideObject": {
+        "id": "CR166",
+        "displayName": "Collinder 166 (CR166)",
+        "catalogName": "CR CR166",
+        "objectType": "Open_cluster",
+        "constellation": "Puppis",
+        "magnitude": 7.3,
+        "angularSizeArcmin": 6.6,
+        "angularSizeMajorArcmin": 6.6,
+        "angularSizeMinorArcmin": 6.6,
+        "distance": "1.343 kpc",
+        "description": null,
+        "aliases": [
+          "NGC 2482"
+        ],
+        "identityWarning": null,
+        "coordinates": {
+          "raDegrees": 118.7916667,
+          "decDegrees": -24.2546389
+        },
+        "catalogThumbnail": {
+          "status": "unavailable",
+          "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
+        }
+      },
+      "angularSeparationDegrees": 0.68541,
+      "relationship": {
+        "type": "near_field",
+        "wording": "near-field match",
+        "tnsReportedHost": null
+      },
+      "lastModifiedUTC": "2026-12-09T16:45:59Z",
+      "provenance": {
+        "reportingGroup": "ATLAS",
+        "sourceGroup": "ATLAS",
+        "internalNames": [
+          "ATLAS26oeu"
+        ]
+      },
+      "promotionReasons": [
+        {
+          "code": "classified_score",
+          "stableTriggerID": "5ecc323cc42dee73269ead4e84376fa26104e2a5e91fbac5e1cf0cbaa0713b2b",
+          "policyID": "tns-classified-score-v1",
+          "score": 87,
+          "classification": {
+            "kind": "supernova",
+            "type": "SN IIn",
+            "status": null
+          },
+          "confidence": "score_eligibility",
+          "triggeredAtUTC": "2026-12-10T13:25:55Z",
+          "evidenceAtUTC": "2026-12-09T16:45:59Z",
+          "sourceURL": "https://www.wis-tns.org/object/2026akod",
+          "sourceReviewQueue": "transient-review-2026-12-10.json",
+          "reviewSetID": "bc4a6b25bb67ee72",
+          "evidenceHash": "fd8fa10a347dd103",
+          "automaticEligible": true,
+          "evidence": []
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "approvedBy": "astroguide:classified-score-policy-v1",
+        "approvedAtUTC": "2026-12-11T13:25:22Z",
+        "sourceReviewQueue": "transient-review-2026-12-10.json",
+        "reviewSetID": "bc4a6b25bb67ee72",
+        "evidenceHash": "fd8fa10a347dd103"
+      },
+      "previousCurationWindow": {
+        "startsAtUTC": "2026-11-22T03:30:25Z",
+        "expiresAtUTC": "2026-12-22T03:30:25Z"
       }
     },
     {
@@ -7162,7 +6200,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-23T04:04:03Z",
-        "ageDays": 10,
+        "ageDays": 13,
         "magnitude": 19.0306,
         "band": "r"
       },
@@ -7265,9 +6303,9 @@
           "triggeredAtUTC": "2026-12-01T13:29:12Z",
           "evidenceAtUTC": "2026-11-30T20:07:16Z",
           "sourceURL": "https://www.wis-tns.org/object/2026akwj",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "6a215633d6943d20",
+          "sourceReviewQueue": "transient-review-2026-12-06.json",
+          "reviewSetID": "2ddec8fa67024952",
+          "evidenceHash": "cec18003069f3552",
           "automaticEligible": true,
           "evidence": []
         }
@@ -7275,10 +6313,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "6a215633d6943d20"
+        "approvedAtUTC": "2026-12-07T13:23:19Z",
+        "sourceReviewQueue": "transient-review-2026-12-06.json",
+        "reviewSetID": "2ddec8fa67024952",
+        "evidenceHash": "cec18003069f3552"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-23T04:04:03Z",
@@ -7303,7 +6341,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-23T09:24:52Z",
-        "ageDays": 10,
+        "ageDays": 13,
         "magnitude": 17.993,
         "band": "orange"
       },
@@ -7414,9 +6452,9 @@
           "triggeredAtUTC": "2026-11-26T13:22:23Z",
           "evidenceAtUTC": "2026-11-30T09:02:05Z",
           "sourceURL": "https://www.wis-tns.org/object/2026aknq",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "5fed201d1c019d60",
+          "sourceReviewQueue": "transient-review-2026-12-06.json",
+          "reviewSetID": "2ddec8fa67024952",
+          "evidenceHash": "dbf61362d6e1f575",
           "automaticEligible": true,
           "evidence": []
         }
@@ -7424,10 +6462,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "5fed201d1c019d60"
+        "approvedAtUTC": "2026-12-07T13:23:19Z",
+        "sourceReviewQueue": "transient-review-2026-12-06.json",
+        "reviewSetID": "2ddec8fa67024952",
+        "evidenceHash": "dbf61362d6e1f575"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-23T09:24:52Z",
@@ -7452,7 +6490,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-23T15:09:57Z",
-        "ageDays": 10,
+        "ageDays": 17,
         "magnitude": 16.694,
         "band": "orange"
       },
@@ -7474,7 +6512,12 @@
           "bibcode": "2026TNSTR4754....1T",
           "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR4754....1T/abstract"
         },
-        "classificationReferences": []
+        "classificationReferences": [
+          {
+            "bibcode": "2026TNSCR4847....1B",
+            "url": "https://ui.adsabs.harvard.edu/abs/2026TNSCR4847....1B/abstract"
+          }
+        ]
       },
       "enrichment": {
         "status": "partial",
@@ -7489,8 +6532,8 @@
         ]
       },
       "coordinates": {
-        "raDegrees": 206.308654,
-        "decDegrees": 47.863817
+        "raDegrees": 206.3086696,
+        "decDegrees": 47.8638457
       },
       "score": 90,
       "reasonTags": [
@@ -7533,12 +6576,13 @@
         "wording": "near-field match",
         "tnsReportedHost": null
       },
-      "lastModifiedUTC": "2026-11-29T05:33:13Z",
+      "lastModifiedUTC": "2026-12-06T13:55:16Z",
       "provenance": {
         "reportingGroup": "ATLAS",
         "sourceGroup": "ATLAS",
         "internalNames": [
-          "ATLAS26oes"
+          "ATLAS26oes",
+          "ZTF26acibcts"
         ]
       },
       "promotionReasons": [
@@ -7554,11 +6598,11 @@
           },
           "confidence": "score_eligibility",
           "triggeredAtUTC": "2026-11-30T13:23:30Z",
-          "evidenceAtUTC": "2026-11-29T05:33:13Z",
+          "evidenceAtUTC": "2026-12-06T13:55:16Z",
           "sourceURL": "https://www.wis-tns.org/object/2026akoc",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "e922bb181cd4cf56",
+          "sourceReviewQueue": "transient-review-2026-12-10.json",
+          "reviewSetID": "bc4a6b25bb67ee72",
+          "evidenceHash": "1891ac77b1558465",
           "automaticEligible": true,
           "evidence": []
         }
@@ -7566,10 +6610,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "e922bb181cd4cf56"
+        "approvedAtUTC": "2026-12-11T13:25:22Z",
+        "sourceReviewQueue": "transient-review-2026-12-10.json",
+        "reviewSetID": "bc4a6b25bb67ee72",
+        "evidenceHash": "1891ac77b1558465"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-23T15:09:57Z",
@@ -7594,7 +6638,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-24T13:26:49Z",
-        "ageDays": 9,
+        "ageDays": 14,
         "magnitude": 15.639,
         "band": "r"
       },
@@ -7698,9 +6742,9 @@
           "triggeredAtUTC": "2026-12-03T13:27:59Z",
           "evidenceAtUTC": "2026-12-02T08:55:41Z",
           "sourceURL": "https://www.wis-tns.org/object/2026aktu",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "54677f87504b316c",
+          "sourceReviewQueue": "transient-review-2026-12-08.json",
+          "reviewSetID": "5299ff88a36f804c",
+          "evidenceHash": "0aafc22c914168dd",
           "automaticEligible": true,
           "evidence": []
         }
@@ -7708,14 +6752,305 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "54677f87504b316c"
+        "approvedAtUTC": "2026-12-09T13:25:52Z",
+        "sourceReviewQueue": "transient-review-2026-12-08.json",
+        "reviewSetID": "5299ff88a36f804c",
+        "evidenceHash": "0aafc22c914168dd"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-24T13:26:49Z",
         "expiresAtUTC": "2026-12-24T13:26:49Z"
+      }
+    },
+    {
+      "id": "tns:226662",
+      "source": "TNS",
+      "sourceId": "226662",
+      "sourceObjectName": "SN2026akrw",
+      "sourceURL": "https://www.wis-tns.org/object/2026akrw",
+      "title": "Supernova SN2026akrw near NGC 1954",
+      "shortTitle": "SN2026akrw",
+      "eventType": "transientOpportunity",
+      "reviewOnly": false,
+      "urgency": "watch",
+      "recommendedReviewAction": "approved",
+      "activeWindow": {
+        "startsAtUTC": "2026-11-25T00:06:02Z",
+        "expiresAtUTC": "2027-02-23T00:06:02Z"
+      },
+      "discovery": {
+        "dateUTC": "2026-11-25T00:06:02Z",
+        "ageDays": 15,
+        "magnitude": 18.92,
+        "band": "L"
+      },
+      "reportedMagnitude": {
+        "value": null,
+        "band": null
+      },
+      "classification": {
+        "kind": "supernova",
+        "type": "SN Ia",
+        "status": null
+      },
+      "tnsContext": {
+        "redshift": 0.041,
+        "reporters": "D. O'Neill, K. Ackley, M. Dyer, J. Lyman, K. Ulaczyk, D. Steeghs, D. Galloway, V. Dhillon, P. O'Brien, G. Ramsay, K. Noysena, R. Kotak, R. Breton, J. Casares, L. Nuttall, R. Starling, B. Gompertz, B. Godson, T. Killestein, A. Kumar, M. Pursiainen, on behalf of GOTO collaboration",
+        "receivedAtUTC": "2026-11-25T22:10:14Z",
+        "createdAtUTC": "2026-11-25T22:10:17Z",
+        "discoveryReference": {
+          "bibcode": "2026TNSTR4775....1O",
+          "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR4775....1O/abstract"
+        },
+        "classificationReferences": []
+      },
+      "enrichment": {
+        "status": "partial",
+        "sources": [
+          "tns_staged_daily_delta",
+          "astroguide_catalog"
+        ],
+        "missing": [
+          "tns_reported_host",
+          "latest_public_photometry",
+          "latest_public_spectrum"
+        ]
+      },
+      "coordinates": {
+        "raDegrees": 359.2998045,
+        "decDegrees": 16.585116
+      },
+      "score": 80,
+      "reasonTags": [
+        "classified_high_interest_transient",
+        "discovered_within_30_days",
+        "discovery_magnitude_watch_band",
+        "separation_le_2_deg",
+        "nearby_catalog_object_is_galaxy",
+        "recognizable_astroguide_subject"
+      ],
+      "astroGuideObject": {
+        "id": "IC 5378 NED02",
+        "displayName": "NGC 1954",
+        "catalogName": "IC IC 5378 NED02",
+        "objectType": "Galaxy",
+        "constellation": "Peg",
+        "magnitude": null,
+        "angularSizeArcmin": 0.6,
+        "angularSizeMajorArcmin": 0.6,
+        "angularSizeMinorArcmin": 0.53,
+        "distance": null,
+        "description": "NGC 1954 is a large spiral galaxy in the constellation of Lepus. Its velocity with respect to the cosmic microwave background is 3,172 \u00b1 4 km/s, which corresponds to a Hubble distance of 46.8 \u00b1 3.3 Mpc Mpc. It was discovered by German-British astronomer William Herschel on 14 December 1786.",
+        "aliases": [
+          "MCG +03-01-016",
+          "PGC 000178",
+          "UGC 00001 NED02",
+          "NGC 1954"
+        ],
+        "identityWarning": null,
+        "coordinates": {
+          "raDegrees": 0.6570833,
+          "decDegrees": 16.6522222
+        },
+        "catalogThumbnail": {
+          "status": "unavailable",
+          "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
+        }
+      },
+      "angularSeparationDegrees": 1.30231,
+      "relationship": {
+        "type": "near_field",
+        "wording": "near-field match",
+        "tnsReportedHost": null
+      },
+      "lastModifiedUTC": "2026-12-04T19:19:33Z",
+      "provenance": {
+        "reportingGroup": "GOTO",
+        "sourceGroup": "GOTO",
+        "internalNames": [
+          "GOTO26mtl",
+          "ZTF26aciqaxs",
+          "ATLAS26ogv"
+        ]
+      },
+      "promotionReasons": [
+        {
+          "code": "classified_score",
+          "stableTriggerID": "f68c6ebd013d496bc017215af0c2744d5bd620216c885e1cc8fd4ab27d78b26f",
+          "policyID": "tns-classified-score-v1",
+          "score": 80,
+          "classification": {
+            "kind": "supernova",
+            "type": "SN Ia",
+            "status": null
+          },
+          "confidence": "score_eligibility",
+          "triggeredAtUTC": "2026-12-06T13:21:28Z",
+          "evidenceAtUTC": "2026-12-04T19:19:33Z",
+          "sourceURL": "https://www.wis-tns.org/object/2026akrw",
+          "sourceReviewQueue": "transient-review-2026-12-10.json",
+          "reviewSetID": "bc4a6b25bb67ee72",
+          "evidenceHash": "fbb2a6ef26cb5f1b",
+          "automaticEligible": true,
+          "evidence": []
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "approvedBy": "astroguide:classified-score-policy-v1",
+        "approvedAtUTC": "2026-12-11T13:25:22Z",
+        "sourceReviewQueue": "transient-review-2026-12-10.json",
+        "reviewSetID": "bc4a6b25bb67ee72",
+        "evidenceHash": "fbb2a6ef26cb5f1b"
+      },
+      "previousCurationWindow": {
+        "startsAtUTC": "2026-11-25T00:06:02Z",
+        "expiresAtUTC": "2026-12-25T00:06:02Z"
+      }
+    },
+    {
+      "id": "tns:226660",
+      "source": "TNS",
+      "sourceId": "226660",
+      "sourceObjectName": "SN2026akru",
+      "sourceURL": "https://www.wis-tns.org/object/2026akru",
+      "title": "Supernova SN2026akru near NGC3953",
+      "shortTitle": "SN2026akru",
+      "eventType": "transientOpportunity",
+      "reviewOnly": false,
+      "urgency": "watch",
+      "recommendedReviewAction": "approved",
+      "activeWindow": {
+        "startsAtUTC": "2026-11-25T14:11:30Z",
+        "expiresAtUTC": "2027-02-23T14:11:30Z"
+      },
+      "discovery": {
+        "dateUTC": "2026-11-25T14:11:30Z",
+        "ageDays": 15,
+        "magnitude": 18.798,
+        "band": "orange"
+      },
+      "reportedMagnitude": {
+        "value": null,
+        "band": null
+      },
+      "classification": {
+        "kind": "supernova",
+        "type": "SN IIn",
+        "status": null
+      },
+      "tnsContext": {
+        "redshift": 0.071,
+        "reporters": "J. Tonry, L. Denneau, H. Weiland, E. Gafton (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarc\u00f3n, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles, K. Halder (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman, C. Liu (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt (ANU)",
+        "receivedAtUTC": "2026-11-25T17:41:45Z",
+        "createdAtUTC": "2026-11-25T17:41:47Z",
+        "discoveryReference": {
+          "bibcode": "2026TNSTR4774....1T",
+          "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR4774....1T/abstract"
+        },
+        "classificationReferences": []
+      },
+      "enrichment": {
+        "status": "partial",
+        "sources": [
+          "tns_staged_daily_delta",
+          "astroguide_catalog"
+        ],
+        "missing": [
+          "tns_reported_host",
+          "latest_public_photometry",
+          "latest_public_spectrum"
+        ]
+      },
+      "coordinates": {
+        "raDegrees": 178.0500584,
+        "decDegrees": 52.6666896
+      },
+      "score": 87,
+      "reasonTags": [
+        "classified_high_interest_transient",
+        "discovered_within_30_days",
+        "discovery_magnitude_watch_band",
+        "separation_le_1_deg",
+        "nearby_catalog_object_is_galaxy",
+        "recognizable_astroguide_subject"
+      ],
+      "astroGuideObject": {
+        "id": "NGC3953",
+        "displayName": "NGC3953",
+        "catalogName": "NGC NGC3953",
+        "objectType": "Galaxy",
+        "constellation": "Ursa Major",
+        "magnitude": 10.1,
+        "angularSizeArcmin": 6.14,
+        "angularSizeMajorArcmin": 6.14,
+        "angularSizeMinorArcmin": 3.13,
+        "distance": null,
+        "description": "NGC 3953 is a barred spiral galaxy located in the constellation Ursa Major. Its velocity with respect to the cosmic microwave background is 1,236\u00b113\u00a0km/s, which corresponds to a Hubble distance of 59.4\u00a0\u00b1\u00a04.2\u00a0Mly (18.22\u00a0\u00b1\u00a01.29\u00a0Mpc). However, 33 non-redshift measurements give a closer mean distance of 54.10\u00a0\u00b1\u00a01.93\u00a0Mly (16.588\u00a0\u00b1\u00a00.592\u00a0Mpc). It was discovered by Pierre M\u00e9chain on 12 March 1781.",
+        "aliases": [
+          "PGC 37306",
+          "UGC 6870"
+        ],
+        "identityWarning": null,
+        "coordinates": {
+          "raDegrees": 178.45,
+          "decDegrees": 52.3267778
+        },
+        "catalogThumbnail": {
+          "status": "unavailable",
+          "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
+        }
+      },
+      "angularSeparationDegrees": 0.41812,
+      "relationship": {
+        "type": "near_field",
+        "wording": "near-field match",
+        "tnsReportedHost": null
+      },
+      "lastModifiedUTC": "2026-12-09T17:19:50Z",
+      "provenance": {
+        "reportingGroup": "ATLAS",
+        "sourceGroup": "ATLAS",
+        "internalNames": [
+          "ATLAS26off",
+          "ZTF26aciawxw",
+          "GOTO26muw",
+          "WFST261119bmmsc"
+        ]
+      },
+      "promotionReasons": [
+        {
+          "code": "classified_score",
+          "stableTriggerID": "d7dd4cbb126ec0dce2ab15e3fa94048691dbd802bcea7701ec65d9a99d320bf2",
+          "policyID": "tns-classified-score-v1",
+          "score": 87,
+          "classification": {
+            "kind": "supernova",
+            "type": "SN IIn",
+            "status": null
+          },
+          "confidence": "score_eligibility",
+          "triggeredAtUTC": "2026-12-10T13:25:55Z",
+          "evidenceAtUTC": "2026-12-09T17:19:50Z",
+          "sourceURL": "https://www.wis-tns.org/object/2026akru",
+          "sourceReviewQueue": "transient-review-2026-12-10.json",
+          "reviewSetID": "bc4a6b25bb67ee72",
+          "evidenceHash": "13eda3fc424b0516",
+          "automaticEligible": true,
+          "evidence": []
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "approvedBy": "astroguide:classified-score-policy-v1",
+        "approvedAtUTC": "2026-12-11T13:25:22Z",
+        "sourceReviewQueue": "transient-review-2026-12-10.json",
+        "reviewSetID": "bc4a6b25bb67ee72",
+        "evidenceHash": "13eda3fc424b0516"
+      },
+      "previousCurationWindow": {
+        "startsAtUTC": "2026-11-25T14:11:30Z",
+        "expiresAtUTC": "2026-12-25T14:11:30Z"
       }
     },
     {
@@ -7859,6 +7194,152 @@
       }
     },
     {
+      "id": "tns:227039",
+      "source": "TNS",
+      "sourceId": "227039",
+      "sourceObjectName": "SN2026algc",
+      "sourceURL": "https://www.wis-tns.org/object/2026algc",
+      "title": "Supernova SN2026algc near SN 1994I",
+      "shortTitle": "SN2026algc",
+      "eventType": "transientOpportunity",
+      "reviewOnly": false,
+      "urgency": "watch",
+      "recommendedReviewAction": "approved",
+      "activeWindow": {
+        "startsAtUTC": "2026-11-30T08:22:05Z",
+        "expiresAtUTC": "2027-02-28T08:22:05Z"
+      },
+      "discovery": {
+        "dateUTC": "2026-11-30T08:22:05Z",
+        "ageDays": 10,
+        "magnitude": 18.932,
+        "band": "cyan"
+      },
+      "reportedMagnitude": {
+        "value": null,
+        "band": null
+      },
+      "classification": {
+        "kind": "supernova",
+        "type": "SN Ia",
+        "status": null
+      },
+      "tnsContext": {
+        "redshift": 0.085,
+        "reporters": "J. Tonry, L. Denneau, H. Weiland, E. Gafton (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarc\u00f3n, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles, K. Halder (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman, C. Liu (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt, A. Protheroe (ANU)",
+        "receivedAtUTC": "2026-12-01T09:20:54Z",
+        "createdAtUTC": "2026-12-01T09:21:00Z",
+        "discoveryReference": {
+          "bibcode": "2026TNSTR4886....1T",
+          "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR4886....1T/abstract"
+        },
+        "classificationReferences": []
+      },
+      "enrichment": {
+        "status": "partial",
+        "sources": [
+          "tns_staged_daily_delta",
+          "astroguide_catalog"
+        ],
+        "missing": [
+          "tns_reported_host",
+          "latest_public_photometry",
+          "latest_public_spectrum"
+        ]
+      },
+      "coordinates": {
+        "raDegrees": 1.8605888,
+        "decDegrees": 32.3839168
+      },
+      "score": 80,
+      "reasonTags": [
+        "classified_high_interest_transient",
+        "discovered_within_30_days",
+        "discovery_magnitude_watch_band",
+        "separation_le_2_deg",
+        "nearby_catalog_object_is_galaxy",
+        "recognizable_astroguide_subject"
+      ],
+      "astroGuideObject": {
+        "id": "IC 5371",
+        "displayName": "SN 1994I",
+        "catalogName": "IC IC 5371",
+        "objectType": "Galaxy",
+        "constellation": "And",
+        "magnitude": null,
+        "angularSizeArcmin": 0.52,
+        "angularSizeMajorArcmin": 0.52,
+        "angularSizeMinorArcmin": 0.45,
+        "distance": null,
+        "description": "SN 1994I is a Type Ic supernova discovered on April 2, 1994 in the Whirlpool Galaxy by amateur astronomers Tim Puckett and Jerry Armstrong of the Atlanta Astronomy Club. Type Ic supernova are a rare type of supernova that result from the explosion of a very massive star that has shed its outer layers of hydrogen and helium. The explosion results in a highly luminous burst of radiation that then dims over the course of weeks or months. SN 1994I was a relatively nearby supernova, and provided an important addition to the then small collection of known Type Ic supernova. Very early images were captured of SN 1994I, as two high school students in Oil City, Pennsylvania serendipitously took images of the Whirlpool Galaxy using the 30-inch telescope at Leuschner Observatory on March 31, 1994, which included SN 1994I just after it began to brighten.",
+        "aliases": [
+          "2MASX J00001476+3249552",
+          "PGC 000024",
+          "I5371",
+          "SN 1994I"
+        ],
+        "identityWarning": null,
+        "coordinates": {
+          "raDegrees": 0.0615833,
+          "decDegrees": 32.832
+        },
+        "catalogThumbnail": {
+          "status": "unavailable",
+          "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
+        }
+      },
+      "angularSeparationDegrees": 1.58027,
+      "relationship": {
+        "type": "near_field",
+        "wording": "near-field match",
+        "tnsReportedHost": null
+      },
+      "lastModifiedUTC": "2026-12-10T00:05:55Z",
+      "provenance": {
+        "reportingGroup": "ATLAS",
+        "sourceGroup": "ATLAS",
+        "internalNames": [
+          "ATLAS26ojx",
+          "GOTO26nfv",
+          "PS26kyh"
+        ]
+      },
+      "promotionReasons": [
+        {
+          "code": "classified_score",
+          "stableTriggerID": "611c2a63ecb0cf4db796f10aa95fc847b9eea8b1e316d27b2e784bb17bbf5cd3",
+          "policyID": "tns-classified-score-v1",
+          "score": 80,
+          "classification": {
+            "kind": "supernova",
+            "type": "SN Ia",
+            "status": null
+          },
+          "confidence": "score_eligibility",
+          "triggeredAtUTC": "2026-12-11T13:25:22Z",
+          "evidenceAtUTC": "2026-12-10T00:05:55Z",
+          "sourceURL": "https://www.wis-tns.org/object/2026algc",
+          "sourceReviewQueue": "transient-review-2026-12-10.json",
+          "reviewSetID": "bc4a6b25bb67ee72",
+          "evidenceHash": "900a764b192f7eb9",
+          "automaticEligible": true,
+          "evidence": []
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "approvedBy": "astroguide:classified-score-policy-v1",
+        "approvedAtUTC": "2026-12-11T13:25:22Z",
+        "sourceReviewQueue": "transient-review-2026-12-10.json",
+        "reviewSetID": "bc4a6b25bb67ee72",
+        "evidenceHash": "900a764b192f7eb9"
+      },
+      "previousCurationWindow": {
+        "startsAtUTC": "2026-11-30T08:22:05Z",
+        "expiresAtUTC": "2026-12-30T08:22:05Z"
+      }
+    },
+    {
       "id": "tns:227251",
       "source": "TNS",
       "sourceId": "227251",
@@ -7876,7 +7357,7 @@
       },
       "discovery": {
         "dateUTC": "2026-12-02T01:01:55Z",
-        "ageDays": 1,
+        "ageDays": 8,
         "magnitude": 18.08,
         "band": "L"
       },
@@ -7895,7 +7376,20 @@
         "receivedAtUTC": "2026-12-02T13:03:43Z",
         "createdAtUTC": "2026-12-02T13:03:45Z",
         "discoveryReference": null,
-        "classificationReferences": []
+        "classificationReferences": [
+          {
+            "bibcode": "2026TNSCR4926....1d",
+            "url": "https://ui.adsabs.harvard.edu/abs/2026TNSCR4926....1d/abstract"
+          },
+          {
+            "bibcode": "2026TNSCR4927....1C",
+            "url": "https://ui.adsabs.harvard.edu/abs/2026TNSCR4927....1C/abstract"
+          },
+          {
+            "bibcode": "2026TNSCR4928....1W",
+            "url": "https://ui.adsabs.harvard.edu/abs/2026TNSCR4928....1W/abstract"
+          }
+        ]
       },
       "enrichment": {
         "status": "partial",
@@ -7910,13 +7404,13 @@
         ]
       },
       "coordinates": {
-        "raDegrees": 80.6459083,
-        "decDegrees": -11.5016267
+        "raDegrees": 80.6458549,
+        "decDegrees": -11.5016062
       },
-      "score": 88,
+      "score": 80,
       "reasonTags": [
         "classified_high_interest_transient",
-        "discovered_within_7_days",
+        "discovered_within_30_days",
         "discovery_magnitude_le_18_5",
         "separation_le_2_deg",
         "recognizable_astroguide_subject"
@@ -7954,19 +7448,20 @@
           "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
         }
       },
-      "angularSeparationDegrees": 1.69369,
+      "angularSeparationDegrees": 1.69374,
       "relationship": {
         "type": "near_field",
         "wording": "near-field match",
         "tnsReportedHost": null
       },
-      "lastModifiedUTC": "2026-12-03T02:10:02Z",
+      "lastModifiedUTC": "2026-12-06T23:11:16Z",
       "provenance": {
         "reportingGroup": "GOTO",
         "sourceGroup": "GOTO",
         "internalNames": [
           "GOTO26nfg",
-          "ATLAS26olm"
+          "ATLAS26olm",
+          "ZTF26acjulza"
         ]
       },
       "promotionReasons": [
@@ -7974,7 +7469,7 @@
           "code": "classified_score",
           "stableTriggerID": "9113f9bcc68aabdc1ca5ffa92dd3ba92d2565b0c16351aae0be74872786a0b4b",
           "policyID": "tns-classified-score-v1",
-          "score": 88,
+          "score": 80,
           "classification": {
             "kind": "supernova",
             "type": "SN II",
@@ -7982,11 +7477,11 @@
           },
           "confidence": "score_eligibility",
           "triggeredAtUTC": "2026-12-03T13:27:59Z",
-          "evidenceAtUTC": "2026-12-03T02:10:02Z",
+          "evidenceAtUTC": "2026-12-06T23:11:16Z",
           "sourceURL": "https://www.wis-tns.org/object/2026alof",
-          "sourceReviewQueue": "transient-review-2026-12-03.json",
-          "reviewSetID": "2a675accda335985",
-          "evidenceHash": "8630c1566e1db1f1",
+          "sourceReviewQueue": "transient-review-2026-12-10.json",
+          "reviewSetID": "bc4a6b25bb67ee72",
+          "evidenceHash": "d3a0b106cb94dcb4",
           "automaticEligible": true,
           "evidence": []
         }
@@ -7994,14 +7489,448 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-04T13:22:33Z",
-        "sourceReviewQueue": "transient-review-2026-12-03.json",
-        "reviewSetID": "2a675accda335985",
-        "evidenceHash": "8630c1566e1db1f1"
+        "approvedAtUTC": "2026-12-11T13:25:22Z",
+        "sourceReviewQueue": "transient-review-2026-12-10.json",
+        "reviewSetID": "bc4a6b25bb67ee72",
+        "evidenceHash": "d3a0b106cb94dcb4"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-12-02T01:01:55Z",
         "expiresAtUTC": "2027-01-01T01:01:55Z"
+      }
+    },
+    {
+      "id": "tns:227371",
+      "source": "TNS",
+      "sourceId": "227371",
+      "sourceObjectName": "SN2026alsr",
+      "sourceURL": "https://www.wis-tns.org/object/2026alsr",
+      "title": "Supernova SN2026alsr near NGC1146",
+      "shortTitle": "SN2026alsr",
+      "eventType": "transientOpportunity",
+      "reviewOnly": false,
+      "urgency": "watch",
+      "recommendedReviewAction": "approved",
+      "activeWindow": {
+        "startsAtUTC": "2026-12-03T21:36:38Z",
+        "expiresAtUTC": "2027-03-03T21:36:38Z"
+      },
+      "discovery": {
+        "dateUTC": "2026-12-03T21:36:38Z",
+        "ageDays": 7,
+        "magnitude": 19.38,
+        "band": "L"
+      },
+      "reportedMagnitude": {
+        "value": null,
+        "band": null
+      },
+      "classification": {
+        "kind": "supernova",
+        "type": "SN Ia",
+        "status": null
+      },
+      "tnsContext": {
+        "redshift": 0.032232,
+        "reporters": "G. Ramsay, D. O'Neill, K. Ackley, M. Dyer, J. Lyman, K. Ulaczyk, D. Steeghs, D. Galloway, V. Dhillon, P. O'Brien, K. Noysena, R. Kotak, R. Breton, J. Casares, L. Nuttall, R. Starling, B. Gompertz, B. Godson, T. Killestein, A. Kumar, M. Pursiainen, on behalf of GOTO collaboration",
+        "receivedAtUTC": "2026-12-04T09:59:29Z",
+        "createdAtUTC": "2026-12-04T09:59:31Z",
+        "discoveryReference": {
+          "bibcode": "2026TNSTR4936....1R",
+          "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR4936....1R/abstract"
+        },
+        "classificationReferences": [
+          {
+            "bibcode": "2026TNSCR5008....1B",
+            "url": "https://ui.adsabs.harvard.edu/abs/2026TNSCR5008....1B/abstract"
+          }
+        ]
+      },
+      "enrichment": {
+        "status": "partial",
+        "sources": [
+          "tns_staged_daily_delta",
+          "astroguide_catalog"
+        ],
+        "missing": [
+          "tns_reported_host",
+          "latest_public_photometry",
+          "latest_public_spectrum"
+        ]
+      },
+      "coordinates": {
+        "raDegrees": 43.8415139,
+        "decDegrees": 45.5013837
+      },
+      "score": 78,
+      "reasonTags": [
+        "classified_high_interest_transient",
+        "discovered_within_7_days",
+        "discovery_magnitude_watch_band",
+        "separation_le_2_deg",
+        "recognizable_astroguide_subject"
+      ],
+      "astroGuideObject": {
+        "id": "NGC1146",
+        "displayName": "NGC1146",
+        "catalogName": "NGC NGC1146",
+        "objectType": "Nebula",
+        "constellation": "Perseus",
+        "magnitude": null,
+        "angularSizeArcmin": null,
+        "angularSizeMajorArcmin": null,
+        "angularSizeMinorArcmin": null,
+        "distance": null,
+        "description": "A galaxy is a system of stars, stellar remnants, interstellar gas, dust, and dark matter bound together by gravity. The word is derived from the Greek galaxias (\u03b3\u03b1\u03bb\u03b1\u03be\u03af\u03b1\u03c2), literally'milky', a reference to the Milky Way galaxy that contains the Solar System. Galaxies, averaging an estimated 100\u00a0million stars, range in size from dwarfs with less than a thousand stars, to the largest galaxies known \u2013 supergiants with one hundred\u00a0trillion stars, each orbiting its galaxy's centre of mass. Most of the mass in a typical galaxy is in the form of dark matter, with only a few percent of that mass visible in the form of stars and nebulae. Supermassive black holes are a common feature at the centres of galaxies.",
+        "aliases": [
+          "Galaxy"
+        ],
+        "identityWarning": null,
+        "coordinates": {
+          "raDegrees": 44.4041667,
+          "decDegrees": 46.4269444
+        },
+        "catalogThumbnail": {
+          "status": "unavailable",
+          "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
+        }
+      },
+      "angularSeparationDegrees": 1.00479,
+      "relationship": {
+        "type": "near_field",
+        "wording": "near-field match",
+        "tnsReportedHost": null
+      },
+      "lastModifiedUTC": "2026-12-09T06:33:43Z",
+      "provenance": {
+        "reportingGroup": "GOTO",
+        "sourceGroup": "GOTO",
+        "internalNames": [
+          "GOTO26nio",
+          "ATLAS26oon",
+          "ZTF26acjtnzt"
+        ]
+      },
+      "promotionReasons": [
+        {
+          "code": "classified_score",
+          "stableTriggerID": "eba9aa818d3483e7cd689abac36a6cefb121b454abfeb5b20949d0296a96e4b7",
+          "policyID": "tns-classified-score-v1",
+          "score": 78,
+          "classification": {
+            "kind": "supernova",
+            "type": "SN Ia",
+            "status": null
+          },
+          "confidence": "score_eligibility",
+          "triggeredAtUTC": "2026-12-08T13:22:38Z",
+          "evidenceAtUTC": "2026-12-09T06:33:43Z",
+          "sourceURL": "https://www.wis-tns.org/object/2026alsr",
+          "sourceReviewQueue": "transient-review-2026-12-10.json",
+          "reviewSetID": "bc4a6b25bb67ee72",
+          "evidenceHash": "fbb80c27a58c01d8",
+          "automaticEligible": true,
+          "evidence": []
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "approvedBy": "astroguide:classified-score-policy-v1",
+        "approvedAtUTC": "2026-12-11T13:25:22Z",
+        "sourceReviewQueue": "transient-review-2026-12-10.json",
+        "reviewSetID": "bc4a6b25bb67ee72",
+        "evidenceHash": "fbb80c27a58c01d8"
+      },
+      "previousCurationWindow": {
+        "startsAtUTC": "2026-12-03T21:36:38Z",
+        "expiresAtUTC": "2027-01-02T21:36:38Z"
+      }
+    },
+    {
+      "id": "tns:227373",
+      "source": "TNS",
+      "sourceId": "227373",
+      "sourceObjectName": "SN2026alst",
+      "sourceURL": "https://www.wis-tns.org/object/2026alst",
+      "title": "Supernova SN2026alst near Collinder 113 (CR113)",
+      "shortTitle": "SN2026alst",
+      "eventType": "transientOpportunity",
+      "reviewOnly": false,
+      "urgency": "watch",
+      "recommendedReviewAction": "approved",
+      "activeWindow": {
+        "startsAtUTC": "2026-12-04T03:10:28Z",
+        "expiresAtUTC": "2027-03-04T03:10:28Z"
+      },
+      "discovery": {
+        "dateUTC": "2026-12-04T03:10:28Z",
+        "ageDays": 6,
+        "magnitude": 19.01,
+        "band": "L"
+      },
+      "reportedMagnitude": {
+        "value": null,
+        "band": null
+      },
+      "classification": {
+        "kind": "supernova",
+        "type": "SN Ia",
+        "status": null
+      },
+      "tnsContext": {
+        "redshift": 0.032,
+        "reporters": "G. Ramsay, D. O'Neill, K. Ackley, M. Dyer, J. Lyman, K. Ulaczyk, D. Steeghs, D. Galloway, V. Dhillon, P. O'Brien, K. Noysena, R. Kotak, R. Breton, J. Casares, L. Nuttall, R. Starling, B. Gompertz, B. Godson, T. Killestein, A. Kumar, M. Pursiainen, on behalf of GOTO collaboration",
+        "receivedAtUTC": "2026-12-04T10:06:43Z",
+        "createdAtUTC": "2026-12-04T10:06:45Z",
+        "discoveryReference": {
+          "bibcode": "2026TNSTR4936....1R",
+          "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR4936....1R/abstract"
+        },
+        "classificationReferences": [
+          {
+            "bibcode": "2026TNSCR5010....1S",
+            "url": "https://ui.adsabs.harvard.edu/abs/2026TNSCR5010....1S/abstract"
+          }
+        ]
+      },
+      "enrichment": {
+        "status": "partial",
+        "sources": [
+          "tns_staged_daily_delta",
+          "astroguide_catalog"
+        ],
+        "missing": [
+          "tns_reported_host",
+          "latest_public_photometry",
+          "latest_public_spectrum"
+        ]
+      },
+      "coordinates": {
+        "raDegrees": 99.5386985,
+        "decDegrees": 27.8525242
+      },
+      "score": 78,
+      "reasonTags": [
+        "classified_high_interest_transient",
+        "discovered_within_7_days",
+        "discovery_magnitude_watch_band",
+        "separation_le_2_deg",
+        "recognizable_astroguide_subject"
+      ],
+      "astroGuideObject": {
+        "id": "CR113",
+        "displayName": "Collinder 113 (CR113)",
+        "catalogName": "CR CR113",
+        "objectType": "Open_cluster",
+        "constellation": "Gemini",
+        "magnitude": 9.5,
+        "angularSizeArcmin": 4.2,
+        "angularSizeMajorArcmin": 4.2,
+        "angularSizeMinorArcmin": 4.2,
+        "distance": "3.4 kpc",
+        "description": "NGC 2266 is an open cluster of stars in the constellation of Gemini. It was discovered by German-British astronomer William Herschel on 7 December 1785. This is a relatively dim cluster with an integrated visual magnitude of 9.5 and an angular size of 5.0\u2032. The stellar members can be readily resolved with an amateur telescope. NGC 2266 is located at a distance of 10,603\u00a0ly (3,251.0\u00a0pc) from the Sun. It is located close to the opposite part of the sky from the Galactic Center, or the anti-center.",
+        "aliases": [
+          "Mel 50",
+          "NGC 2266"
+        ],
+        "identityWarning": null,
+        "coordinates": {
+          "raDegrees": 100.8291667,
+          "decDegrees": 26.9695556
+        },
+        "catalogThumbnail": {
+          "status": "unavailable",
+          "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
+        }
+      },
+      "angularSeparationDegrees": 1.44635,
+      "relationship": {
+        "type": "near_field",
+        "wording": "near-field match",
+        "tnsReportedHost": null
+      },
+      "lastModifiedUTC": "2026-12-09T09:19:00Z",
+      "provenance": {
+        "reportingGroup": "GOTO",
+        "sourceGroup": "GOTO",
+        "internalNames": [
+          "GOTO26nim",
+          "ATLAS26oor",
+          "ZTF26acjnxjo"
+        ]
+      },
+      "promotionReasons": [
+        {
+          "code": "classified_score",
+          "stableTriggerID": "c78f62c8c87af77ccd481eeb5be65b4bdda9a0825fdb638742c68b8ce8381f28",
+          "policyID": "tns-classified-score-v1",
+          "score": 78,
+          "classification": {
+            "kind": "supernova",
+            "type": "SN Ia",
+            "status": null
+          },
+          "confidence": "score_eligibility",
+          "triggeredAtUTC": "2026-12-08T13:22:38Z",
+          "evidenceAtUTC": "2026-12-09T09:19:00Z",
+          "sourceURL": "https://www.wis-tns.org/object/2026alst",
+          "sourceReviewQueue": "transient-review-2026-12-10.json",
+          "reviewSetID": "bc4a6b25bb67ee72",
+          "evidenceHash": "3730efbf23186a85",
+          "automaticEligible": true,
+          "evidence": []
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "approvedBy": "astroguide:classified-score-policy-v1",
+        "approvedAtUTC": "2026-12-11T13:25:22Z",
+        "sourceReviewQueue": "transient-review-2026-12-10.json",
+        "reviewSetID": "bc4a6b25bb67ee72",
+        "evidenceHash": "3730efbf23186a85"
+      },
+      "previousCurationWindow": {
+        "startsAtUTC": "2026-12-04T03:10:28Z",
+        "expiresAtUTC": "2027-01-03T03:10:28Z"
+      }
+    },
+    {
+      "id": "tns:227549",
+      "source": "TNS",
+      "sourceId": "227549",
+      "sourceObjectName": "SN2026alzj",
+      "sourceURL": "https://www.wis-tns.org/object/2026alzj",
+      "title": "Supernova SN2026alzj near IC3253",
+      "shortTitle": "SN2026alzj",
+      "eventType": "transientOpportunity",
+      "reviewOnly": false,
+      "urgency": "urgent",
+      "recommendedReviewAction": "approved",
+      "activeWindow": {
+        "startsAtUTC": "2026-12-05T01:26:24Z",
+        "expiresAtUTC": "2027-03-05T01:26:24Z"
+      },
+      "discovery": {
+        "dateUTC": "2026-12-05T01:26:24Z",
+        "ageDays": 5,
+        "magnitude": 14.7,
+        "band": "g"
+      },
+      "reportedMagnitude": {
+        "value": null,
+        "band": null
+      },
+      "classification": {
+        "kind": "supernova",
+        "type": "SN Ia",
+        "status": null
+      },
+      "tnsContext": {
+        "redshift": 0.00983,
+        "reporters": "K. Z. Stanek, for the ASAS-SN team",
+        "receivedAtUTC": "2026-12-05T23:06:51Z",
+        "createdAtUTC": "2026-12-05T23:06:55Z",
+        "discoveryReference": {
+          "bibcode": "2026TNSTR4951....1S",
+          "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR4951....1S/abstract"
+        },
+        "classificationReferences": []
+      },
+      "enrichment": {
+        "status": "partial",
+        "sources": [
+          "tns_staged_daily_delta",
+          "astroguide_catalog"
+        ],
+        "missing": [
+          "tns_reported_host",
+          "latest_public_photometry",
+          "latest_public_spectrum"
+        ]
+      },
+      "coordinates": {
+        "raDegrees": 183.89546,
+        "decDegrees": -35.62976
+      },
+      "score": 100,
+      "reasonTags": [
+        "classified_high_interest_transient",
+        "discovered_within_7_days",
+        "discovery_magnitude_le_16_5",
+        "separation_le_2_deg",
+        "nearby_catalog_object_is_galaxy",
+        "recognizable_astroguide_subject"
+      ],
+      "astroGuideObject": {
+        "id": "IC3253",
+        "displayName": "IC3253",
+        "catalogName": "IC IC3253",
+        "objectType": "Galaxy",
+        "constellation": "Centaurus",
+        "magnitude": 12.1,
+        "angularSizeArcmin": 3.02,
+        "angularSizeMajorArcmin": 3.02,
+        "angularSizeMinorArcmin": 1.2,
+        "distance": null,
+        "description": "extremely, excessively faint, very large, much / magnitude extended 20deg , little (adv.); long (adj.) brighter middle, or in the middle",
+        "aliases": [],
+        "identityWarning": null,
+        "coordinates": {
+          "raDegrees": 185.9375,
+          "decDegrees": -34.6221944
+        },
+        "catalogThumbnail": {
+          "status": "unavailable",
+          "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
+        }
+      },
+      "angularSeparationDegrees": 1.95048,
+      "relationship": {
+        "type": "near_field",
+        "wording": "near-field match",
+        "tnsReportedHost": null
+      },
+      "lastModifiedUTC": "2026-12-06T08:39:11Z",
+      "provenance": {
+        "reportingGroup": "ASAS-SN",
+        "sourceGroup": "ASAS-SN",
+        "internalNames": [
+          "ASASSN-26gj"
+        ]
+      },
+      "promotionReasons": [
+        {
+          "code": "classified_score",
+          "stableTriggerID": "01a7fcce9921dfcd79a1d15576ab329eb4f77c573b0f2cc33c7cbb84c3b467bb",
+          "policyID": "tns-classified-score-v1",
+          "score": 100,
+          "classification": {
+            "kind": "supernova",
+            "type": "SN Ia",
+            "status": null
+          },
+          "confidence": "score_eligibility",
+          "triggeredAtUTC": "2026-12-07T13:23:19Z",
+          "evidenceAtUTC": "2026-12-06T08:39:11Z",
+          "sourceURL": "https://www.wis-tns.org/object/2026alzj",
+          "sourceReviewQueue": "transient-review-2026-12-10.json",
+          "reviewSetID": "bc4a6b25bb67ee72",
+          "evidenceHash": "c74245611845c249",
+          "automaticEligible": true,
+          "evidence": []
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "approvedBy": "astroguide:classified-score-policy-v1",
+        "approvedAtUTC": "2026-12-11T13:25:22Z",
+        "sourceReviewQueue": "transient-review-2026-12-10.json",
+        "reviewSetID": "bc4a6b25bb67ee72",
+        "evidenceHash": "c74245611845c249"
+      },
+      "previousCurationWindow": {
+        "startsAtUTC": "2026-12-05T01:26:24Z",
+        "expiresAtUTC": "2027-01-04T01:26:24Z"
       }
     }
   ],
@@ -8068,7 +7997,49 @@
       ]
     },
     {
+      "id": "tns:219597",
+      "reasons": [
+        "invalid_or_inactive_discovery_window"
+      ]
+    },
+    {
+      "id": "tns:219602",
+      "reasons": [
+        "invalid_or_inactive_discovery_window"
+      ]
+    },
+    {
+      "id": "tns:219685",
+      "reasons": [
+        "invalid_or_inactive_discovery_window"
+      ]
+    },
+    {
+      "id": "tns:219695",
+      "reasons": [
+        "invalid_or_inactive_discovery_window"
+      ]
+    },
+    {
+      "id": "tns:219696",
+      "reasons": [
+        "invalid_or_inactive_discovery_window"
+      ]
+    },
+    {
+      "id": "tns:219710",
+      "reasons": [
+        "invalid_or_inactive_discovery_window"
+      ]
+    },
+    {
       "id": "tns:219804",
+      "reasons": [
+        "invalid_or_inactive_discovery_window"
+      ]
+    },
+    {
+      "id": "tns:219842",
       "reasons": [
         "invalid_or_inactive_discovery_window"
       ]
