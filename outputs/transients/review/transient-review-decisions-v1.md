@@ -3,7 +3,7 @@
 > **Merge-to-publish contract:** the generated runtime feed contains only active, current-evidence, safety-eligible approved entries. Merging publishes that set through dynamic metadata. Pending, hold, rejected, expired and safety-excluded entries are not published.
 
 - **Approved and active in runtime:** 55
-- **Pending review:** 1692
+- **Pending review:** 1725
 - **On hold:** 0
 - **Rejected:** 0
 - **Approved but expired:** 18
@@ -50,7 +50,7 @@ Edit `outputs/transients/review/transient-review-decisions-v1.json`, then rerun 
 | Pending | [AT2026ably](https://www.wis-tns.org/object/2026ably) | approve | 14.52 | transient_candidate | NGC265 (0.09236 deg) | 2026-12-06T03:25:55Z |
 | Pending | [AT2026absv](https://www.wis-tns.org/object/2026absv) | hold | 19.48 | transient_candidate | NGC 3561 (1.10562 deg) | 2026-12-13T10:32:09Z |
 | Pending | [AT2026abuf](https://www.wis-tns.org/object/2026abuf) | approve | 17.89 | transient_candidate | Wild Duck cluster (0.20167 deg) | 2026-11-27T16:27:06Z |
-| Approved (automatic) | [SN2026abwr](https://www.wis-tns.org/object/2026abwr) | approve | 18.4 | SN Ia | IC2233 (1.70183 deg) | 2026-12-12T11:24:59Z |
+| Pending | [SN2026abwr](https://www.wis-tns.org/object/2026abwr) | approve | 18.4 | SN Ia | IC2233 (1.70183 deg) | 2026-12-12T11:24:59Z |
 | Pending | [AT2026abys](https://www.wis-tns.org/object/2026abys) | approve | 18.077 | transient_candidate | Caldwell 7 (C7) (0.62232 deg) | 2026-12-16T04:35:54Z |
 | Pending | [AT2026abyt](https://www.wis-tns.org/object/2026abyt) | hold | 19.14 | transient_candidate | IC2170 (1.73601 deg) | 2026-12-16T05:48:58Z |
 | Pending | [AT2026abyx](https://www.wis-tns.org/object/2026abyx) | approve | 18.3 | transient_candidate | Great Nebula in Andromeda (0.01298 deg) | 2026-12-16T21:25:12Z |
@@ -1619,8 +1619,8 @@ Edit `outputs/transients/review/transient-review-decisions-v1.json`, then rerun 
 | Pending | [AT2026amfu](https://www.wis-tns.org/object/2026amfu) | hold | 17.9439 | transient_candidate | IC 1613 (1.85091 deg) | 2027-03-05T13:28:37Z |
 | Pending | [AT2026amfv](https://www.wis-tns.org/object/2026amfv) | hold | 19.7288 | transient_candidate | IC983 (1.62227 deg) | 2027-03-06T13:25:51Z |
 | Pending | [AT2026amfw](https://www.wis-tns.org/object/2026amfw) | hold | 19.1087 | transient_candidate | NGC4981 (0.17324 deg) | 2027-02-19T13:15:22Z |
-| Pending | [AT2026amfz](https://www.wis-tns.org/object/2026amfz) | hold | 20.13 | transient_candidate | NGC2973 (0.65713 deg) | 2027-03-06T16:56:06Z |
-| Pending | [AT2026amga](https://www.wis-tns.org/object/2026amga) | hold | 20.02 | transient_candidate | Ghost of Jupiter (0.72955 deg) | 2027-03-05T16:30:44Z |
+| Pending | [AT2026amfz](https://www.wis-tns.org/object/2026amfz) | hold | 20.13 | transient_candidate | NGC2973 (0.65712 deg) | 2027-03-06T16:56:06Z |
+| Pending | [AT2026amga](https://www.wis-tns.org/object/2026amga) | hold | 20.02 | transient_candidate | Ghost of Jupiter (0.72961 deg) | 2027-03-05T16:30:44Z |
 | Pending | [AT2026amgb](https://www.wis-tns.org/object/2026amgb) | hold | 20.12 | transient_candidate | IC543 (0.88644 deg) | 2027-03-03T06:02:26Z |
 | Pending | [AT2026amge](https://www.wis-tns.org/object/2026amge) | hold | 20.23 | transient_candidate | NGC779 (1.86987 deg) | 2027-02-28T22:21:26Z |
 | Pending | [AT2026amgf](https://www.wis-tns.org/object/2026amgf) | hold | 20.35 | transient_candidate | NGC 5746 (0.71193 deg) | 2027-02-28T11:32:18Z |
@@ -1725,7 +1725,7 @@ Edit `outputs/transients/review/transient-review-decisions-v1.json`, then rerun 
 | Pending | [AT2026amro](https://www.wis-tns.org/object/2026amro) | hold | 20.2579 | transient_candidate | Lynds Bright Nebula 1069 (LBN1069) (1.53288 deg) | 2027-03-05T13:12:14Z |
 | Pending | [AT2026amrt](https://www.wis-tns.org/object/2026amrt) | hold | 20.2865 | transient_candidate | NGC 1701 (0.84007 deg) | 2027-03-05T03:13:42Z |
 | Pending | [AT2026amru](https://www.wis-tns.org/object/2026amru) | approve | 17.4 | transient_candidate | NGC4709 (1.53872 deg) | 2027-03-08T06:44:31Z |
-| Pending | [AT2026amrv](https://www.wis-tns.org/object/2026amrv) | hold | 20.1 | transient_candidate | Lynds Bright Nebula 639 (LBN639) (1.53703 deg) | 2027-03-08T13:23:39Z |
+| Pending | [AT2026amrv](https://www.wis-tns.org/object/2026amrv) | hold | 20.1 | transient_candidate | Lynds Bright Nebula 639 (LBN639) (1.53708 deg) | 2027-03-08T13:23:39Z |
 | Pending | [AT2026amry](https://www.wis-tns.org/object/2026amry) | hold | 22.5455 | transient_candidate | IC2000 (0.82619 deg) | 2027-03-09T07:45:29Z |
 | Pending | [AT2026amrz](https://www.wis-tns.org/object/2026amrz) | hold | 22.4994 | transient_candidate | NGC1425 (1.33753 deg) | 2027-03-09T07:20:47Z |
 | Pending | [AT2026amsa](https://www.wis-tns.org/object/2026amsa) | hold | 22.7295 | transient_candidate | IC2000 (1.1398 deg) | 2027-03-09T07:45:29Z |
@@ -1749,7 +1749,7 @@ Edit `outputs/transients/review/transient-review-decisions-v1.json`, then rerun 
 | Pending | [AT2026amtg](https://www.wis-tns.org/object/2026amtg) | hold | 19.69 | transient_candidate | Lynds Bright Nebula 1087 (LBN1087) (1.32112 deg) | 2027-03-06T16:32:07Z |
 | Pending | [AT2026amtj](https://www.wis-tns.org/object/2026amtj) | hold | 23.8098 | transient_candidate | NGC 2207 / IC 2163 (0.10256 deg) | 2027-03-09T07:04:20Z |
 | Pending | [AT2026amtk](https://www.wis-tns.org/object/2026amtk) | hold | 22.1731 | transient_candidate | NGC1532 (0.53941 deg) | 2027-03-09T07:04:20Z |
-| Pending | [AT2026amtm](https://www.wis-tns.org/object/2026amtm) | hold | 19.263 | transient_candidate | IC240 (0.24612 deg) | 2027-03-09T08:46:22Z |
+| Approved (automatic) | [SN2026amtm](https://www.wis-tns.org/object/2026amtm) | hold | 19.263 | SN Ia | IC240 (0.24612 deg) | 2027-03-09T08:46:22Z |
 | Pending | [AT2026amtq](https://www.wis-tns.org/object/2026amtq) | hold | 20.06 | transient_candidate | Sharpless 260 (SH2-260) (1.65126 deg) | 2027-03-08T13:01:32Z |
 | Pending | [AT2026amtr](https://www.wis-tns.org/object/2026amtr) | hold | 20.31 | transient_candidate | IC2163 (1.20842 deg) | 2027-03-06T16:58:27Z |
 | Pending | [AT2026amts](https://www.wis-tns.org/object/2026amts) | hold | 20.21 | transient_candidate | IC2084 (1.61819 deg) | 2027-03-08T12:08:25Z |
@@ -1780,3 +1780,36 @@ Edit `outputs/transients/review/transient-review-decisions-v1.json`, then rerun 
 | Pending | [AT2026amwm](https://www.wis-tns.org/object/2026amwm) | hold | 20.1352 | transient_candidate | IC 2006 (0.45821 deg) | 2027-03-06T12:51:35Z |
 | Pending | [AT2026amwn](https://www.wis-tns.org/object/2026amwn) | hold | 19.0006 | transient_candidate | NGC5242 (0.28812 deg) | 2027-03-07T13:26:49Z |
 | Pending | [AT2026amwr](https://www.wis-tns.org/object/2026amwr) | hold | 19.49 | transient_candidate | IC 1101 (1.77992 deg) | 2027-03-10T11:33:22Z |
+| Pending | [AT2026amwu](https://www.wis-tns.org/object/2026amwu) | hold | 20.16 | transient_candidate | IC 1101 (0.79812 deg) | 2027-02-27T05:59:42Z |
+| Pending | [AT2026amww](https://www.wis-tns.org/object/2026amww) | hold | 20.226 | transient_candidate | NGC1147 (1.64827 deg) | 2027-03-06T05:10:25Z |
+| Pending | [AT2026amwx](https://www.wis-tns.org/object/2026amwx) | hold | 19.8847 | transient_candidate | NGC 7448 (1.68454 deg) | 2027-03-07T02:15:52Z |
+| Pending | [AT2026amxb](https://www.wis-tns.org/object/2026amxb) | hold | 19.5089 | transient_candidate | NGC5204 (0.68838 deg) | 2027-02-25T12:16:37Z |
+| Pending | [AT2026amxf](https://www.wis-tns.org/object/2026amxf) | hold | 20.0861 | transient_candidate | NGC3079 (1.81489 deg) | 2027-03-05T10:20:10Z |
+| Pending | [AT2026amxg](https://www.wis-tns.org/object/2026amxg) | hold | 19.9774 | transient_candidate | NGC 2808 (1.6076 deg) | 2027-03-06T12:53:38Z |
+| Pending | [AT2026amxh](https://www.wis-tns.org/object/2026amxh) | hold | 19.053 | transient_candidate | NGC5363 (1.02084 deg) | 2027-03-07T13:25:23Z |
+| Pending | [AT2026amxi](https://www.wis-tns.org/object/2026amxi) | hold | 19.9677 | transient_candidate | NGC797 (0.89725 deg) | 2027-03-06T10:17:21Z |
+| Pending | [AT2026amxq](https://www.wis-tns.org/object/2026amxq) | hold | 20.52 | transient_candidate | NGC1433 (0.98009 deg) | 2027-03-05T12:32:20Z |
+| Pending | [AT2026amxt](https://www.wis-tns.org/object/2026amxt) | hold | 20.31 | transient_candidate | NGC1269 (1.79523 deg) | 2027-03-09T11:24:00Z |
+| Pending | [AT2026amxw](https://www.wis-tns.org/object/2026amxw) | hold | 20.44 | transient_candidate | IC1898 (0.87604 deg) | 2027-03-05T12:04:25Z |
+| Pending | [AT2026amxx](https://www.wis-tns.org/object/2026amxx) | hold | 19.43 | transient_candidate | NGC3621 (1.04984 deg) | 2027-03-10T17:33:02Z |
+| Pending | [AT2026amxz](https://www.wis-tns.org/object/2026amxz) | hold | 20.26 | transient_candidate | NGC2986 (1.64335 deg) | 2027-03-05T15:42:29Z |
+| Pending | [AT2026amyb](https://www.wis-tns.org/object/2026amyb) | hold | 23.78 | transient_candidate | IC2000 (1.80828 deg) | 2027-03-01T03:54:06Z |
+| Pending | [AT2026amyc](https://www.wis-tns.org/object/2026amyc) | hold | 20.35 | transient_candidate | NGC7565 (1.96816 deg) | 2027-03-07T12:25:55Z |
+| Pending | [AT2026amye](https://www.wis-tns.org/object/2026amye) | hold | 23.31 | transient_candidate | IC2055 (1.0818 deg) | 2027-02-25T06:22:48Z |
+| Pending | [AT2026amyi](https://www.wis-tns.org/object/2026amyi) | hold | 20.25 | transient_candidate | Lynds Bright Nebula 919 (LBN919) (0.99973 deg) | 2027-03-06T12:39:46Z |
+| Pending | [AT2026amyj](https://www.wis-tns.org/object/2026amyj) | hold | 20.3 | transient_candidate | IC438 (0.54926 deg) | 2027-03-09T12:27:19Z |
+| Pending | [AT2026amyr](https://www.wis-tns.org/object/2026amyr) | hold | 19.9 | transient_candidate | NGC7213 (0.6369 deg) | 2027-03-11T10:36:23Z |
+| Pending | [AT2026amys](https://www.wis-tns.org/object/2026amys) | hold | 20.44 | transient_candidate | Lynds Bright Nebula 945 (LBN945) (1.38481 deg) | 2027-03-05T12:50:25Z |
+| Pending | [AT2026amyt](https://www.wis-tns.org/object/2026amyt) | hold | 19.99 | transient_candidate | NGC1964 (1.64716 deg) | 2027-03-09T11:59:15Z |
+| Pending | [AT2026amyu](https://www.wis-tns.org/object/2026amyu) | hold | 19.93 | transient_candidate | Lynds Bright Nebula 464 (LBN464) (1.43326 deg) | 2027-02-16T19:34:20Z |
+| Pending | [AT2026amza](https://www.wis-tns.org/object/2026amza) | hold | 20.25 | transient_candidate | NGC 2207 / IC 2163 (1.11642 deg) | 2027-02-27T10:49:55Z |
+| Pending | [AT2026amzc](https://www.wis-tns.org/object/2026amzc) | hold | 19.86 | transient_candidate | NGC 4329 (1.23802 deg) | 2027-03-11T16:34:09Z |
+| Pending | [AT2026amzg](https://www.wis-tns.org/object/2026amzg) | hold | 27.24 | transient_candidate | Robin's Egg Nebula (1.91959 deg) | 2027-01-08T00:00:00Z |
+| Pending | [AT2026amzi](https://www.wis-tns.org/object/2026amzi) | hold | 20.2213 | transient_candidate | IC 1101 (0.52583 deg) | 2027-03-07T04:05:36Z |
+| Pending | [AT2026amzk](https://www.wis-tns.org/object/2026amzk) | hold | 20.5117 | transient_candidate | NGC4293 (1.24182 deg) | 2027-03-06T10:40:53Z |
+| Pending | [AT2026amzm](https://www.wis-tns.org/object/2026amzm) | hold | 20.323 | transient_candidate | NGC 2207 / IC 2163 (0.45391 deg) | 2027-03-06T12:26:55Z |
+| Pending | [AT2026amzo](https://www.wis-tns.org/object/2026amzo) | approve | 17.412 | transient_candidate | IC4280 (1.38479 deg) | 2027-03-11T15:13:57Z |
+| Pending | [AT2026amzp](https://www.wis-tns.org/object/2026amzp) | hold | 18.046 | transient_candidate | NGC 5135 (1.10623 deg) | 2027-03-11T15:13:18Z |
+| Pending | [AT2026amzq](https://www.wis-tns.org/object/2026amzq) | hold | 19.081 | transient_candidate | NGC1537 (1.37993 deg) | 2027-03-09T05:14:20Z |
+| Pending | [AT2026amzr](https://www.wis-tns.org/object/2026amzr) | hold | 19.262 | transient_candidate | NGC1400 (1.45336 deg) | 2027-03-09T07:24:14Z |
+| Pending | [AT2026amzs](https://www.wis-tns.org/object/2026amzs) | approve | 18.447 | transient_candidate | NGC5068 (1.18983 deg) | 2027-03-11T14:44:59Z |
