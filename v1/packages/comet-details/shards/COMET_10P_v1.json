@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "packageFamily": "cometDetailMetadata",
-  "packageVersion": "comet-detail-metadata-v1-20261130-aerith",
+  "packageVersion": "comet-detail-metadata-v1-20261221-aerith",
   "packageRole": "comet",
   "shardID": "COMET_10P",
   "record": {
@@ -10,23 +10,23 @@
     "displayName": "10P/Tempel",
     "aerithName": "10P/Tempel 2",
     "detailURL": "http://www.aerith.net/comet/catalog/0010P/2026.html",
-    "generatedAt": "2026-11-30T10:28:28Z",
+    "generatedAt": "2026-12-21T10:26:37Z",
     "visibilitySummary": {
       "state": "current",
-      "referenceDate": "2026-11-28",
+      "referenceDate": "2026-12-19",
       "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
       "usefulMagnitudeLimit": 16.0,
-      "aerithCurrentDate": "2026-11-28",
-      "aerithNextUsefulDate": "2026-12-05",
-      "aerithCurrentMagnitude": 12.6,
-      "aerithNextMagnitude": 12.9,
+      "aerithCurrentDate": "2026-12-19",
+      "aerithNextUsefulDate": "2026-12-26",
+      "aerithCurrentMagnitude": 13.6,
+      "aerithNextMagnitude": 13.9,
       "currentBestAltitudeDegreesByHemisphere": {
-        "north": 37.0,
-        "south": 68.0
+        "north": 43.0,
+        "south": 51.0
       },
       "nextBestAltitudeDegreesByHemisphere": {
-        "north": 39.0,
-        "south": 62.0
+        "north": 45.0,
+        "south": 46.0
       },
       "futureUsefulStartDate": null,
       "futureUsefulEndDate": null,
@@ -40,10 +40,10 @@
       "sourceGeneratedAt": "2026-07-12T21:25:04Z",
       "sampleStepHours": 12,
       "sampleCount": 731,
-      "referenceDate": "2026-11-28",
+      "referenceDate": "2026-12-19",
       "usefulMagnitudeLimit": 16.0,
-      "currentMagnitudeEstimate": 16.26,
-      "currentSampleDate": "2026-11-28",
+      "currentMagnitudeEstimate": 16.888,
+      "currentSampleDate": "2026-12-19",
       "currentSampleStatus": "tooFaint",
       "firstFutureUsefulDate": null,
       "lastFutureUsefulDate": null,
@@ -68,7 +68,7 @@
       "sourceURL": "http://www.aerith.net/comet/weekly/current.html",
       "detailURL": "http://www.aerith.net/comet/catalog/0010P/2026.html",
       "attribution": "Source: Aerith / Seiichi Yoshida",
-      "generatedAt": "2026-11-30T10:28:28Z",
+      "generatedAt": "2026-12-21T10:26:37Z",
       "permissionReceived": "2026-08-15"
     },
     "media": {
@@ -99,33 +99,33 @@
     },
     "brightness": [
       {
-        "id": "10P-2026-11-19-report-1",
-        "date": "2026-11-19",
-        "magnitude": 12.6,
+        "id": "10P-2026-12-15-report-1",
+        "date": "2026-12-15",
+        "magnitude": 13.3,
         "qualifier": "reported",
         "estimateKind": "reported",
         "isProjection": false,
         "sourceLabel": "Aerith reported magnitude",
         "sourceURL": "http://www.aerith.net/comet/catalog/0010P/2026.html",
-        "commentary": "It brightened up to 6.9 mag in summer (Aug. 5, Juan Jose Gonzalez). Now it is 12.6 mag (Nov. 19, Yoshimi Nagai). It will fade out rapidly after this. In the Northern Hemisphere, it stays observable in good condition. In the Southern Hemisphere, it will be getting lower gradually.",
+        "commentary": "It brightened up to 6.9 mag in summer (Aug. 5, Juan Jose Gonzalez). Now it is 13.3 mag (Dec. 15, Toru Yusa). It will fade out rapidly after this. In the Northern Hemisphere, it stays observable in good condition. In the Southern Hemisphere, it will be getting lower gradually.",
         "isSignificant": true,
         "significanceKind": "outburst"
       },
       {
-        "id": "10P-2026-11-28-north-weekly-1",
-        "date": "2026-11-28",
-        "magnitude": 12.6,
+        "id": "10P-2026-12-19-north-weekly-1",
+        "date": "2026-12-19",
+        "magnitude": 13.6,
         "qualifier": "weekly-estimate",
         "estimateKind": "current",
         "isProjection": false,
         "sourceLabel": "Aerith weekly bright-comet table (north)",
         "sourceURL": "http://www.aerith.net/comet/weekly/current.html",
-        "magnitudeDelta": 0.0
+        "magnitudeDelta": 0.3
       },
       {
-        "id": "10P-2026-12-05-north-weekly-2",
-        "date": "2026-12-05",
-        "magnitude": 12.9,
+        "id": "10P-2026-12-26-north-weekly-2",
+        "date": "2026-12-26",
+        "magnitude": 13.9,
         "qualifier": "weekly-estimate",
         "estimateKind": "projection",
         "isProjection": true,
@@ -136,41 +136,41 @@
     ],
     "brightnessChart": {
       "lookbackDays": 90,
-      "availableStartDate": "2026-11-19",
-      "availableEndDate": "2026-12-05",
-      "actualDaySpan": 16,
+      "availableStartDate": "2026-12-15",
+      "availableEndDate": "2026-12-26",
+      "actualDaySpan": 11,
       "pointCount": 3,
       "containsProjection": true,
       "containsReportedObservation": true,
       "points": [
         {
-          "id": "10P-2026-11-19-report-1",
-          "date": "2026-11-19",
-          "magnitude": 12.6,
+          "id": "10P-2026-12-15-report-1",
+          "date": "2026-12-15",
+          "magnitude": 13.3,
           "qualifier": "reported",
           "estimateKind": "reported",
           "isProjection": false,
           "sourceLabel": "Aerith reported magnitude",
           "sourceURL": "http://www.aerith.net/comet/catalog/0010P/2026.html",
-          "commentary": "It brightened up to 6.9 mag in summer (Aug. 5, Juan Jose Gonzalez). Now it is 12.6 mag (Nov. 19, Yoshimi Nagai). It will fade out rapidly after this. In the Northern Hemisphere, it stays observable in good condition. In the Southern Hemisphere, it will be getting lower gradually.",
+          "commentary": "It brightened up to 6.9 mag in summer (Aug. 5, Juan Jose Gonzalez). Now it is 13.3 mag (Dec. 15, Toru Yusa). It will fade out rapidly after this. In the Northern Hemisphere, it stays observable in good condition. In the Southern Hemisphere, it will be getting lower gradually.",
           "isSignificant": true,
           "significanceKind": "outburst"
         },
         {
-          "id": "10P-2026-11-28-north-weekly-1",
-          "date": "2026-11-28",
-          "magnitude": 12.6,
+          "id": "10P-2026-12-19-north-weekly-1",
+          "date": "2026-12-19",
+          "magnitude": 13.6,
           "qualifier": "weekly-estimate",
           "estimateKind": "current",
           "isProjection": false,
           "sourceLabel": "Aerith weekly bright-comet table (north)",
           "sourceURL": "http://www.aerith.net/comet/weekly/current.html",
-          "magnitudeDelta": 0.0
+          "magnitudeDelta": 0.3
         },
         {
-          "id": "10P-2026-12-05-north-weekly-2",
-          "date": "2026-12-05",
-          "magnitude": 12.9,
+          "id": "10P-2026-12-26-north-weekly-2",
+          "date": "2026-12-26",
+          "magnitude": 13.9,
           "qualifier": "weekly-estimate",
           "estimateKind": "projection",
           "isProjection": true,
@@ -181,19 +181,19 @@
       ]
     },
     "brightnessTrend": {
-      "currentMagnitude": 12.9,
-      "currentDate": "2026-12-05",
-      "currentPointID": "10P-2026-12-05-north-weekly-2",
-      "comparisonMagnitude": 12.6,
-      "comparisonDate": "2026-11-28",
-      "comparisonPointID": "10P-2026-11-28-north-weekly-1",
+      "currentMagnitude": 13.9,
+      "currentDate": "2026-12-26",
+      "currentPointID": "10P-2026-12-26-north-weekly-2",
+      "comparisonMagnitude": 13.6,
+      "comparisonDate": "2026-12-19",
+      "comparisonPointID": "10P-2026-12-19-north-weekly-1",
       "comparisonWindowDays": 7,
       "deltaMagnitude": 0.3,
       "direction": "fading",
       "isNotable": false,
       "notableChangeThresholdMagnitude": 1.0,
       "notableObservationIDs": [
-        "10P-2026-11-19-report-1"
+        "10P-2026-12-15-report-1"
       ]
     }
   }

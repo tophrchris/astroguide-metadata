@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "generatedAt": "2026-12-04T13:22:34Z",
-  "publishedAt": "2026-12-04T13:22:34Z",
+  "generatedAt": "2026-12-21T10:26:37Z",
+  "publishedAt": "2026-12-21T10:26:37Z",
   "packages": [
     {
       "family": "targetMetadataOverlay",
@@ -198,14 +198,14 @@
     },
     {
       "family": "cometDetailMetadata",
-      "packageVersion": "comet-detail-metadata-v1-20261130-aerith",
+      "packageVersion": "comet-detail-metadata-v1-20261221-aerith",
       "payloadSchemaVersion": 1,
       "packageURL": "https://metadata.astroguide.space/v1/packages/comet-details/comet_detail_metadata_v1.json",
       "checksum": {
         "algorithm": "sha256",
-        "value": "6ec051dd87fcdf791cb663f60a9751521c7fbd622b8bebef2e26dd557dd0a76c"
+        "value": "fbb7114c0311237de37c50af47b922e0a7f1453e3c659b9d65678d159bc84f25"
       },
-      "byteSize": 35047,
+      "byteSize": 35108,
       "recordCount": 10,
       "minSupportedAppVersion": "1.4.1",
       "minSupportedBuild": "1",
