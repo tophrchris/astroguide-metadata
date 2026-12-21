@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "packageFamily": "cometDetailMetadata",
-  "packageVersion": "comet-detail-metadata-v1-20261130-aerith",
+  "packageVersion": "comet-detail-metadata-v1-20261221-aerith",
   "packageRole": "comet",
   "shardID": "COMET_161P",
   "record": {
@@ -10,28 +10,28 @@
     "displayName": "161P/Hartley-IRAS",
     "aerithName": "161P/Hartley-IRAS",
     "detailURL": "http://www.aerith.net/comet/catalog/0161P/2026.html",
-    "generatedAt": "2026-11-30T10:28:28Z",
+    "generatedAt": "2026-12-21T10:26:37Z",
     "visibilitySummary": {
       "state": "current",
-      "referenceDate": "2026-11-28",
+      "referenceDate": "2026-12-19",
       "basis": "Aerith weekly bright-comet rows plus AstroGuide cometSnapshot magnitude window",
       "usefulMagnitudeLimit": 16.0,
-      "aerithCurrentDate": "2026-11-28",
-      "aerithNextUsefulDate": "2026-12-05",
-      "aerithCurrentMagnitude": 10.8,
-      "aerithNextMagnitude": 10.9,
+      "aerithCurrentDate": "2026-12-19",
+      "aerithNextUsefulDate": "2026-12-26",
+      "aerithCurrentMagnitude": 11.0,
+      "aerithNextMagnitude": 11.1,
       "currentBestAltitudeDegreesByHemisphere": {
-        "north": 42.0,
-        "south": -9.0
+        "north": 24.0,
+        "south": -33.0
       },
       "nextBestAltitudeDegreesByHemisphere": {
-        "north": 36.0,
-        "south": -18.0
+        "north": 18.0,
+        "south": -41.0
       },
-      "futureUsefulStartDate": "2026-11-28",
+      "futureUsefulStartDate": "2026-12-19",
       "futureUsefulEndDate": "2027-03-24",
       "daysUntilFutureUsefulStart": 0,
-      "daysUntilFutureUsefulEnd": 116
+      "daysUntilFutureUsefulEnd": 95
     },
     "ephemerisSummary": {
       "validStart": "2026-07-12T00:00:00Z",
@@ -40,15 +40,15 @@
       "sourceGeneratedAt": "2026-07-12T21:25:04Z",
       "sampleStepHours": 12,
       "sampleCount": 731,
-      "referenceDate": "2026-11-28",
+      "referenceDate": "2026-12-19",
       "usefulMagnitudeLimit": 16.0,
-      "currentMagnitudeEstimate": 13.427,
-      "currentSampleDate": "2026-11-28",
+      "currentMagnitudeEstimate": 13.933,
+      "currentSampleDate": "2026-12-19",
       "currentSampleStatus": "useful",
-      "firstFutureUsefulDate": "2026-11-28",
+      "firstFutureUsefulDate": "2026-12-19",
       "lastFutureUsefulDate": "2027-03-24",
       "daysUntilUsefulStart": 0,
-      "daysUntilUsefulEnd": 116,
+      "daysUntilUsefulEnd": 95,
       "brightestMagnitude": 11.945,
       "brightestDate": "2026-10-06",
       "faintestMagnitude": 19.664,
@@ -68,7 +68,7 @@
       "sourceURL": "http://www.aerith.net/comet/weekly/current.html",
       "detailURL": "http://www.aerith.net/comet/catalog/0161P/2026.html",
       "attribution": "Source: Aerith / Seiichi Yoshida",
-      "generatedAt": "2026-11-30T10:28:28Z",
+      "generatedAt": "2026-12-21T10:26:37Z",
       "permissionReceived": "2026-08-15"
     },
     "media": {
@@ -99,20 +99,20 @@
     },
     "brightness": [
       {
-        "id": "161P-2026-11-22-report-1",
-        "date": "2026-11-22",
-        "magnitude": 11.3,
+        "id": "161P-2026-12-15-report-1",
+        "date": "2026-12-15",
+        "magnitude": 11.5,
         "qualifier": "reported",
         "estimateKind": "reported",
         "isProjection": false,
         "sourceLabel": "Aerith reported magnitude",
         "sourceURL": "http://www.aerith.net/comet/catalog/0161P/2026.html",
-        "commentary": "Now it is 11.3 mag (Nov. 22, Yoshimi Nagai). It will fade out rapidly after this. In the Northern Hemisphere, it will be getting lower gradually. But it will be getting higher again after January. In the Southern Hemisphere, it will never be observable after this."
+        "commentary": "Now it is 11.5 mag (Dec. 15, Toru Yusa). It will fade out rapidly after this. It will be fainter than 18 mag in April. In the Northern Hemisphere, it will be getting higher gradually. In the Southern Hemisphere, it will never be observable after this."
       },
       {
-        "id": "161P-2026-11-28-north-weekly-1",
-        "date": "2026-11-28",
-        "magnitude": 10.8,
+        "id": "161P-2026-12-19-north-weekly-1",
+        "date": "2026-12-19",
+        "magnitude": 11.0,
         "qualifier": "weekly-estimate",
         "estimateKind": "current",
         "isProjection": false,
@@ -121,9 +121,9 @@
         "magnitudeDelta": -0.5
       },
       {
-        "id": "161P-2026-12-05-north-weekly-2",
-        "date": "2026-12-05",
-        "magnitude": 10.9,
+        "id": "161P-2026-12-26-north-weekly-2",
+        "date": "2026-12-26",
+        "magnitude": 11.1,
         "qualifier": "weekly-estimate",
         "estimateKind": "projection",
         "isProjection": true,
@@ -134,28 +134,28 @@
     ],
     "brightnessChart": {
       "lookbackDays": 90,
-      "availableStartDate": "2026-11-22",
-      "availableEndDate": "2026-12-05",
-      "actualDaySpan": 13,
+      "availableStartDate": "2026-12-15",
+      "availableEndDate": "2026-12-26",
+      "actualDaySpan": 11,
       "pointCount": 3,
       "containsProjection": true,
       "containsReportedObservation": true,
       "points": [
         {
-          "id": "161P-2026-11-22-report-1",
-          "date": "2026-11-22",
-          "magnitude": 11.3,
+          "id": "161P-2026-12-15-report-1",
+          "date": "2026-12-15",
+          "magnitude": 11.5,
           "qualifier": "reported",
           "estimateKind": "reported",
           "isProjection": false,
           "sourceLabel": "Aerith reported magnitude",
           "sourceURL": "http://www.aerith.net/comet/catalog/0161P/2026.html",
-          "commentary": "Now it is 11.3 mag (Nov. 22, Yoshimi Nagai). It will fade out rapidly after this. In the Northern Hemisphere, it will be getting lower gradually. But it will be getting higher again after January. In the Southern Hemisphere, it will never be observable after this."
+          "commentary": "Now it is 11.5 mag (Dec. 15, Toru Yusa). It will fade out rapidly after this. It will be fainter than 18 mag in April. In the Northern Hemisphere, it will be getting higher gradually. In the Southern Hemisphere, it will never be observable after this."
         },
         {
-          "id": "161P-2026-11-28-north-weekly-1",
-          "date": "2026-11-28",
-          "magnitude": 10.8,
+          "id": "161P-2026-12-19-north-weekly-1",
+          "date": "2026-12-19",
+          "magnitude": 11.0,
           "qualifier": "weekly-estimate",
           "estimateKind": "current",
           "isProjection": false,
@@ -164,9 +164,9 @@
           "magnitudeDelta": -0.5
         },
         {
-          "id": "161P-2026-12-05-north-weekly-2",
-          "date": "2026-12-05",
-          "magnitude": 10.9,
+          "id": "161P-2026-12-26-north-weekly-2",
+          "date": "2026-12-26",
+          "magnitude": 11.1,
           "qualifier": "weekly-estimate",
           "estimateKind": "projection",
           "isProjection": true,
@@ -177,12 +177,12 @@
       ]
     },
     "brightnessTrend": {
-      "currentMagnitude": 10.9,
-      "currentDate": "2026-12-05",
-      "currentPointID": "161P-2026-12-05-north-weekly-2",
-      "comparisonMagnitude": 10.8,
-      "comparisonDate": "2026-11-28",
-      "comparisonPointID": "161P-2026-11-28-north-weekly-1",
+      "currentMagnitude": 11.1,
+      "currentDate": "2026-12-26",
+      "currentPointID": "161P-2026-12-26-north-weekly-2",
+      "comparisonMagnitude": 11.0,
+      "comparisonDate": "2026-12-19",
+      "comparisonPointID": "161P-2026-12-19-north-weekly-1",
       "comparisonWindowDays": 7,
       "deltaMagnitude": 0.1,
       "direction": "stable",
