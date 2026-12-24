@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "generatedAt": "2026-12-23T13:21:31Z",
-  "publishedAt": "2026-12-23T13:21:31Z",
+  "generatedAt": "2026-12-24T13:21:27Z",
+  "publishedAt": "2026-12-24T13:21:27Z",
   "packages": [
     {
       "family": "targetMetadataOverlay",
@@ -386,19 +386,19 @@
     },
     {
       "family": "transientEventFeed",
-      "packageVersion": "transient-event-feed-v1-20261223T132130Z-classified-score-v1",
+      "packageVersion": "transient-event-feed-v1-20261224T132126Z-classified-score-v1",
       "payloadSchemaVersion": 1,
       "packageURL": "https://metadata.astroguide.space/v1/packages/transients/transient_opportunities_v1.json",
       "checksum": {
         "algorithm": "sha256",
-        "value": "dbff6e13b37061bf0c99a8dc7a12af57563efb9b748f9f8a964e000b7e18e0a1"
+        "value": "d92fbf1ee852bcf492812ddb44ee479ad5fb3b2f41800e3289078f7b3e0a8287"
       },
-      "byteSize": 352498,
-      "reviewedCount": 86,
-      "approvedCount": 68,
-      "opportunityCount": 68,
+      "byteSize": 357583,
+      "reviewedCount": 87,
+      "approvedCount": 69,
+      "opportunityCount": 69,
       "urgentCount": 33,
-      "asOfDate": "2026-12-22",
+      "asOfDate": "2026-12-23",
       "minSupportedAppVersion": "1.4.2",
       "minSupportedBuild": "1",
       "cacheTTLSeconds": 21600,

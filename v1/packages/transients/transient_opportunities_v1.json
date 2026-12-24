@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "packageFamily": "transientEventFeed",
-  "packageVersion": "transient-event-feed-v1-20261223T132130Z-classified-score-v1",
+  "packageVersion": "transient-event-feed-v1-20261224T132126Z-classified-score-v1",
   "family": "transientOpportunities",
   "reviewOnly": false,
   "curationPolicy": {
@@ -11,8 +11,8 @@
     "lifetimeDays": 90,
     "visibilityPrediction": false
   },
-  "asOfDate": "2026-12-22",
-  "generatedAtUTC": "2026-12-23T13:21:30Z",
+  "asOfDate": "2026-12-23",
+  "generatedAtUTC": "2026-12-24T13:21:26Z",
   "approvalPolicy": "tns_transient_review_decisions_v1",
   "automaticApprovalPolicy": {
     "id": "tns-classified-score-v1",
@@ -22,10 +22,10 @@
     "notificationsEnabled": false
   },
   "counts": {
-    "reviewed": 86,
-    "approved": 68,
+    "reviewed": 87,
+    "approved": 69,
     "excluded": 0,
-    "pending": 2353,
+    "pending": 2375,
     "inactiveApproved": 18,
     "expiredApproved": 18
   },
@@ -6784,7 +6784,7 @@
       },
       "discovery": {
         "dateUTC": "2026-11-26T12:05:33Z",
-        "ageDays": 26,
+        "ageDays": 27,
         "magnitude": 18.8559,
         "band": "r"
       },
@@ -6890,9 +6890,9 @@
           "triggeredAtUTC": "2026-12-19T13:20:50Z",
           "evidenceAtUTC": "2026-12-18T09:45:12Z",
           "sourceURL": "https://www.wis-tns.org/object/2026aktt",
-          "sourceReviewQueue": "transient-review-2026-12-22.json",
-          "reviewSetID": "f0de79918fa348bd",
-          "evidenceHash": "e75178aff0fa6c40",
+          "sourceReviewQueue": "transient-review-2026-12-23.json",
+          "reviewSetID": "470937c7c7c24ec6",
+          "evidenceHash": "67a62290d3ffd550",
           "automaticEligible": true,
           "evidence": []
         }
@@ -6900,10 +6900,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-23T13:21:30Z",
-        "sourceReviewQueue": "transient-review-2026-12-22.json",
-        "reviewSetID": "f0de79918fa348bd",
-        "evidenceHash": "e75178aff0fa6c40"
+        "approvedAtUTC": "2026-12-24T13:21:26Z",
+        "sourceReviewQueue": "transient-review-2026-12-23.json",
+        "reviewSetID": "470937c7c7c24ec6",
+        "evidenceHash": "67a62290d3ffd550"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-11-26T12:05:33Z",
@@ -7074,7 +7074,7 @@
       },
       "discovery": {
         "dateUTC": "2026-12-01T09:53:05Z",
-        "ageDays": 21,
+        "ageDays": 22,
         "magnitude": 19.211,
         "band": "orange"
       },
@@ -7177,9 +7177,9 @@
           "triggeredAtUTC": "2026-12-22T13:21:57Z",
           "evidenceAtUTC": "2026-12-21T16:50:51Z",
           "sourceURL": "https://www.wis-tns.org/object/2026alvp",
-          "sourceReviewQueue": "transient-review-2026-12-22.json",
-          "reviewSetID": "f0de79918fa348bd",
-          "evidenceHash": "dcb3bdfcda24cb37",
+          "sourceReviewQueue": "transient-review-2026-12-23.json",
+          "reviewSetID": "470937c7c7c24ec6",
+          "evidenceHash": "c6a64f4e25008a24",
           "automaticEligible": true,
           "evidence": []
         }
@@ -7187,10 +7187,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-23T13:21:30Z",
-        "sourceReviewQueue": "transient-review-2026-12-22.json",
-        "reviewSetID": "f0de79918fa348bd",
-        "evidenceHash": "dcb3bdfcda24cb37"
+        "approvedAtUTC": "2026-12-24T13:21:26Z",
+        "sourceReviewQueue": "transient-review-2026-12-23.json",
+        "reviewSetID": "470937c7c7c24ec6",
+        "evidenceHash": "c6a64f4e25008a24"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-12-01T09:53:05Z",
@@ -7514,7 +7514,7 @@
       },
       "discovery": {
         "dateUTC": "2026-12-02T12:25:58Z",
-        "ageDays": 20,
+        "ageDays": 21,
         "magnitude": 19.248,
         "band": "orange"
       },
@@ -7626,9 +7626,9 @@
           "triggeredAtUTC": "2026-12-22T13:21:57Z",
           "evidenceAtUTC": "2026-12-21T16:56:38Z",
           "sourceURL": "https://www.wis-tns.org/object/2026alrz",
-          "sourceReviewQueue": "transient-review-2026-12-22.json",
-          "reviewSetID": "f0de79918fa348bd",
-          "evidenceHash": "23971bd549d9e197",
+          "sourceReviewQueue": "transient-review-2026-12-23.json",
+          "reviewSetID": "470937c7c7c24ec6",
+          "evidenceHash": "e6b3ff1745c63486",
           "automaticEligible": true,
           "evidence": []
         }
@@ -7636,10 +7636,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-23T13:21:30Z",
-        "sourceReviewQueue": "transient-review-2026-12-22.json",
-        "reviewSetID": "f0de79918fa348bd",
-        "evidenceHash": "23971bd549d9e197"
+        "approvedAtUTC": "2026-12-24T13:21:26Z",
+        "sourceReviewQueue": "transient-review-2026-12-23.json",
+        "reviewSetID": "470937c7c7c24ec6",
+        "evidenceHash": "e6b3ff1745c63486"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-12-02T12:25:58Z",
@@ -7811,7 +7811,7 @@
       },
       "discovery": {
         "dateUTC": "2026-12-04T01:03:04Z",
-        "ageDays": 18,
+        "ageDays": 19,
         "magnitude": 18.467,
         "band": "cyan"
       },
@@ -7913,9 +7913,9 @@
           "triggeredAtUTC": "2026-12-19T13:20:50Z",
           "evidenceAtUTC": "2026-12-18T19:41:11Z",
           "sourceURL": "https://www.wis-tns.org/object/2026amiz",
-          "sourceReviewQueue": "transient-review-2026-12-22.json",
-          "reviewSetID": "f0de79918fa348bd",
-          "evidenceHash": "76dba933bbfb0a47",
+          "sourceReviewQueue": "transient-review-2026-12-23.json",
+          "reviewSetID": "470937c7c7c24ec6",
+          "evidenceHash": "0c38119bb62592bc",
           "automaticEligible": true,
           "evidence": []
         }
@@ -7923,10 +7923,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-23T13:21:30Z",
-        "sourceReviewQueue": "transient-review-2026-12-22.json",
-        "reviewSetID": "f0de79918fa348bd",
-        "evidenceHash": "76dba933bbfb0a47"
+        "approvedAtUTC": "2026-12-24T13:21:26Z",
+        "sourceReviewQueue": "transient-review-2026-12-23.json",
+        "reviewSetID": "470937c7c7c24ec6",
+        "evidenceHash": "0c38119bb62592bc"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-12-04T01:03:04Z",
@@ -8680,7 +8680,7 @@
       },
       "discovery": {
         "dateUTC": "2026-12-06T02:16:34Z",
-        "ageDays": 16,
+        "ageDays": 17,
         "magnitude": 19.053,
         "band": "cyan"
       },
@@ -8786,9 +8786,9 @@
           "triggeredAtUTC": "2026-12-20T13:25:47Z",
           "evidenceAtUTC": "2026-12-19T14:29:18Z",
           "sourceURL": "https://www.wis-tns.org/object/2026amex",
-          "sourceReviewQueue": "transient-review-2026-12-22.json",
-          "reviewSetID": "f0de79918fa348bd",
-          "evidenceHash": "ef33531ce006b005",
+          "sourceReviewQueue": "transient-review-2026-12-23.json",
+          "reviewSetID": "470937c7c7c24ec6",
+          "evidenceHash": "d59f4edcd9bce118",
           "automaticEligible": true,
           "evidence": []
         }
@@ -8796,10 +8796,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-23T13:21:30Z",
-        "sourceReviewQueue": "transient-review-2026-12-22.json",
-        "reviewSetID": "f0de79918fa348bd",
-        "evidenceHash": "ef33531ce006b005"
+        "approvedAtUTC": "2026-12-24T13:21:26Z",
+        "sourceReviewQueue": "transient-review-2026-12-23.json",
+        "reviewSetID": "470937c7c7c24ec6",
+        "evidenceHash": "d59f4edcd9bce118"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-12-06T02:16:34Z",
@@ -8824,7 +8824,7 @@
       },
       "discovery": {
         "dateUTC": "2026-12-06T11:51:48Z",
-        "ageDays": 16,
+        "ageDays": 17,
         "magnitude": 19.423,
         "band": "i"
       },
@@ -8929,9 +8929,9 @@
           "triggeredAtUTC": "2026-12-21T13:21:22Z",
           "evidenceAtUTC": "2026-12-20T10:35:50Z",
           "sourceURL": "https://www.wis-tns.org/object/2026amvm",
-          "sourceReviewQueue": "transient-review-2026-12-22.json",
-          "reviewSetID": "f0de79918fa348bd",
-          "evidenceHash": "e7663a0f78dcec58",
+          "sourceReviewQueue": "transient-review-2026-12-23.json",
+          "reviewSetID": "470937c7c7c24ec6",
+          "evidenceHash": "4fc5e58f0a7e0572",
           "automaticEligible": true,
           "evidence": []
         }
@@ -8939,10 +8939,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-23T13:21:30Z",
-        "sourceReviewQueue": "transient-review-2026-12-22.json",
-        "reviewSetID": "f0de79918fa348bd",
-        "evidenceHash": "e7663a0f78dcec58"
+        "approvedAtUTC": "2026-12-24T13:21:26Z",
+        "sourceReviewQueue": "transient-review-2026-12-23.json",
+        "reviewSetID": "470937c7c7c24ec6",
+        "evidenceHash": "4fc5e58f0a7e0572"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-12-06T11:51:48Z",
@@ -8967,7 +8967,7 @@
       },
       "discovery": {
         "dateUTC": "2026-12-06T13:27:58Z",
-        "ageDays": 16,
+        "ageDays": 17,
         "magnitude": 18.7237,
         "band": "r"
       },
@@ -9071,9 +9071,9 @@
           "triggeredAtUTC": "2026-12-22T13:21:57Z",
           "evidenceAtUTC": "2026-12-21T16:55:24Z",
           "sourceURL": "https://www.wis-tns.org/object/2026amgv",
-          "sourceReviewQueue": "transient-review-2026-12-22.json",
-          "reviewSetID": "f0de79918fa348bd",
-          "evidenceHash": "ed15ba11591d9f9f",
+          "sourceReviewQueue": "transient-review-2026-12-23.json",
+          "reviewSetID": "470937c7c7c24ec6",
+          "evidenceHash": "ddde3c7c53e8546c",
           "automaticEligible": true,
           "evidence": []
         }
@@ -9081,10 +9081,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-23T13:21:30Z",
-        "sourceReviewQueue": "transient-review-2026-12-22.json",
-        "reviewSetID": "f0de79918fa348bd",
-        "evidenceHash": "ed15ba11591d9f9f"
+        "approvedAtUTC": "2026-12-24T13:21:26Z",
+        "sourceReviewQueue": "transient-review-2026-12-23.json",
+        "reviewSetID": "470937c7c7c24ec6",
+        "evidenceHash": "ddde3c7c53e8546c"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-12-06T13:27:58Z",
@@ -9109,7 +9109,7 @@
       },
       "discovery": {
         "dateUTC": "2026-12-07T13:25:23Z",
-        "ageDays": 15,
+        "ageDays": 16,
         "magnitude": 19.053,
         "band": "r"
       },
@@ -9213,9 +9213,9 @@
           "triggeredAtUTC": "2026-12-20T13:25:47Z",
           "evidenceAtUTC": "2026-12-19T13:33:23Z",
           "sourceURL": "https://www.wis-tns.org/object/2026amxh",
-          "sourceReviewQueue": "transient-review-2026-12-22.json",
-          "reviewSetID": "f0de79918fa348bd",
-          "evidenceHash": "120bec87bf88c2c2",
+          "sourceReviewQueue": "transient-review-2026-12-23.json",
+          "reviewSetID": "470937c7c7c24ec6",
+          "evidenceHash": "18aeaa30c573d7be",
           "automaticEligible": true,
           "evidence": []
         }
@@ -9223,10 +9223,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-23T13:21:30Z",
-        "sourceReviewQueue": "transient-review-2026-12-22.json",
-        "reviewSetID": "f0de79918fa348bd",
-        "evidenceHash": "120bec87bf88c2c2"
+        "approvedAtUTC": "2026-12-24T13:21:26Z",
+        "sourceReviewQueue": "transient-review-2026-12-23.json",
+        "reviewSetID": "470937c7c7c24ec6",
+        "evidenceHash": "18aeaa30c573d7be"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-12-07T13:25:23Z",
@@ -9539,7 +9539,7 @@
       },
       "discovery": {
         "dateUTC": "2026-12-14T07:01:22Z",
-        "ageDays": 8,
+        "ageDays": 9,
         "magnitude": 19.0529,
         "band": "r"
       },
@@ -9640,9 +9640,9 @@
           "triggeredAtUTC": "2026-12-19T13:20:50Z",
           "evidenceAtUTC": "2026-12-18T05:46:55Z",
           "sourceURL": "https://www.wis-tns.org/object/2026anie",
-          "sourceReviewQueue": "transient-review-2026-12-22.json",
-          "reviewSetID": "f0de79918fa348bd",
-          "evidenceHash": "c7267b22291fd8d0",
+          "sourceReviewQueue": "transient-review-2026-12-23.json",
+          "reviewSetID": "470937c7c7c24ec6",
+          "evidenceHash": "602ad1d7c6312d7c",
           "automaticEligible": true,
           "evidence": []
         }
@@ -9650,10 +9650,10 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-23T13:21:30Z",
-        "sourceReviewQueue": "transient-review-2026-12-22.json",
-        "reviewSetID": "f0de79918fa348bd",
-        "evidenceHash": "c7267b22291fd8d0"
+        "approvedAtUTC": "2026-12-24T13:21:26Z",
+        "sourceReviewQueue": "transient-review-2026-12-23.json",
+        "reviewSetID": "470937c7c7c24ec6",
+        "evidenceHash": "602ad1d7c6312d7c"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-12-14T07:01:22Z",
@@ -9678,7 +9678,7 @@
       },
       "discovery": {
         "dateUTC": "2026-12-16T05:05:29Z",
-        "ageDays": 6,
+        "ageDays": 7,
         "magnitude": 18.278,
         "band": "wide"
       },
@@ -9788,9 +9788,9 @@
           "triggeredAtUTC": "2026-12-21T13:21:22Z",
           "evidenceAtUTC": "2026-12-21T16:04:35Z",
           "sourceURL": "https://www.wis-tns.org/object/2026anwx",
-          "sourceReviewQueue": "transient-review-2026-12-22.json",
-          "reviewSetID": "f0de79918fa348bd",
-          "evidenceHash": "911e4055760e1ff3",
+          "sourceReviewQueue": "transient-review-2026-12-23.json",
+          "reviewSetID": "470937c7c7c24ec6",
+          "evidenceHash": "81f76c0c75b941b7",
           "automaticEligible": true,
           "evidence": []
         }
@@ -9798,14 +9798,154 @@
       "review": {
         "status": "approved",
         "approvedBy": "astroguide:classified-score-policy-v1",
-        "approvedAtUTC": "2026-12-23T13:21:30Z",
-        "sourceReviewQueue": "transient-review-2026-12-22.json",
-        "reviewSetID": "f0de79918fa348bd",
-        "evidenceHash": "911e4055760e1ff3"
+        "approvedAtUTC": "2026-12-24T13:21:26Z",
+        "sourceReviewQueue": "transient-review-2026-12-23.json",
+        "reviewSetID": "470937c7c7c24ec6",
+        "evidenceHash": "81f76c0c75b941b7"
       },
       "previousCurationWindow": {
         "startsAtUTC": "2026-12-16T05:05:29Z",
         "expiresAtUTC": "2027-01-15T05:05:29Z"
+      }
+    },
+    {
+      "id": "tns:229057",
+      "source": "TNS",
+      "sourceId": "229057",
+      "sourceObjectName": "SN2026anzp",
+      "sourceURL": "https://www.wis-tns.org/object/2026anzp",
+      "title": "Supernova SN2026anzp near IC1538",
+      "shortTitle": "SN2026anzp",
+      "eventType": "transientOpportunity",
+      "reviewOnly": false,
+      "urgency": "watch",
+      "recommendedReviewAction": "approved",
+      "activeWindow": {
+        "startsAtUTC": "2026-12-18T07:15:52Z",
+        "expiresAtUTC": "2027-03-18T07:15:52Z"
+      },
+      "discovery": {
+        "dateUTC": "2026-12-18T07:15:52Z",
+        "ageDays": 5,
+        "magnitude": 19.058,
+        "band": "orange"
+      },
+      "reportedMagnitude": {
+        "value": null,
+        "band": null
+      },
+      "classification": {
+        "kind": "supernova",
+        "type": "SN Ia",
+        "status": null
+      },
+      "tnsContext": {
+        "redshift": 0.0146,
+        "reporters": "J. Tonry, L. Denneau, H. Weiland, E. Gafton (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarc\u00f3n, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles, K. Halder (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman, C. Liu (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt, A. Protheroe (ANU)",
+        "receivedAtUTC": "2026-12-18T10:36:58Z",
+        "createdAtUTC": "2026-12-18T10:37:00Z",
+        "discoveryReference": {
+          "bibcode": "2026TNSTR5284....1T",
+          "url": "https://ui.adsabs.harvard.edu/abs/2026TNSTR5284....1T/abstract"
+        },
+        "classificationReferences": []
+      },
+      "enrichment": {
+        "status": "partial",
+        "sources": [
+          "tns_staged_daily_delta",
+          "astroguide_catalog"
+        ],
+        "missing": [
+          "tns_reported_host",
+          "latest_public_photometry",
+          "latest_public_spectrum"
+        ]
+      },
+      "coordinates": {
+        "raDegrees": 2.7263264,
+        "decDegrees": 29.2942055
+      },
+      "score": 78,
+      "reasonTags": [
+        "classified_high_interest_transient",
+        "discovered_within_7_days",
+        "discovery_magnitude_watch_band",
+        "separation_le_2_deg",
+        "recognizable_astroguide_subject"
+      ],
+      "astroGuideObject": {
+        "id": "IC1538",
+        "displayName": "IC1538",
+        "catalogName": "IC IC1538",
+        "objectType": "Nebula",
+        "constellation": "Andromeda",
+        "magnitude": null,
+        "angularSizeArcmin": null,
+        "angularSizeMajorArcmin": null,
+        "angularSizeMinorArcmin": null,
+        "distance": null,
+        "description": "extremely, excessively faint",
+        "aliases": [],
+        "identityWarning": null,
+        "coordinates": {
+          "raDegrees": 4.5041667,
+          "decDegrees": 30.0292778
+        },
+        "catalogThumbnail": {
+          "status": "unavailable",
+          "reason": "No provenance-safe hosted AstroGuide catalog thumbnail is available."
+        }
+      },
+      "angularSeparationDegrees": 1.71081,
+      "relationship": {
+        "type": "near_field",
+        "wording": "near-field match",
+        "tnsReportedHost": null
+      },
+      "lastModifiedUTC": "2026-12-23T02:16:51Z",
+      "provenance": {
+        "reportingGroup": "ATLAS",
+        "sourceGroup": "ATLAS",
+        "internalNames": [
+          "ATLAS26piq",
+          "ZTF26acolimc",
+          "GOTO26ofc"
+        ]
+      },
+      "promotionReasons": [
+        {
+          "code": "classified_score",
+          "stableTriggerID": "e908f25e4715ff7c147e3bdcc2454d36a163dbd7e277652ab17b96255c966921",
+          "policyID": "tns-classified-score-v1",
+          "score": 78,
+          "classification": {
+            "kind": "supernova",
+            "type": "SN Ia",
+            "status": null
+          },
+          "confidence": "score_eligibility",
+          "triggeredAtUTC": "2026-12-24T13:21:26Z",
+          "evidenceAtUTC": "2026-12-23T02:16:51Z",
+          "sourceURL": "https://www.wis-tns.org/object/2026anzp",
+          "sourceReviewQueue": "transient-review-2026-12-23.json",
+          "reviewSetID": "470937c7c7c24ec6",
+          "evidenceHash": "983c1040d7cec28c",
+          "automaticEligible": true,
+          "evidence": []
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "approvedBy": "astroguide:classified-score-policy-v1",
+        "approvedAtUTC": "2026-12-24T13:21:26Z",
+        "sourceReviewQueue": "transient-review-2026-12-23.json",
+        "reviewSetID": "470937c7c7c24ec6",
+        "evidenceHash": "983c1040d7cec28c"
+      },
+      "previousCurationWindow": {
+        "startsAtUTC": "2026-12-18T07:15:52Z",
+        "expiresAtUTC": "2027-01-17T07:15:52Z"
       }
     }
   ],
