@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "generatedAt": "2026-12-04T13:22:34Z",
-  "publishedAt": "2026-12-04T13:22:34Z",
+  "generatedAt": "2027-01-01T12:41:07Z",
+  "publishedAt": "2027-01-01T12:41:07Z",
   "packages": [
     {
       "family": "targetMetadataOverlay",
@@ -229,12 +229,12 @@
     },
     {
       "family": "lunarEvents",
-      "packageVersion": "lunar-events-v1-20261201",
+      "packageVersion": "lunar-events-v1-20270101",
       "payloadSchemaVersion": 1,
       "packageURL": "https://metadata.astroguide.space/v1/packages/lunar-events/lunar_event_metadata_v1.json",
       "checksum": {
         "algorithm": "sha256",
-        "value": "574e7aa5ab8be2a693554b1a6c92206d679f6af709bf5820490bfc0b5c286b53"
+        "value": "aa5ad01f2ba7d83dd955c0a5d816b6bc6ca24f7c02326b4e4c9e99d43b3c6c51"
       },
       "byteSize": 52908,
       "minSupportedAppVersion": "1.3.7",
@@ -260,14 +260,14 @@
     },
     {
       "family": "planetTargetCloseEncounters",
-      "packageVersion": "planet-target-close-encounters-v1-20261201",
+      "packageVersion": "planet-target-close-encounters-v1-20270101",
       "payloadSchemaVersion": 1,
       "packageURL": "https://metadata.astroguide.space/v1/packages/planet-target-close-encounters/planet_target_close_encounter_metadata_v1.json",
       "checksum": {
         "algorithm": "sha256",
-        "value": "e7ac3827d1252c4002618cee0b210061428b5985f73012f4e94e0ead44e07da0"
+        "value": "80fe8fd4e02217b521b516132fd22bf5831f03449a9af44d9548bd196ed3fa1f"
       },
-      "byteSize": 59433,
+      "byteSize": 59946,
       "minSupportedAppVersion": "1.4.0",
       "minSupportedBuild": "1",
       "cacheTTLSeconds": 604800,
@@ -275,12 +275,12 @@
     },
     {
       "family": "cometCloseEncounters",
-      "packageVersion": "comet-close-encounters-v1-20261201",
+      "packageVersion": "comet-close-encounters-v1-20270101",
       "payloadSchemaVersion": 1,
       "packageURL": "https://metadata.astroguide.space/v1/packages/comet-close-encounters/comet_close_encounter_metadata_v1.json",
       "checksum": {
         "algorithm": "sha256",
-        "value": "7e98a314e761f1934085a5fb86d9e002b47a5037dc683490c97a3c7baf6b414e"
+        "value": "7b64037771682b5bf7b030895a68fc38da0f057692f3848a04788b616ac5bc02"
       },
       "byteSize": 120558,
       "minSupportedAppVersion": "1.4.0",
